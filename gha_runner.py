@@ -581,6 +581,95 @@ def verify(store: LocalStateStore) -> int:
     return 0
 
 
+def _execute_slot(
+    store: LocalStateStore,
+    now: dt.datetime,
+    *,
+    slot: str,
+    date_str: str,
+    schedule_label: str,
+    delay_seconds: int,
+    window_minutes: int | None,
+    keep_days: int | None,
+    update_last_slot: bool,
+) -> int:
+    run_id = os.environ.get('GITHUB_RUN_EXECUTION') or ('gha-' + now.strftime('%Y%m%dT%H%M%S'))
+    lock_payload = encode({
+        'execution': run_id,
+        'schedule': schedule_label,
+        'delay_seconds': delay_seconds,
+        'window_minutes': window_minutes,
+        'time': now.isoformat(),
+    })
+    if not store.claim_slot(slot, lock_payload):
+        print('Duplicate slot skipped', slot)
+        return 0
+
+    raw_state = store.get(STATE, optional=True)
+    initial = validate_state(json.loads(raw_state)) if raw_state is not None else _ensure_state_initialized(store)
+    if update_last_slot and initial['active'] is not True:
+        print('GitHub Actions schedule was disarmed before execution')
+        return 0
+
+    retention_days = parse_keep_days(keep_days)
+
+    with _isolated_workdir():
+        m.folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+        for name in CACHE:
+            data = initial[name]
+            require(isinstance(data, dict), 'state file')
+            (m.folder / name).write_bytes(encode(data))
+
+        db = Path('output') / 'news' / (date_str + '.db')
+        db_object = 'archive/' + db.relative_to(Path('output')).as_posix()
+        previous = store.get(db_object, optional=True)
+        if previous is not None:
+            db.parent.mkdir(parents=True, exist_ok=True)
+            db.write_bytes(previous)
+
+        def save_report(path: Path) -> None:
+            store.flush(
+                f'trendradar: pre-send report {slot}',
+                pending_files={'archive/ai-bark/' + path.name: path.read_bytes()},
+            )
+
+        result = 4
+        try:
+            result = m.run(before_send=save_report)
+        finally:
+            new_caches = {name: json.loads((m.folder / name).read_bytes()) for name in CACHE}
+            updated_state = dict(new_caches, schema=1, active=initial['active'])
+            if update_last_slot:
+                updated_state['last_slot'] = slot
+            elif initial.get('last_slot'):
+                updated_state['last_slot'] = initial['last_slot']
+            pending_files: dict[str, bytes] = {}
+            out_dir = Path('output')
+            if out_dir.exists():
+                for path in sorted(out_dir.rglob('*')):
+                    if path.is_file() and not path.is_symlink() and path.suffix in ('.json', '.html', '.txt', '.db', '.cache'):
+                        if path.name not in CACHE:
+                            pending_files['archive/' + path.relative_to(out_dir).as_posix()] = path.read_bytes()
+            pending_files['results/' + slot + '.json'] = encode(dict(
+                execution=run_id,
+                code=result,
+                slot=slot,
+                schedule=schedule_label,
+                delay_seconds=delay_seconds,
+                window_minutes=window_minutes,
+                time=m.stamp().isoformat(),
+            ))
+            store.flush(
+                f'trendradar: finish slot {slot} (code={result})',
+                pending_state=updated_state,
+                pending_files=pending_files,
+                preserve_remote_active=True,
+                prune_today=now.astimezone(m.zone).date(),
+                keep_days=retention_days,
+            )
+    return result
+
+
 def scheduled(
     store: LocalStateStore,
     now: dt.datetime,
@@ -605,77 +694,50 @@ def scheduled(
         print('GitHub Actions schedule is not armed')
         return 0
 
-    slot = slot_info['slot']
-    run_id = os.environ.get('GITHUB_RUN_EXECUTION') or ('gha-' + now.strftime('%Y%m%dT%H%M%S'))
-    lock_payload = encode({
-        'execution': run_id,
-        'schedule': slot_info['schedule'],
-        'delay_seconds': slot_info['delay_seconds'],
-        'window_minutes': slot_info['window_minutes'],
-        'time': now.isoformat(),
-    })
-    if not store.claim_slot(slot, lock_payload):
-        print('Duplicate slot skipped', slot)
-        return 0
+    return _execute_slot(
+        store,
+        now,
+        slot=slot_info['slot'],
+        date_str=slot_info['date'],
+        schedule_label=slot_info['schedule'],
+        delay_seconds=slot_info['delay_seconds'],
+        window_minutes=slot_info['window_minutes'],
+        keep_days=keep_days,
+        update_last_slot=True,
+    )
 
-    initial = validate_state(json.loads(store.get(STATE)))
-    if initial['active'] is not True:
-        print('GitHub Actions schedule was disarmed before execution')
-        return 0
 
-    retention_days = parse_keep_days(keep_days)
+def run_now(
+    store: LocalStateStore,
+    now: dt.datetime,
+    *,
+    keep_days: int | None = None,
+) -> int:
+    """Execute one full brief immediately in an isolated manual slot.
 
-    with _isolated_workdir():
-        m.folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-        for name in CACHE:
-            data = initial[name]
-            require(isinstance(data, dict), 'state file')
-            (m.folder / name).write_bytes(encode(data))
-
-        db = Path('output') / 'news' / (slot_info['date'] + '.db')
-        db_object = 'archive/' + db.relative_to(Path('output')).as_posix()
-        previous = store.get(db_object, optional=True)
-        if previous is not None:
-            db.parent.mkdir(parents=True, exist_ok=True)
-            db.write_bytes(previous)
-
-        def save_report(path: Path) -> None:
-            store.flush(
-                f'trendradar: pre-send report {slot}',
-                pending_files={'archive/ai-bark/' + path.name: path.read_bytes()},
-            )
-
-        result = 4
-        try:
-            result = m.run(before_send=save_report)
-        finally:
-            new_caches = {name: json.loads((m.folder / name).read_bytes()) for name in CACHE}
-            updated_state = dict(new_caches, schema=1, active=True, last_slot=slot)
-            pending_files: dict[str, bytes] = {}
-            out_dir = Path('output')
-            if out_dir.exists():
-                for path in sorted(out_dir.rglob('*')):
-                    if path.is_file() and not path.is_symlink() and path.suffix in ('.json', '.html', '.txt', '.db', '.cache'):
-                        if path.name not in CACHE:
-                            pending_files['archive/' + path.relative_to(out_dir).as_posix()] = path.read_bytes()
-            pending_files['results/' + slot + '.json'] = encode(dict(
-                execution=run_id,
-                code=result,
-                slot=slot,
-                schedule=slot_info['schedule'],
-                delay_seconds=slot_info['delay_seconds'],
-                window_minutes=slot_info['window_minutes'],
-                time=m.stamp().isoformat(),
-            ))
-            store.flush(
-                f'trendradar: finish slot {slot} (code={result})',
-                pending_state=updated_state,
-                pending_files=pending_files,
-                preserve_remote_active=True,
-                prune_today=now.astimezone(m.zone).date(),
-                keep_days=retention_days,
-            )
-    return result
+    Does not touch official 08/20 slot locks or last_slot, while still reading
+    and updating the 24h dedup cache and daily SQLite archive so the next
+    scheduled slot only sends incremental new events.
+    """
+    _configure_runtime_labels()
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=m.zone)
+    else:
+        now = now.astimezone(m.zone)
+    store.sync()
+    date_str = now.strftime('%Y-%m-%d')
+    slot = f'{date_str}/manual-{now:%H%M%S}'
+    return _execute_slot(
+        store,
+        now,
+        slot=slot,
+        date_str=date_str,
+        schedule_label='manual-run-now',
+        delay_seconds=0,
+        window_minutes=None,
+        keep_days=keep_days,
+        update_last_slot=False,
+    )
 
 
 def set_active(store: LocalStateStore, active: bool, import_dir: Path | None = None) -> int:
@@ -750,7 +812,7 @@ def build_store_from_env() -> LocalStateStore:
 def main(args: list[str]) -> int:
     os.umask(0o077)
     if not args:
-        raise ValueError('Usage: gha_runner.py [check-manifest|verify|scheduled|arm|disarm|status]')
+        raise ValueError('Usage: gha_runner.py [check-manifest|verify|scheduled|run-now|arm|disarm|status]')
     cmd = args[0]
     if cmd == 'check-manifest':
         count = validate_manifest(ROOT)
@@ -767,6 +829,12 @@ def main(args: list[str]) -> int:
                 m.stamp(),
                 schedule_expr=os.environ.get('TR_SCHEDULE'),
                 window_minutes=parse_window_minutes(os.environ.get('TR_SLOT_WINDOW_MINUTES')),
+                keep_days=parse_keep_days(os.environ.get('TR_ARCHIVE_KEEP_DAYS')),
+            )
+        if cmd == 'run-now':
+            return run_now(
+                store,
+                m.stamp(),
                 keep_days=parse_keep_days(os.environ.get('TR_ARCHIVE_KEEP_DAYS')),
             )
         if cmd == 'arm':

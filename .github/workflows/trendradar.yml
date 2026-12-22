@@ -17,6 +17,7 @@ on:
           - status
           - verify
           - scheduled
+          - run-now
           - arm
           - disarm
 
@@ -75,7 +76,7 @@ jobs:
         run: python -B gha_runner.py check-manifest
 
       - name: Run TrendRadar (with runtime secrets)
-        if: steps.mode.outputs.value == 'verify' || steps.mode.outputs.value == 'scheduled'
+        if: steps.mode.outputs.value == 'verify' || steps.mode.outputs.value == 'scheduled' || steps.mode.outputs.value == 'run-now'
         env:
           TR_DEEPSEEK: ${{ secrets.TR_DEEPSEEK }}
           TR_FRED: ${{ secrets.TR_FRED }}
@@ -84,5 +85,5 @@ jobs:
         run: python -B gha_runner.py "${{ steps.mode.outputs.value }}"
 
       - name: Run TrendRadar state management (no runtime secrets)
-        if: steps.mode.outputs.value != 'verify' && steps.mode.outputs.value != 'scheduled'
+        if: steps.mode.outputs.value != 'verify' && steps.mode.outputs.value != 'scheduled' && steps.mode.outputs.value != 'run-now'
         run: python -B gha_runner.py "${{ steps.mode.outputs.value }}"

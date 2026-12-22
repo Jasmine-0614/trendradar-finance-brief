@@ -613,6 +613,39 @@ class GitHubActionsRunnerTests(unittest.TestCase):
                     findings.append((path.relative_to(ROOT).as_posix(), label))
         self.assertEqual(findings, [], f'Sensitive content detected: {findings}')
 
+    def test_12_run_now_manual_slot_and_0800_delta(self):
+        gha.set_active(self._new_git_store('arm'), True)
+        early_now = dt.datetime(2026, 12, 23, 3, 55, 0, tzinfo=m.zone)
+        initial_items = [make_item(i, '凌晨实测第') for i in range(10)]
+        delta_items = initial_items + [make_item(i, '早八新增第') for i in range(10, 13)]
+
+        # Manual run-now at 03:55 CST executes full brief in isolated manual slot
+        with patch.object(m, 'collect', side_effect=lambda: make_audit(initial_items)), \
+             patch.object(m, 'stamp', return_value=early_now):
+            code_now = gha.run_now(self._new_git_store('manual-now'), early_now)
+        self.assertEqual(code_now, 0)
+        self.assertIsNotNone(read_remote_file(self.bare, 'state', 'slots/2026-12-23/manual-035500.json'))
+        self.assertIsNotNone(read_remote_file(self.bare, 'state', 'results/2026-12-23/manual-035500.json'))
+        # Official 08:00 slot lock and last_slot remain untouched!
+        self.assertIsNone(read_remote_file(self.bare, 'state', 'slots/2026-12-23/08.json'))
+        st_after_manual = gha.validate_state(json.loads(read_remote_file(self.bare, 'state', gha.STATE)))
+        self.assertTrue(st_after_manual['active'])
+        self.assertIsNone(st_after_manual.get('last_slot'))
+        self.assertEqual(len(st_after_manual[gha.CACHE[0]]), 10)
+        sent_after_manual = len(self.sends[DUMMY[m.keyfile]])
+        self.assertGreater(sent_after_manual, 0)
+
+        # Official 08:00 scheduled run still fires cleanly and sends only the 3 delta items
+        with patch.object(m, 'collect', side_effect=lambda: make_audit(delta_items)), \
+             patch.object(m, 'stamp', return_value=MORNING):
+            code_08 = gha.scheduled(self._new_git_store('run-08'), MORNING, schedule_expr='0 0 * * *')
+        self.assertEqual(code_08, 0)
+        self.assertIsNotNone(read_remote_file(self.bare, 'state', 'slots/2026-12-23/08.json'))
+        st_after_08 = gha.validate_state(json.loads(read_remote_file(self.bare, 'state', gha.STATE)))
+        self.assertEqual(st_after_08['last_slot'], '2026-12-23/08')
+        self.assertEqual(len(st_after_08[gha.CACHE[0]]), 13)
+        self.assertGreater(len(self.sends[DUMMY[m.keyfile]]), sent_after_manual)
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

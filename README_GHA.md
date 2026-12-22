@@ -42,6 +42,7 @@
    - 将 Mac 最新 `finance-sent.cache` 与 `fred-sent.cache` 导入 `state` 分支（或直接运行 `workflow_dispatch` 选择 `mode: arm` 从空缓存启用）；
    - 通过 `mode: status` 确认 `active: true`，观察首个自动班次。
 6. 如需紧急停用：运行 `workflow_dispatch` 选择 `mode: disarm`（将 `state.json` 中 `active` 置为 `false`）。
+7. 如需在非窗口时段手动立即发一版完整简报：运行 `workflow_dispatch` 选择 `mode: run-now`（使用独立槽位 `YYYY-MM-DD/manual-HHMMSS`，不占用 `08`/`20` 槽位锁，同时更新 24h 去重缓存，避免下一班次重复推送）。
 
 ## 本地离线测试
 
