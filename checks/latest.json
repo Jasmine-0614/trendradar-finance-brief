@@ -1,0 +1,1 @@
+{"time":"2026-12-23T03:46:07+08:00","version":"markets-45-30-20-5-v2","coverage":["美股","美债","大陆股票","大陆债券","全球股票","全球债券","美国宏观","大陆宏观","其他宏观","行业热点","其他金融"],"switched":{"美联储动态":"fed_other","国内经济":"bank","微博财经筛选":"bank"},"gaps":[],"bark":{"primary":true,"secondary":true},"execution":"gha-51152741742-1"}
