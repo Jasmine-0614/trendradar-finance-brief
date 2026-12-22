@@ -1,0 +1,33 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime state, caches, databases, and outputs (never commit to main)
+remote_state/
+output/
+*.cache
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+
+# Local-only packaging / Mac / Remote Agent helper files (kept out of GHA main)
+TrendRadar.command
+manage.py
+remote_runner.py
+test_remote_runner.py
+test_offline.py
+使用说明.txt
+*.zip

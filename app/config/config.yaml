@@ -1,0 +1,7 @@
+platforms:
+  api_url: ""
+ai:
+  temperature: 1.0
+ai_analysis:
+  language: Chinese
+  prompt_file: ai_analysis_prompt.txt
