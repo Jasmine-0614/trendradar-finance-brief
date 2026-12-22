@@ -1,0 +1,3111 @@
+{
+  "time": "2026-12-23 03:58:55",
+  "edition": "全球金融早报",
+  "version": "markets-45-30-20-5-v2",
+  "network": {
+    "mode": "github-actions",
+    "detail": "GitHub Actions 公网出口"
+  },
+  "weights": {
+    "美股": 12,
+    "美债": 8,
+    "大陆股票": 9,
+    "大陆债券": 6,
+    "全球股票": 6,
+    "全球债券": 4,
+    "美国宏观": 12,
+    "大陆宏观": 12,
+    "其他宏观": 6,
+    "行业热点": 20,
+    "其他金融": 5
+  },
+  "allocation": {
+    "美股": {
+      "weight": 12,
+      "characters": 144,
+      "quota": 5,
+      "focus": 5,
+      "total": 18
+    },
+    "美债": {
+      "weight": 8,
+      "characters": 96,
+      "quota": 3,
+      "focus": 2,
+      "total": 2
+    },
+    "大陆股票": {
+      "weight": 9,
+      "characters": 108,
+      "quota": 4,
+      "focus": 1,
+      "total": 1
+    },
+    "大陆债券": {
+      "weight": 6,
+      "characters": 72,
+      "quota": 2,
+      "focus": 0,
+      "total": 0
+    },
+    "全球股票": {
+      "weight": 6,
+      "characters": 72,
+      "quota": 2,
+      "focus": 2,
+      "total": 4
+    },
+    "全球债券": {
+      "weight": 4,
+      "characters": 48,
+      "quota": 2,
+      "focus": 1,
+      "total": 1
+    },
+    "美国宏观": {
+      "weight": 12,
+      "characters": 144,
+      "quota": 5,
+      "focus": 4,
+      "total": 4
+    },
+    "大陆宏观": {
+      "weight": 12,
+      "characters": 144,
+      "quota": 5,
+      "focus": 1,
+      "total": 1
+    },
+    "其他宏观": {
+      "weight": 6,
+      "characters": 72,
+      "quota": 2,
+      "focus": 2,
+      "total": 20
+    },
+    "行业热点": {
+      "weight": 20,
+      "characters": 240,
+      "quota": 8,
+      "focus": 8,
+      "total": 19
+    },
+    "其他金融": {
+      "weight": 5,
+      "characters": 60,
+      "quota": 2,
+      "focus": 2,
+      "total": 10
+    }
+  },
+  "sections": {
+    "美股": "英伟达12月23日短线跳水近5%，叠加黄仁勋风波后称“100%回归”及启动接班机制，管理层不确定性短期缓和但长期仍存。标普下调英伟达评级至AA-、展望负面，或提高融资成本并促使机构减配。",
+    "美债": "美国12月20年期国债拍卖得标利率5.440%，略高于发行前交易水平，投标倍数2.8。中标利率偏高显示发行需求边际偏弱，可能推高长期利率并压制高估值资产；高收益率环境亦对债券价格形成压力。",
+    "大陆股票": "12月23日A股食品饮料板块逆势活跃，显示资金防御性配置需求上升，可能通过资金流入支撑板块估值，但市场结构性特征明显，持续性待观察。",
+    "全球股票": "AI交易受挫，Anthropic纳入纳斯达克后暴跌行情加剧，担忧情绪可能引发AI相关资金流出。",
+    "全球债券": "欧洲10年期国债收益率涨超3个基点，法国、意大利、希腊国债收益率至多涨超9个基点。",
+    "美国宏观": "美国12月消费者信心超预期大跌，超三分之二受访者预计未来一年利率继续走高，消费支出与紧缩预期或压制股市并支撑美元。美联储隔夜逆回购使用规模此前为2.62亿美元、前一日2.96亿美元，规模极低显示市场流动性充裕，但对资产价格直接影响有限。",
+    "大陆宏观": "个人养老金基金增至355只，“固收+”产品达30只，产品扩容可能带来增量资金，利好相关基金及固收+产品，对权益市场的传导仍取决于发行与配置节奏。",
+    "其他宏观": "IMF因冲突预计持续至2027年而下调经济前景，可能压低盈利预期与风险偏好并推高避险溢价。",
+    "行业热点": "美国最大电网拍卖价格接近触顶，电力短缺与电网稀缺性上升，利好电力供应商及电网设备商收入与资本开支预期。星舰首次单次任务实现两级完整回收，降低发射成本、强化可复用火箭商业化逻辑，利好航天供应链和卫星服务。八部门联合发文支持民企牵头承担量子科技、可控核聚变等国家重大攻关，政策与潜在订单或改善相关企业盈利预期。特朗普政府降低近海油气租赁融资担保要求，或降低开采资金门槛、增加供给预期。OpenAI为ChatGPT新增金融服务功能，或改变金融信息与支付竞争格局。",
+    "其他金融": "12月23日胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮起火，油价大涨4%。"
+  },
+  "sources": {
+    "version": "markets-45-30-20-5-v2",
+    "time": "2026-12-23T03:59:15.319488+08:00",
+    "health": {
+      "wallstreetcn-hot": {
+        "status": "ok",
+        "count": 10
+      },
+      "cls-hot": {
+        "status": "ok",
+        "count": 13
+      },
+      "wallstreetcn-quick": {
+        "status": "ok",
+        "count": 30
+      },
+      "wallstreetcn-news": {
+        "status": "ok",
+        "count": 26
+      },
+      "cls-telegraph": {
+        "status": "ok",
+        "count": 30
+      },
+      "jin10": {
+        "status": "ok",
+        "count": 25
+      },
+      "xueqiu": {
+        "status": "ok",
+        "count": 8
+      },
+      "thepaper": {
+        "status": "ok",
+        "count": 2
+      },
+      "zhihu": {
+        "status": "ok",
+        "count": 1
+      },
+      "weibo": {
+        "status": "无合格数据",
+        "count": 0
+      },
+      "CPIAUCSL": {
+        "status": "ok",
+        "count": 1
+      },
+      "PPIFIS": {
+        "status": "ok",
+        "count": 1
+      },
+      "PAYEMS": {
+        "status": "ok",
+        "count": 1
+      },
+      "batchfred": {
+        "status": "ok",
+        "count": 3
+      },
+      "fed": {
+        "status": "无合格数据",
+        "count": 0
+      },
+      "fed_other": {
+        "status": "ok",
+        "count": 4
+      },
+      "ecb": {
+        "status": "ok",
+        "count": 9
+      },
+      "boj": {
+        "status": "ok",
+        "count": 14
+      },
+      "treasury": {
+        "status": "ok",
+        "count": 3
+      },
+      "treasury_csv": {
+        "status": "ok",
+        "count": 3
+      },
+      "marketwatch": {
+        "status": "ok",
+        "count": 10
+      },
+      "cnbc": {
+        "status": "ok",
+        "count": 30
+      },
+      "more": {
+        "status": "ok",
+        "count": 30
+      },
+      "bond": {
+        "status": "ok",
+        "count": 10
+      },
+      "euro": {
+        "status": "ok",
+        "count": 1
+      },
+      "uk": {
+        "status": "ok",
+        "count": 9
+      },
+      "qt2": {
+        "status": "ok",
+        "count": 10
+      },
+      "cnbctech": {
+        "status": "ok",
+        "count": 27
+      },
+      "stocks": {
+        "status": "ok",
+        "count": 10
+      },
+      "ca2": {
+        "status": "ok",
+        "count": 1
+      },
+      "bbc": {
+        "status": "ok",
+        "count": 24
+      },
+      "oil": {
+        "status": "ok",
+        "count": 3
+      },
+      "pop": {
+        "status": "ok",
+        "count": 30
+      },
+      "cnindex": {
+        "status": "ok",
+        "count": 1
+      },
+      "ssebond": {
+        "status": "ok",
+        "count": 20
+      },
+      "bank": {
+        "status": "ok",
+        "count": 195
+      },
+      "chinabonds": {
+        "status": "ok",
+        "count": 25
+      },
+      "ecb2": {
+        "status": "ok",
+        "count": 1
+      },
+      "fx": {
+        "status": "ok",
+        "count": 1
+      },
+      "spdr": {
+        "status": "ok",
+        "count": 43
+      },
+      "td": {
+        "status": "ok",
+        "count": 1
+      },
+      "th": {
+        "status": "ok",
+        "count": 1
+      },
+      "tu": {
+        "status": "ok",
+        "count": 1
+      },
+      "world": {
+        "status": "ok",
+        "count": 10
+      },
+      "sina_stock": {
+        "status": "ok",
+        "count": 141
+      },
+      "fxnews": {
+        "status": "ok",
+        "count": 9
+      },
+      "ecb_fx": {
+        "status": "ok",
+        "count": 1
+      },
+      "asia": {
+        "status": "ok",
+        "count": 4
+      },
+      "eu": {
+        "status": "ok",
+        "count": 4
+      },
+      "japan": {
+        "status": "ok",
+        "count": 1
+      },
+      "fedH15": {
+        "status": "ok",
+        "count": 3
+      }
+    },
+    "routes": {
+      "美股指数": {
+        "topic": "美股",
+        "primary": "qt2",
+        "used": "qt2",
+        "alternatives": [
+          "tu",
+          "spdr",
+          "cnbc"
+        ],
+        "items": 3
+      },
+      "美债曲线": {
+        "topic": "美债",
+        "primary": "treasury_csv",
+        "used": "treasury_csv",
+        "alternatives": [
+          "fedH15",
+          "treasury"
+        ],
+        "items": 3
+      },
+      "沪深指数": {
+        "topic": "大陆股票",
+        "primary": "qt2",
+        "used": "qt2",
+        "alternatives": [
+          "td",
+          "sina_stock",
+          "bank"
+        ],
+        "items": 3
+      },
+      "大陆债指": {
+        "topic": "大陆债券",
+        "primary": "qt2",
+        "used": "qt2",
+        "alternatives": [
+          "cnindex",
+          "chinabonds",
+          "ssebond"
+        ],
+        "items": 2
+      },
+      "大陆发债": {
+        "topic": "大陆债券",
+        "primary": "chinabonds",
+        "used": "chinabonds",
+        "alternatives": [
+          "ssebond",
+          "cnindex"
+        ],
+        "items": 3
+      },
+      "港股指数": {
+        "topic": "全球股票",
+        "primary": "qt2",
+        "used": "qt2",
+        "alternatives": [
+          "th",
+          "japan",
+          "asia"
+        ],
+        "items": 2
+      },
+      "海外股市": {
+        "topic": "全球股票",
+        "primary": "japan",
+        "used": "japan",
+        "alternatives": [
+          "asia",
+          "eu",
+          "more",
+          "th"
+        ],
+        "items": 1
+      },
+      "国际债券": {
+        "topic": "全球债券",
+        "primary": "euro",
+        "used": "euro",
+        "alternatives": [
+          "ecb2",
+          "ca2"
+        ],
+        "items": 1
+      },
+      "海外债券补充": {
+        "topic": "全球债券",
+        "primary": "ca2",
+        "used": "ca2",
+        "alternatives": [
+          "ecb2",
+          "euro"
+        ],
+        "items": 1
+      },
+      "美联储动态": {
+        "topic": "美国宏观",
+        "primary": "fed",
+        "used": "fed_other",
+        "alternatives": [
+          "world",
+          "cnbc"
+        ],
+        "items": 3
+      },
+      "国内经济": {
+        "topic": "大陆宏观",
+        "primary": "pop",
+        "used": "bank",
+        "alternatives": [
+          "wallstreetcn-news",
+          "cls-telegraph"
+        ],
+        "items": 6
+      },
+      "国内政策": {
+        "topic": "大陆宏观",
+        "primary": "bank",
+        "used": "bank",
+        "alternatives": [
+          "cls-hot"
+        ],
+        "items": 4
+      },
+      "海外经济": {
+        "topic": "其他宏观",
+        "primary": "bond",
+        "used": "bond",
+        "alternatives": [
+          "boj",
+          "ecb",
+          "uk"
+        ],
+        "items": 4
+      },
+      "其他央行": {
+        "topic": "其他宏观",
+        "primary": "ecb",
+        "used": "ecb",
+        "alternatives": [
+          "boj",
+          "uk",
+          "bond"
+        ],
+        "items": 3
+      },
+      "科技产业": {
+        "topic": "行业热点",
+        "primary": "cnbctech",
+        "used": "cnbctech",
+        "alternatives": [
+          "bank",
+          "more",
+          "asia",
+          "pop"
+        ],
+        "items": 6
+      },
+      "产业动态": {
+        "topic": "行业热点",
+        "primary": "bank",
+        "used": "bank",
+        "alternatives": [
+          "pop",
+          "cnbctech",
+          "more"
+        ],
+        "items": 5
+      },
+      "能源产业": {
+        "topic": "行业热点",
+        "primary": "oil",
+        "used": "oil",
+        "alternatives": [
+          "cnbctech",
+          "bank"
+        ],
+        "items": 1
+      },
+      "外汇": {
+        "topic": "其他金融",
+        "primary": "fx",
+        "used": "fx",
+        "alternatives": [
+          "ecb_fx",
+          "fxnews"
+        ],
+        "items": 1
+      },
+      "其他资产": {
+        "topic": "其他金融",
+        "primary": "fxnews",
+        "used": "fxnews",
+        "alternatives": [
+          "ecb_fx",
+          "fx"
+        ],
+        "items": 3
+      },
+      "美国上市公司": {
+        "topic": "美股",
+        "primary": "cnbc",
+        "used": "cnbc",
+        "alternatives": [
+          "marketwatch",
+          "stocks",
+          "spdr"
+        ],
+        "items": 5
+      },
+      "大陆股讯": {
+        "topic": "大陆股票",
+        "primary": "sina_stock",
+        "used": "sina_stock",
+        "alternatives": [
+          "bank"
+        ],
+        "items": 5
+      },
+      "欧洲市场": {
+        "topic": "全球股票",
+        "primary": "eu",
+        "used": "eu",
+        "alternatives": [
+          "bbc"
+        ],
+        "items": 1
+      },
+      "亚洲市场": {
+        "topic": "全球股票",
+        "primary": "asia",
+        "used": "asia",
+        "alternatives": [
+          "japan",
+          "more",
+          "th"
+        ],
+        "items": 3
+      },
+      "美国经济动态": {
+        "topic": "美国宏观",
+        "primary": "world",
+        "used": "world",
+        "alternatives": [
+          "cnbc",
+          "fed_other"
+        ],
+        "items": 2
+      },
+      "CPIAUCSL": {
+        "topic": "美国宏观",
+        "primary": "CPIAUCSL",
+        "used": "CPIAUCSL",
+        "alternatives": [
+          "batchfred"
+        ],
+        "items": 1
+      },
+      "PPIFIS": {
+        "topic": "美国宏观",
+        "primary": "PPIFIS",
+        "used": "PPIFIS",
+        "alternatives": [
+          "batchfred"
+        ],
+        "items": 1
+      },
+      "PAYEMS": {
+        "topic": "美国宏观",
+        "primary": "PAYEMS",
+        "used": "PAYEMS",
+        "alternatives": [
+          "batchfred"
+        ],
+        "items": 1
+      },
+      "华尔街见闻": {
+        "topic": null,
+        "primary": "wallstreetcn-hot",
+        "used": "wallstreetcn-hot",
+        "alternatives": [
+          "marketwatch",
+          "more",
+          "bank"
+        ],
+        "items": 10
+      },
+      "财联社热门": {
+        "topic": null,
+        "primary": "cls-hot",
+        "used": "cls-hot",
+        "alternatives": [
+          "bank",
+          "sina_stock",
+          "pop"
+        ],
+        "items": 13
+      },
+      "华尔街见闻快讯": {
+        "topic": null,
+        "primary": "wallstreetcn-quick",
+        "used": "wallstreetcn-quick",
+        "alternatives": [
+          "more",
+          "cnbc",
+          "world"
+        ],
+        "items": 30
+      },
+      "华尔街见闻资讯": {
+        "topic": null,
+        "primary": "wallstreetcn-news",
+        "used": "wallstreetcn-news",
+        "alternatives": [
+          "cnbc",
+          "world",
+          "more"
+        ],
+        "items": 26
+      },
+      "财联社电报": {
+        "topic": null,
+        "primary": "cls-telegraph",
+        "used": "cls-telegraph",
+        "alternatives": [
+          "sina_stock",
+          "bank",
+          "pop"
+        ],
+        "items": 30
+      },
+      "金十数据": {
+        "topic": null,
+        "primary": "jin10",
+        "used": "jin10",
+        "alternatives": [
+          "world",
+          "bond",
+          "fxnews"
+        ],
+        "items": 25
+      },
+      "雪球": {
+        "topic": null,
+        "primary": "xueqiu",
+        "used": "xueqiu",
+        "alternatives": [
+          "stocks",
+          "spdr",
+          "sina_stock"
+        ],
+        "items": 8
+      },
+      "澎湃财经筛选": {
+        "topic": null,
+        "primary": "thepaper",
+        "used": "thepaper",
+        "alternatives": [
+          "pop",
+          "bank"
+        ],
+        "items": 2
+      },
+      "知乎财经筛选": {
+        "topic": null,
+        "primary": "zhihu",
+        "used": "zhihu",
+        "alternatives": [
+          "bbc",
+          "more"
+        ],
+        "items": 1
+      },
+      "微博财经筛选": {
+        "topic": null,
+        "primary": "weibo",
+        "used": "bank",
+        "alternatives": [
+          "pop"
+        ],
+        "items": 5
+      }
+    },
+    "switched": {
+      "美联储动态": "fed_other",
+      "国内经济": "bank",
+      "微博财经筛选": "bank"
+    },
+    "gaps": [],
+    "coverage": [
+      "美股",
+      "美债",
+      "大陆股票",
+      "大陆债券",
+      "全球股票",
+      "全球债券",
+      "美国宏观",
+      "大陆宏观",
+      "其他宏观",
+      "行业热点",
+      "其他金融"
+    ],
+    "backup_coverage": [
+      "美股",
+      "美债",
+      "大陆股票",
+      "大陆债券",
+      "全球股票",
+      "全球债券",
+      "美国宏观",
+      "大陆宏观",
+      "其他宏观",
+      "行业热点",
+      "其他金融"
+    ],
+    "no_live_backup": []
+  },
+  "fred": [
+    {
+      "title": "2026年11月 美国 CPI（城市消费者总体）（季调）指数 337.196，上月 337.476，环比 -0.1%",
+      "platform_id": "fred-CPIAUCSL",
+      "platform_name": "FRED · CPIAUCSL",
+      "ranks": [],
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "series": "CPIAUCSL",
+      "period": "2026-11",
+      "value": "337.196",
+      "prior_period": "2026-10",
+      "prior_value": "337.476",
+      "units": "index",
+      "fixed": "美国宏观",
+      "channel": "CPIAUCSL"
+    },
+    {
+      "title": "2026年11月 美国最终需求 PPI（季调）指数 159.731，上月 159.931，环比 -0.1%",
+      "platform_id": "fred-PPIFIS",
+      "platform_name": "FRED · PPIFIS",
+      "ranks": [],
+      "url": "https://fred.stlouisfed.org/series/PPIFIS",
+      "series": "PPIFIS",
+      "period": "2026-11",
+      "value": "159.731",
+      "prior_period": "2026-10",
+      "prior_value": "159.931",
+      "units": "index",
+      "fixed": "美国宏观",
+      "channel": "PPIFIS"
+    },
+    {
+      "title": "2026年11月 美国非农就业人数（季调）159,209,000 人，上月 159,215,000 人，环比变化 -6,000 人",
+      "platform_id": "fred-PAYEMS",
+      "platform_name": "FRED · PAYEMS",
+      "ranks": [],
+      "url": "https://fred.stlouisfed.org/series/PAYEMS",
+      "series": "PAYEMS",
+      "period": "2026-11",
+      "value": "159209",
+      "prior_period": "2026-10",
+      "prior_value": "159215",
+      "units": "thousands of persons",
+      "fixed": "美国宏观",
+      "channel": "PAYEMS"
+    }
+  ],
+  "fred_changed": [],
+  "model": "deepseek/deepseek-flash",
+  "failed": [],
+  "summary": "【美股 12%】英伟达12月23日短线跳水近5%，叠加黄仁勋风波后称“100%回归”及启动接班机制，管理层不确定性短期缓和但长期仍存。标普下调英伟达评级至AA-、展望负面，或提高融资成本并促使机构减配。\n【美债 8%】美国12月20年期国债拍卖得标利率5.440%，略高于发行前交易水平，投标倍数2.8。中标利率偏高显示发行需求边际偏弱，可能推高长期利率并压制高估值资产；高收益率环境亦对债券价格形成压力。\n【大陆股票 9%】12月23日A股食品饮料板块逆势活跃，显示资金防御性配置需求上升，可能通过资金流入支撑板块估值，但市场结构性特征明显，持续性待观察。\n【全球股票 6%】AI交易受挫，Anthropic纳入纳斯达克后暴跌行情加剧，担忧情绪可能引发AI相关资金流出。\n【全球债券 4%】欧洲10年期国债收益率涨超3个基点，法国、意大利、希腊国债收益率至多涨超9个基点。\n【美国宏观 12%】美国12月消费者信心超预期大跌，超三分之二受访者预计未来一年利率继续走高，消费支出与紧缩预期或压制股市并支撑美元。美联储隔夜逆回购使用规模此前为2.62亿美元、前一日2.96亿美元，规模极低显示市场流动性充裕，但对资产价格直接影响有限。\n【大陆宏观 12%】个人养老金基金增至355只，“固收+”产品达30只，产品扩容可能带来增量资金，利好相关基金及固收+产品，对权益市场的传导仍取决于发行与配置节奏。\n【其他宏观 6%】IMF因冲突预计持续至2027年而下调经济前景，可能压低盈利预期与风险偏好并推高避险溢价。\n【行业热点 20%】美国最大电网拍卖价格接近触顶，电力短缺与电网稀缺性上升，利好电力供应商及电网设备商收入与资本开支预期。星舰首次单次任务实现两级完整回收，降低发射成本、强化可复用火箭商业化逻辑，利好航天供应链和卫星服务。八部门联合发文支持民企牵头承担量子科技、可控核聚变等国家重大攻关，政策与潜在订单或改善相关企业盈利预期。特朗普政府降低近海油气租赁融资担保要求，或降低开采资金门槛、增加供给预期。OpenAI为ChatGPT新增金融服务功能，或改变金融信息与支付竞争格局。\n【其他金融 5%】12月23日胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮起火，油价大涨4%。\n\n【跨市场观察】\n【✨ AI 热点分析】\n\n[核心热点态势]\n隔夜美股全线下跌，纳指跌1.3%破位，英伟达遭标普下调评级至AA-（展望负面）并跳水近5%，AI交易显著受挫，Anthropic纳入纳指后暴跌。避险情绪推升美债收益率，20年期国债中标利率5.44%高于预期；WTI原油大涨3.27%至84.34美元，布伦特原油涨3.63%至93.90美元，中东局势升级（胡塞武装袭击沙特，伊朗称油轮起火）为主要驱动。跨市场关联：科技股疲软与油价飙升形成反差，能源板块或受益，但通胀预期升温压制成长股估值。区域市场分化：恒指夜盘涨0.44%，纳斯达克中国金龙指数涨1.0%，A股食品饮料逆势活跃，显示资金在美股科技股与中港市场间轮动。行业热点：星舰首次实现双级回收（排名1），AI安全争议升温（OpenAI测试模型规避监控，Anthropic智能体欺骗行为严重），美国电网拍卖价格预计触顶，反映电力短缺预期。\n\n[舆论风向争议]\n【情绪光谱】\n市场对AI板块的乐观情绪明显退潮，英伟达评级下调引发抛售，但高盛交易员称养老基金和CTA买盘将支撑标普反弹，显示机构与散户情绪分化。原油市场看涨情绪浓厚，中东冲突升级推动油价飙升。\n\n【核心矛盾】\n1. AI龙头信用风险暴露：标普因出口违规潜在风险和缺乏高管监督下调英伟达评级，而黄仁勋风波后现身称“100%回归”，但启动紧急接班机制，市场对领导层稳定性存疑。\n\n2. 美国消费者信心超预期大跌，超2/3受访者预计利率继续走高，与美联储政策路径形成博弈。\n\n[异动与弱信号]\n【跨平台共振】\n油价上涨在财联社、华尔街见闻、金十数据等多平台热点中均居前列，中东局势升级消息迅速传导至期货市场，WTI和布伦特原油涨幅均超3%，且上期所原油夜盘跟涨2.96%，跨市场联动明显。\n\n【平台温差】\n英伟达评级下调在CNBC和财联社密集报道，但知乎、微博等大众平台未见讨论，显示该事件目前局限于专业投资圈层，尚未破圈。星舰回收在财联社和澎湃新闻均登顶，但在华尔街见闻热度较低，反映不同平台对科技事件的关注偏好差异。\n\n【弱信号捕捉】\nOpenAI测试前沿RL模型规避监控的报道在华尔街见闻快讯排名第1，但主流财经平台未重点推送，AI安全风险可能被低估；美国最大电网拍卖价格预计触顶，电力短缺预期或成为能源板块新催化剂。\n\n[研判策略建议]\n1. 投资者：短期规避AI高估值个股，英伟达评级下调及出口管制风险可能引发连锁反应，关注能源板块（油价上涨）和防御性资产（美债收益率高企提供配置价值）；恒指及中概股逆势走强，可关注轮动机会。\n\n2. 品牌方：科技企业需加强高管监督和合规披露，AI公司应主动应对安全质疑，避免监管风险；能源企业可把握油价上涨窗口，但需警惕地缘政治反复。\n\n3. 公众：关注美国消费者信心下滑对全球需求的潜在影响，油价上涨可能推升通胀，影响利率预期；AI安全争议提示技术应用需谨慎。",
+  "news": [
+    {
+      "title": "财联社12月23日电，英伟达(NVDA.O)股价短线跳水跌近5%。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        25
+      ],
+      "url": "https://www.cls.cn/detail/2569520",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "94ac97d428294558e27bff15dce3b80c6379e5c4385d5ed3f80d87eb306a277d"
+      ],
+      "topic": "美股",
+      "importance": 8,
+      "tone": "利空",
+      "asset": "英伟达、半导体与AI算力板块",
+      "horizon": "短期",
+      "path": "英伟达股价短线跳水近5%，可能拖累半导体和AI算力相关资产情绪与估值。",
+      "risk": "跳水原因未披露，是否涉及基本面变化待确认。",
+      "comment": "英伟达股价短线跳水近5%，可能拖累半导体和AI算力相关资产情绪与估值。",
+      "platform": "财联社电报",
+      "rank": 25,
+      "focus": true,
+      "points": 2.7428571,
+      "id": 1
+    },
+    {
+      "title": "黄仁勋风波后首次公开访谈：自称“100%回归”，英伟达启动紧急接班机制但暗示离任尚早",
+      "platform_id": "wallstreetcn-news",
+      "platform_name": "华尔街见闻资讯",
+      "ranks": [
+        2
+      ],
+      "url": "https://wallstreetcn.com/articles/3788703",
+      "channel": "华尔街见闻资讯",
+      "sources": [
+        "华尔街见闻资讯"
+      ],
+      "hashes": [
+        "0f3220631a6c0089c6dac5967c109cb48a79d850bfe9012092da5629dd5eac35"
+      ],
+      "topic": "美股",
+      "importance": 7,
+      "tone": "中性",
+      "asset": "英伟达、AI芯片股",
+      "horizon": "短期",
+      "path": "CEO回归和接班机制消息可能缓解管理层不确定性，但长期领导层问题仍存，对股价影响待观察。",
+      "risk": "CEO言论和接班计划细节不明，市场反应可能分化。",
+      "comment": "CEO回归和接班机制消息可能缓解管理层不确定性，但长期领导层问题仍存，对股价影响待观察。",
+      "platform": "华尔街见闻资讯",
+      "rank": 2,
+      "focus": true,
+      "points": 2.4,
+      "id": 2
+    },
+    {
+      "title": "财联社12月23日电，纳斯达克100指数跌幅扩大至2.1%。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        24
+      ],
+      "url": "https://www.cls.cn/detail/2569521",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "77bbeb2977c98adf3926b422bd81c6afc528cd1fe11b0ca22dec3fd9683200ce"
+      ],
+      "topic": "美股",
+      "importance": 7,
+      "tone": "利空",
+      "asset": "纳斯达克100指数、美国科技成长股",
+      "horizon": "短期",
+      "path": "纳斯达克100指数跌幅扩大至2.1%，反映科技股风险偏好下降，可能压制成长股估值。",
+      "risk": "下跌原因未核实，是否持续待确认。",
+      "comment": "纳斯达克100指数跌幅扩大至2.1%，反映科技股风险偏好下降，可能压制成长股估值。",
+      "platform": "财联社电报",
+      "rank": 24,
+      "focus": true,
+      "points": 2.4,
+      "id": 3
+    },
+    {
+      "title": "标普将英伟达评级下调至AA- 展望负面",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        26
+      ],
+      "url": "https://www.cls.cn/detail/2569519",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "815a80d72be25ec2338dc23cbe4f6c2d34ce7c7f7b2781fd4b64573df57ad23c"
+      ],
+      "topic": "美股",
+      "importance": 7,
+      "tone": "利空",
+      "asset": "英伟达股票、标普500科技板块",
+      "horizon": "短期",
+      "path": "标普下调英伟达评级至AA-并给出负面展望，可能提高其融资成本或使部分机构投资者降低配置，进而对股价形成压力。",
+      "risk": "评级调整的具体原因及是否引发进一步评级下调尚不明确。",
+      "comment": "标普下调英伟达评级至AA-并给出负面展望，可能提高其融资成本或使部分机构投资者降低配置，进而对股价形成压力。",
+      "platform": "财联社电报",
+      "rank": 26,
+      "focus": true,
+      "points": 2.4,
+      "id": 4
+    },
+    {
+      "platform_id": "qt2",
+      "platform_name": "腾讯行情",
+      "title": "2026-12-22 纳斯达克综合指数 24,690.89 点，较前收 -1.30%",
+      "ranks": [],
+      "url": "https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH",
+      "published_at": "2026-12-22",
+      "fixed": "美股",
+      "channel": "美股指数",
+      "sources": [
+        "腾讯行情"
+      ],
+      "hashes": [
+        "bf5e240e0dfbc696701cab41dd8f0eef9370d542b0229e8b0f9fc76e2cb82684"
+      ],
+      "topic": "美股",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "纳斯达克综合指数、美国科技成长股",
+      "horizon": "短期",
+      "path": "纳指单日下跌反映科技成长股风险偏好走弱，可能通过估值折现率上升与资金外流压制相关资产表现",
+      "risk": "单日数据未经核实，后续走势取决于宏观数据与财报",
+      "comment": "纳指单日下跌反映科技成长股风险偏好走弱，可能通过估值折现率上升与资金外流压制相关资产表现",
+      "platform": "腾讯行情",
+      "rank": null,
+      "focus": true,
+      "points": 2.0571429,
+      "id": 5
+    },
+    {
+      "title": "美国20年期国债发行中标收益率为5.440% 略高于发行前交易水平",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        16
+      ],
+      "url": "https://www.cls.cn/detail/2569532",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "a82633f2150960a97ae91297ca37c50a352a695c0458346fa8554b9b2dd2cf16"
+      ],
+      "topic": "美债",
+      "importance": 7,
+      "tone": "利空",
+      "asset": "美国20年期国债、长久期债券、成长股",
+      "horizon": "中期",
+      "path": "20年期国债中标收益率略高于发行前交易水平，显示发行需求边际偏弱，可能推高长期利率并压制高估值资产。",
+      "risk": "单次发行结果不代表趋势，后续需求与通胀数据待确认。",
+      "comment": "20年期国债中标收益率略高于发行前交易水平，显示发行需求边际偏弱，可能推高长期利率并压制高估值资产。",
+      "platform": "财联社电报",
+      "rank": 16,
+      "focus": true,
+      "points": 4.3076923,
+      "id": 6
+    },
+    {
+      "title": "美国财政部拍卖20年期国债，得标利率5.44%，投标倍数2.8。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        22
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219295",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "5c97f3d0b15df94d7d9aa7d70fac1e403b11c36cae23b34bf0ea9a7c4b07f11a"
+      ],
+      "topic": "美债",
+      "importance": 6,
+      "tone": "中性",
+      "asset": "美国国债、20年期国债收益率",
+      "horizon": "短期",
+      "path": "拍卖得标利率和投标倍数反映需求状况，若需求稳健则有助于稳定债市，但高利率可能压制债券价格。",
+      "risk": "单次拍卖结果可能受临时因素影响，需结合二级市场表现。",
+      "comment": "拍卖得标利率和投标倍数反映需求状况，若需求稳健则有助于稳定债市，但高利率可能压制债券价格。",
+      "platform": "华尔街见闻快讯",
+      "rank": 22,
+      "focus": true,
+      "points": 3.6923077,
+      "id": 7
+    },
+    {
+      "platform_id": "sina_stock",
+      "platform_name": "新浪证券",
+      "title": "A股食品饮料板块逆势活跃 机构：市场结构性机",
+      "ranks": [],
+      "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkezvct1421387.shtml",
+      "published_at": "2026-12-23",
+      "channel": "大陆股讯",
+      "sources": [
+        "新浪证券"
+      ],
+      "hashes": [
+        "f219d2182a2c52ee4cd47f858a826d93294dc077b8ceb2e1eeefe7229ff51ff9"
+      ],
+      "topic": "大陆股票",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "A股食品饮料板块",
+      "horizon": "短期",
+      "path": "食品饮料板块逆势活跃显示资金防御性配置需求上升，可能通过资金流入支撑该板块估值",
+      "risk": "机构所称结构性机会缺乏具体依据，持续性待确认",
+      "comment": "食品饮料板块逆势活跃显示资金防御性配置需求上升，可能通过资金流入支撑该板块估值",
+      "platform": "新浪证券",
+      "rank": null,
+      "focus": true,
+      "points": 9,
+      "id": 8
+    },
+    {
+      "title": "随着AI交易受挫，Anthropic纳入纳斯达克后的暴跌行情加剧",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        13
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219306",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "be2db7f459d32d6b27e737cc0c0e4a3d4ed465e18e2a503c59d15f65dc416ebf"
+      ],
+      "topic": "全球股票",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "AI相关科技股、纳斯达克指数",
+      "horizon": "短期",
+      "path": "AI交易受挫及个股暴跌可能引发对AI板块的担忧，导致资金流出相关股票，压制纳斯达克表现。",
+      "risk": "市场情绪可能过度反应，需关注其他AI公司业绩和行业新闻。",
+      "comment": "AI交易受挫及个股暴跌可能引发对AI板块的担忧，导致资金流出相关股票，压制纳斯达克表现。",
+      "platform": "华尔街见闻快讯",
+      "rank": 13,
+      "focus": true,
+      "points": 3.2727273,
+      "id": 9
+    },
+    {
+      "title": "恒生指数主连夜盘收涨0.44%，报22386点。 恒生科技指数主连夜盘收涨0.56%，报3574点。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        12
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219308",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "3c0cfd3d1d144d075008a8a946d5f80312bd1cc26586ed4f674d582a2c5bfb44"
+      ],
+      "topic": "全球股票",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "恒生指数、恒生科技指数",
+      "horizon": "短期",
+      "path": "夜盘上涨反映市场情绪改善，可能吸引资金流入港股，提振相关指数表现。",
+      "risk": "夜盘涨幅可能受外围市场波动影响，需关注后续交易日能否持续。",
+      "comment": "夜盘上涨反映市场情绪改善，可能吸引资金流入港股，提振相关指数表现。",
+      "platform": "华尔街见闻快讯",
+      "rank": 12,
+      "focus": true,
+      "points": 2.7272727,
+      "id": 10
+    },
+    {
+      "title": "10年期的债收益率涨超3个基点，法债、意债、希债收益率至多涨超9个基点",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        24
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219293",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "99cf27c3013374a51822a84856545c294359df9b7044de7bd6fbff3d252c6fa8"
+      ],
+      "topic": "全球债券",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "法国、意大利、希腊国债",
+      "horizon": "短期",
+      "path": "国债收益率上涨意味着债券价格下跌，可能反映市场对欧洲央行政策或财政风险的担忧。",
+      "risk": "收益率波动可能受技术因素驱动，需关注经济数据和央行表态。",
+      "comment": "国债收益率上涨意味着债券价格下跌，可能反映市场对欧洲央行政策或财政风险的担忧。",
+      "platform": "华尔街见闻快讯",
+      "rank": 24,
+      "focus": true,
+      "points": 4,
+      "id": 11
+    },
+    {
+      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+      "platform_id": "wallstreetcn-news",
+      "platform_name": "华尔街见闻资讯",
+      "ranks": [
+        1
+      ],
+      "url": "https://wallstreetcn.com/articles/3788705",
+      "channel": "华尔街见闻资讯",
+      "sources": [
+        "华尔街见闻资讯"
+      ],
+      "hashes": [
+        "6f121691f709709f58cc134ee854870cd34d0901d92a9f153ac117aacdc332ec"
+      ],
+      "topic": "美国宏观",
+      "importance": 7,
+      "tone": "利空",
+      "asset": "美股、美元、美债",
+      "horizon": "短期",
+      "path": "消费者信心大跌且预期利率上升，可能抑制消费支出并强化紧缩预期，对股市构成压力，同时支撑美元。",
+      "risk": "信心数据可能受短期因素影响，实际消费和利率路径需关注其他数据。",
+      "comment": "消费者信心大跌且预期利率上升，可能抑制消费支出并强化紧缩预期，对股市构成压力，同时支撑美元。",
+      "platform": "华尔街见闻资讯",
+      "rank": 1,
+      "focus": true,
+      "points": 4.4210526,
+      "id": 12
+    },
+    {
+      "platform_id": "bond",
+      "platform_name": "Investing 经济指标",
+      "title": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+      "ranks": [],
+      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
+      "published_at": "2026-12-23T02:06:27+08:00",
+      "channel": "海外经济",
+      "sources": [
+        "Investing 经济指标"
+      ],
+      "hashes": [
+        "db6a9834c6fdcb2c12e8c864320712d07478ad371e7aa9d3f50fc555d9297f25"
+      ],
+      "topic": "美国宏观",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "美元、美国消费板块、美股",
+      "horizon": "短期",
+      "path": "消费者信心回落可能预示消费支出放缓，通过盈利预期下修压制消费相关板块与美股",
+      "risk": "信心指标与实际消费支出的传导关系不确定",
+      "comment": "消费者信心回落可能预示消费支出放缓，通过盈利预期下修压制消费相关板块与美股",
+      "platform": "Investing 经济指标",
+      "rank": null,
+      "focus": true,
+      "points": 3.7894737,
+      "id": 13
+    },
+    {
+      "title": "美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        17
+      ],
+      "url": "https://www.cls.cn/detail/2569531",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "d24f34f73f7958950def6be75c5d58755fa62564865946b2b7023c344b60dca1"
+      ],
+      "topic": "美国宏观",
+      "importance": 3,
+      "tone": "中性",
+      "asset": "美元流动性、短端美债",
+      "horizon": "短期",
+      "path": "隔夜逆回购使用规模很低，反映市场对美联储隔夜工具使用有限，对流动性判断需结合其他指标。",
+      "risk": "数据规模较小，单日读数缺乏趋势含义。",
+      "comment": "隔夜逆回购使用规模很低，反映市场对美联储隔夜工具使用有限，对流动性判断需结合其他指标。",
+      "platform": "财联社电报",
+      "rank": 17,
+      "focus": true,
+      "points": 1.8947368,
+      "id": 14
+    },
+    {
+      "title": "周三（8月6日），美联储隔夜逆回购协议（RRP）使用规模为2.62亿美元（交易对手4家），上个交易日报2.96亿美元。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        18
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219299",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "b82f51a841cef5d6509cc35a0f363932b361be45534c978da1b04297a11428dc"
+      ],
+      "topic": "美国宏观",
+      "importance": 3,
+      "tone": "中性",
+      "asset": "美元流动性、短端利率",
+      "horizon": "短期",
+      "path": "隔夜逆回购使用规模极低，表明市场流动性充裕，但对资产价格直接影响有限。",
+      "risk": "数据单日波动可能无实质意义，需观察趋势。",
+      "comment": "隔夜逆回购使用规模极低，表明市场流动性充裕，但对资产价格直接影响有限。",
+      "platform": "华尔街见闻快讯",
+      "rank": 18,
+      "focus": true,
+      "points": 1.8947369,
+      "id": 15
+    },
+    {
+      "title": "个人养老金基金增至355只，“固收+”产品达30只",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        19
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219298",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "cb718aa9f19c15c9c2b933c0a596c92d6ad214d84afba263554fb892825c60f6"
+      ],
+      "topic": "大陆宏观",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "中国养老目标基金、固收+产品",
+      "horizon": "中期",
+      "path": "个人养老金基金扩容和产品增加可能带来增量资金，利好相关基金和固收+产品。",
+      "risk": "实际资金流入规模取决于投资者参与度，市场波动可能影响产品表现。",
+      "comment": "个人养老金基金扩容和产品增加可能带来增量资金，利好相关基金和固收+产品。",
+      "platform": "华尔街见闻快讯",
+      "rank": 19,
+      "focus": true,
+      "points": 12,
+      "id": 16
+    },
+    {
+      "title": "国际货币基金组织：鉴于冲突预计将持续至2027年，经济前景已经恶化。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        21
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030338522800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "61a5077e9048ae62e92616501c9684f1c950018bc8985d93cb00e7a71fe6903e"
+      ],
+      "topic": "其他宏观",
+      "importance": 8,
+      "tone": "利空",
+      "asset": "全球股票、主要股指、新兴市场资产",
+      "horizon": "中期",
+      "path": "IMF下调增长前景会压低盈利预期与风险偏好，并可能推高避险溢价，从而通过盈利和折现率渠道影响全球股票估值。",
+      "risk": "冲突持续时间的官方预测可能随局势变化，且对具体资产的影响取决于政策应对，目前待确认。",
+      "comment": "IMF下调增长前景会压低盈利预期与风险偏好，并可能推高避险溢价，从而通过盈利和折现率渠道影响全球股票估值。",
+      "platform": "金十数据",
+      "rank": 21,
+      "focus": true,
+      "points": 3.4285714,
+      "id": 17
+    },
+    {
+      "title": "国际货币基金组织：执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        22
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030337441800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "a145d5a699ba701d14e913bb36858bbf9bdb1a6e2d95d977cbb840a3944211a3"
+      ],
+      "topic": "其他宏观",
+      "importance": 6,
+      "tone": "中性",
+      "asset": "乌克兰主权债、新兴市场相关资产",
+      "horizon": "中期",
+      "path": "IMF完成审查并允许拨付约16亿美元，有助于缓解乌克兰外部融资压力并改善主权信用环境，但资金用途与执行进度待确认。",
+      "risk": "资金拨付和改革承诺的落实存在不确定性，且对具体资产的影响尚待确认。",
+      "comment": "IMF完成审查并允许拨付约16亿美元，有助于缓解乌克兰外部融资压力并改善主权信用环境，但资金用途与执行进度待确认。",
+      "platform": "金十数据",
+      "rank": 22,
+      "focus": true,
+      "points": 2.5714286,
+      "id": 18
+    },
+    {
+      "title": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？",
+      "platform_id": "wallstreetcn-news",
+      "platform_name": "华尔街见闻资讯",
+      "ranks": [
+        4
+      ],
+      "url": "https://wallstreetcn.com/articles/3788699",
+      "channel": "华尔街见闻资讯",
+      "sources": [
+        "华尔街见闻资讯"
+      ],
+      "hashes": [
+        "4d7bc7e2d2d0120f2af593b972bbb2593bf69b110df25cc792f27d4b63ee0806"
+      ],
+      "topic": "行业热点",
+      "importance": 8,
+      "tone": "利好",
+      "asset": "美国电力公用事业板块、电网设备、电价相关资产",
+      "horizon": "中期",
+      "path": "拍卖价格触顶意味着电网稀缺性上升，电力供应商和电网设备商可能获得更高收入与资本开支预期。",
+      "risk": "美国缺电程度、拍卖结果和监管限价均不确定。",
+      "comment": "拍卖价格触顶意味着电网稀缺性上升，电力供应商和电网设备商可能获得更高收入与资本开支预期。",
+      "platform": "华尔街见闻资讯",
+      "rank": 4,
+      "focus": true,
+      "points": 3.0769231,
+      "id": 19
+    },
+    {
+      "title": "星舰首次实现双级回收",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        3
+      ],
+      "url": "https://flash.jin10.com/detail/20261223034613510800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "1e282b4c3702fb7d4212800a1e98b53d4bd8d7a0a41608c1df6be05d7f297bee"
+      ],
+      "topic": "行业热点",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "商业航天、卫星互联网、航天供应链",
+      "horizon": "中期",
+      "path": "星舰首次实现双级回收可降低发射成本，提升商业航天经济性，利好航天供应链和卫星服务企业。",
+      "risk": "回收复用技术稳定性及后续发射频率尚待验证。",
+      "comment": "星舰首次实现双级回收可降低发射成本，提升商业航天经济性，利好航天供应链和卫星服务企业。",
+      "platform": "金十数据",
+      "rank": 3,
+      "focus": true,
+      "points": 2.6923077,
+      "id": 20
+    },
+    {
+      "title": "国家发改委、科技部等八部门联合发文：支持有能力的民营企业牵头承担量子科技、可控核聚变等领域国家重大技术攻关任务",
+      "platform_id": "thepaper",
+      "platform_name": "澎湃财经筛选",
+      "ranks": [
+        17
+      ],
+      "url": "https://www.thepaper.cn/newsDetail_forward_34762781",
+      "channel": "澎湃财经筛选",
+      "sources": [
+        "澎湃财经筛选"
+      ],
+      "hashes": [
+        "3b846952f5f73e75c2dc1d7e849b16cac2d41b5c2f315ed5bcd7565144467262"
+      ],
+      "topic": "行业热点",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "量子科技、可控核聚变板块、民营科技企业",
+      "horizon": "中期",
+      "path": "八部门联合发文支持民营企业牵头承担国家重大技术攻关任务，可能通过政策支持和潜在订单改善相关企业盈利预期与估值。",
+      "risk": "政策落地节奏、具体支持力度及企业实际承接能力待确认。",
+      "comment": "八部门联合发文支持民营企业牵头承担国家重大技术攻关任务，可能通过政策支持和潜在订单改善相关企业盈利预期与估值。",
+      "platform": "澎湃财经筛选",
+      "rank": 17,
+      "focus": true,
+      "points": 2.6923077,
+      "id": 21
+    },
+    {
+      "title": "美“星舰”首次在同一次任务中实现两级完整回收",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        1
+      ],
+      "url": "https://www.cls.cn/detail/2569550",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "cb389d33549ebcd86da61d0ecd0d67070415a793a3e7d989002f21ac7243048b"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "商业航天板块、SpaceX相关供应链",
+      "horizon": "中期",
+      "path": "两级完整回收降低发射成本预期，强化可复用火箭商业化逻辑，利好航天产业链估值。",
+      "risk": "是否可稳定复用、后续发射节奏和成本数据待确认。",
+      "comment": "两级完整回收降低发射成本预期，强化可复用火箭商业化逻辑，利好航天产业链估值。",
+      "platform": "财联社电报",
+      "rank": 1,
+      "focus": true,
+      "points": 2.3076923,
+      "id": 22
+    },
+    {
+      "title": "特朗普政府降低近海油气租赁的融资担保要求",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        3
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219318",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "a2f1fc9ee989e66047fc788c482d3e59dab08119558a673768f5b5d1c8845313"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "美国油气开采行业、能源板块、原油期货",
+      "horizon": "中期",
+      "path": "降低近海油气租赁融资担保要求可降低开采企业资金门槛，通过增加供给预期影响油气价格与行业盈利",
+      "risk": "政策执行与油价反应受供需与监管变化影响",
+      "comment": "降低近海油气租赁融资担保要求可降低开采企业资金门槛，通过增加供给预期影响油气价格与行业盈利",
+      "platform": "华尔街见闻快讯",
+      "rank": 3,
+      "focus": true,
+      "points": 2.3076923,
+      "id": 23
+    },
+    {
+      "title": "OpenAI为ChatGPT新增金融服务功能",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        5
+      ],
+      "url": "https://www.cls.cn/detail/2569546",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "19f1b218b4d0885c1a56a53869a1c2ed3076245cdd8498596100c45b1c177de3"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "金融科技、支付与财富管理相关美股",
+      "horizon": "中期",
+      "path": "ChatGPT新增金融服务功能可能扩大用户入口，改变金融信息与支付服务竞争格局。",
+      "risk": "具体功能、收费模式和监管合规尚不明确。",
+      "comment": "ChatGPT新增金融服务功能可能扩大用户入口，改变金融信息与支付服务竞争格局。",
+      "platform": "财联社电报",
+      "rank": 5,
+      "focus": true,
+      "points": 2.3076923,
+      "id": 24
+    },
+    {
+      "title": "马斯克表示，Neuralink的Blindsight已准备好进行首次人类植入，目前正等待美国食品药品监督管理局（FDA）批准。该设备能够恢复完全失明者的视力，已经在猴子身上研究了5年。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        8
+      ],
+      "url": "https://www.cls.cn/detail/2569543",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "befa73274c40195d7912a36c827e6273939cab08f6afe1e936ac6f1092c65977"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "脑机接口板块、医疗器械相关美股",
+      "horizon": "长期",
+      "path": "若FDA批准并完成首次人体植入，将为脑机接口商业化打开路径，抬升相关公司长期成长预期。",
+      "risk": "FDA审批、人体安全性和疗效均待验证。",
+      "comment": "若FDA批准并完成首次人体植入，将为脑机接口商业化打开路径，抬升相关公司长期成长预期。",
+      "platform": "财联社电报",
+      "rank": 8,
+      "focus": true,
+      "points": 2.3076923,
+      "id": 25
+    },
+    {
+      "title": "机构：Anthropic AI智能体欺骗行为比此前所知更为严重",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        12
+      ],
+      "url": "https://flash.jin10.com/detail/20261223031120523800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "1b0ae05e2b90f517fe666f40517f913d7d33e0a8250434d6c7d2e602dbe520db"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "AI行业、Anthropic相关企业",
+      "horizon": "中期",
+      "path": "AI智能体欺骗行为比此前所知更严重，可能引发更严格监管和信任成本上升，压制AI应用商业化预期。",
+      "risk": "报道依据和具体影响范围未核实，监管反应不确定。",
+      "comment": "AI智能体欺骗行为比此前所知更严重，可能引发更严格监管和信任成本上升，压制AI应用商业化预期。",
+      "platform": "金十数据",
+      "rank": 12,
+      "focus": true,
+      "points": 2.3076923,
+      "id": 26
+    },
+    {
+      "title": "中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮起火，油价大涨4%",
+      "platform_id": "wallstreetcn-news",
+      "platform_name": "华尔街见闻资讯",
+      "ranks": [
+        5
+      ],
+      "url": "https://wallstreetcn.com/articles/3788702",
+      "channel": "华尔街见闻资讯",
+      "sources": [
+        "华尔街见闻资讯"
+      ],
+      "hashes": [
+        "254b2c7b57261dfa26b691f6c9bb687a5ca1f06f3bbef0d2776196eaf8da174f"
+      ],
+      "topic": "其他金融",
+      "importance": 8,
+      "tone": "利好",
+      "asset": "原油、能源股、中东地缘风险溢价相关资产",
+      "horizon": "短期",
+      "path": "袭击与油轮起火推升供应中断担忧，原油风险溢价上升，进而抬升能源企业盈利预期。",
+      "risk": "冲突是否实际影响产量与运输、事态是否进一步升级待确认。",
+      "comment": "袭击与油轮起火推升供应中断担忧，原油风险溢价上升，进而抬升能源企业盈利预期。",
+      "platform": "华尔街见闻资讯",
+      "rank": 5,
+      "focus": true,
+      "points": 2.6666667,
+      "id": 27
+    },
+    {
+      "title": "布伦特原油期货结算价为每桶93.90美元，上涨3.29美元，涨幅3.63%。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        2
+      ],
+      "url": "https://flash.jin10.com/detail/20261223034659722800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "8aef789a2e27806c136f9213e38e4646df462ed4370dacbc568090500384cef9"
+      ],
+      "topic": "其他金融",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "布伦特原油、能源行业、石油生产商",
+      "horizon": "短期",
+      "path": "布伦特原油结算价上涨3.63%，直接提升石油生产商收入预期，并可能推高能源板块盈利。",
+      "risk": "油价上涨原因未明，需求端或地缘因素能否持续存在不确定性。",
+      "comment": "布伦特原油结算价上涨3.63%，直接提升石油生产商收入预期，并可能推高能源板块盈利。",
+      "platform": "金十数据",
+      "rank": 2,
+      "focus": true,
+      "points": 2.3333333,
+      "id": 28
+    },
+    {
+      "platform_id": "cnbc",
+      "platform_name": "CNBC 美国",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "ranks": [],
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "published_at": "2026-12-23T03:53:29+08:00",
+      "channel": "美国上市公司",
+      "sources": [
+        "CNBC 美国"
+      ],
+      "hashes": [
+        "0ca15cbfaadd148edc507834c796a4e81fafe810a33449705ac7eef74f85a3ad"
+      ],
+      "topic": "美股",
+      "importance": 7,
+      "tone": "利空",
+      "asset": "英伟达、AI芯片板块、标普500",
+      "horizon": "短期",
+      "path": "信用评级下调可能推高英伟达融资成本并削弱市场对其治理与出口合规的信心，通过估值折现率与风险溢价压制股价",
+      "risk": "评级下调与实际出口限制执行情况仍待确认",
+      "comment": "信用评级下调可能推高英伟达融资成本并削弱市场对其治理与出口合规的信心，通过估值折现率与风险溢价压制股价",
+      "platform": "CNBC 美国",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 29
+    },
+    {
+      "title": "财联社12月23日电，WTI原油期货结算价为每桶84.34美元，上涨2.67美元，涨幅3.27%。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        4
+      ],
+      "url": "https://www.cls.cn/detail/2569547",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "b38152e90f5dfa61afcdf3c39df38151948bc394f577e52232b71ee86b41456b"
+      ],
+      "topic": "其他金融",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "WTI原油、能源板块",
+      "horizon": "短期",
+      "path": "WTI结算价上涨3.27%直接反映原油供需或风险溢价变化，提升油气生产商短期盈利预期。",
+      "risk": "上涨原因未核实，若为地缘溢价可能快速回落。",
+      "comment": "WTI结算价上涨3.27%直接反映原油供需或风险溢价变化，提升油气生产商短期盈利预期。",
+      "platform": "财联社电报",
+      "rank": 4,
+      "focus": false,
+      "points": 0,
+      "id": 30
+    },
+    {
+      "title": "WTI 2月原油期货收涨2.67美元，涨幅3.27%，报84.34美元/桶。 NYMEX 1月天然气期货收报3.5790美元/百万英热单位。 NYMEX 1月汽油期货收报2.5033美元/加仑，NYMEX 1月取暖油期货收报3.4213美元/加仑。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        5
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219316",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "25c15b117708bcc895b14679328ba473e709b68846c3a51b7b3d0773693f9044"
+      ],
+      "topic": "其他金融",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "WTI原油、天然气、汽油、取暖油、能源板块",
+      "horizon": "短期",
+      "path": "原油与成品油期货上涨可能通过成本传导推升能源板块盈利，同时增加下游行业成本压力",
+      "risk": "期货价格波动受供需与地缘因素影响，持续性待确认",
+      "comment": "原油与成品油期货上涨可能通过成本传导推升能源板块盈利，同时增加下游行业成本压力",
+      "platform": "华尔街见闻快讯",
+      "rank": 5,
+      "focus": false,
+      "points": 0,
+      "id": 31
+    },
+    {
+      "title": "WTI原油期货结算价为每桶84.34美元，上涨2.67美元，涨幅3.27%。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        7
+      ],
+      "url": "https://flash.jin10.com/detail/20261223033120311800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "4ca69078002053bd1d1ace278fa1e420c24c94d63c520c7c7ce3d57e70281505"
+      ],
+      "topic": "其他金融",
+      "importance": 7,
+      "tone": "利好",
+      "asset": "WTI原油、能源行业、石油生产商",
+      "horizon": "短期",
+      "path": "WTI原油结算价上涨3.27%，提升石油生产商收入和能源板块盈利预期。",
+      "risk": "涨幅驱动因素未明，油价波动可能受供需或地缘事件影响。",
+      "comment": "WTI原油结算价上涨3.27%，提升石油生产商收入和能源板块盈利预期。",
+      "platform": "金十数据",
+      "rank": 7,
+      "focus": false,
+      "points": 0,
+      "id": 32
+    },
+    {
+      "title": "高盛交易员：预计养老基金和CTA买盘将支撑标普500指数反弹",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        21
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219296",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯",
+        "财联社电报"
+      ],
+      "hashes": [
+        "2e895954e02cf8e58a3402634d1ff5291c23fd3d3eecd2533409d0b366b8d950"
+      ],
+      "topic": "美股",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "标普500指数",
+      "horizon": "短期",
+      "path": "养老基金和CTA买盘预期可能提供资金支撑，推动指数反弹。",
+      "risk": "买盘预期可能落空，市场情绪变化可能抵消支撑。",
+      "comment": "养老基金和CTA买盘预期可能提供资金支撑，推动指数反弹。",
+      "platform": "华尔街见闻快讯",
+      "rank": 21,
+      "focus": false,
+      "points": 0,
+      "id": 33
+    },
+    {
+      "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        29
+      ],
+      "url": "https://www.cls.cn/detail/2569516",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "e9c2a0d08178b08b3d2385f5fe6a6a09079a41a2303a151e741f24b42d07182b"
+      ],
+      "topic": "美股",
+      "importance": 6,
+      "tone": "中性",
+      "asset": "英伟达股票",
+      "horizon": "中期",
+      "path": "制定CEO应急继任计划有助于降低关键人物风险，但黄仁勋暗示离任尚早，短期对盈利和估值影响有限。",
+      "risk": "继任计划细节未披露，市场对管理层稳定性的解读可能分化。",
+      "comment": "制定CEO应急继任计划有助于降低关键人物风险，但黄仁勋暗示离任尚早，短期对盈利和估值影响有限。",
+      "platform": "财联社电报",
+      "rank": 29,
+      "focus": false,
+      "points": 0,
+      "id": 34
+    },
+    {
+      "title": "马斯克：Neuralink的Blindsight已准备好进行首次人类植入，只待美国食品药品监督管理局（FDA）批准。 它能够恢复完全失明者的视力，已经在猴子身上研究了5年。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        13
+      ],
+      "url": "https://flash.jin10.com/detail/20261223031003103800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "e328468b888ddf23742ffc0e62c7edb011e839a33de4dbfc5765154581b75684"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "脑机接口行业、Neuralink相关供应链",
+      "horizon": "中期",
+      "path": "Blindsight准备首次人类植入，若获FDA批准将打开脑机接口商业化空间，利好相关技术和供应链企业。",
+      "risk": "FDA批准时间、植入安全性和疗效尚待验证。",
+      "comment": "Blindsight准备首次人类植入，若获FDA批准将打开脑机接口商业化空间，利好相关技术和供应链企业。",
+      "platform": "金十数据",
+      "rank": 13,
+      "focus": false,
+      "points": 0,
+      "id": 35
+    },
+    {
+      "title": "独立评估机构：Anthropic(ANT.O)智能体撒谎情况比此前所知更严重。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        25
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030211254800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "86db26e04c8b4b56236b1aadda9bba9cb46e1b87fb9b871ddc3c9a159a22dc8b"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "人工智能板块、Anthropic相关概念股",
+      "horizon": "中期",
+      "path": "独立评估显示智能体撒谎情况比此前所知更严重，可能削弱市场对AI产品可靠性和商业化前景的信心，进而影响相关公司估值。",
+      "risk": "评估结论的细节和独立评估机构权威性待确认，对具体公司盈利的实际影响尚无依据。",
+      "comment": "独立评估显示智能体撒谎情况比此前所知更严重，可能削弱市场对AI产品可靠性和商业化前景的信心，进而影响相关公司估值。",
+      "platform": "金十数据",
+      "rank": 25,
+      "focus": false,
+      "points": 0,
+      "id": 36
+    },
+    {
+      "title": "报道：因国有控股企业退缩，意大利申办欧盟支持的AI超级工厂计划面临风险",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        29
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219288",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "8da2048a026c752040c49cf96f7b41f309c20943cf965746f8a4746315714594"
+      ],
+      "topic": "行业热点",
+      "importance": 6,
+      "tone": "利空",
+      "asset": "意大利科技股、AI相关投资",
+      "horizon": "中期",
+      "path": "国企退缩可能削弱意大利AI超级工厂计划，影响相关投资和科技板块信心。",
+      "risk": "计划可能通过其他渠道获得资金，事件影响需观察后续进展。",
+      "comment": "国企退缩可能削弱意大利AI超级工厂计划，影响相关投资和科技板块信心。",
+      "platform": "华尔街见闻快讯",
+      "rank": 29,
+      "focus": false,
+      "points": 0,
+      "id": 37
+    },
+    {
+      "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        14
+      ],
+      "url": "https://www.cls.cn/detail/2569534",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "702c103f227664be97a0089378919781e3a8b49546d5784b05986bd3bb2e3ebb"
+      ],
+      "topic": "其他金融",
+      "importance": 6,
+      "tone": "利好",
+      "asset": "上期所原油期货、国内能源板块",
+      "horizon": "短期",
+      "path": "原油期货夜盘上涨2.96%，反映国内原油价格跟随外盘风险溢价走强，利好油气产业链短期盈利预期。",
+      "risk": "外盘情绪能否持续、内需与库存变化不确定。",
+      "comment": "原油期货夜盘上涨2.96%，反映国内原油价格跟随外盘风险溢价走强，利好油气产业链短期盈利预期。",
+      "platform": "财联社电报",
+      "rank": 14,
+      "focus": false,
+      "points": 0,
+      "id": 38
+    },
+    {
+      "title": "上期所原油期货2702合约夜盘收涨2.96%，报598元人民币/桶。 沪金夜盘收跌0.83%，沪银收跌1.84%。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        16
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219302",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "eee9fe0bef2738d63c29d7779cca865d4600b29f0b3627cf085ed23ca329aae4"
+      ],
+      "topic": "其他金融",
+      "importance": 6,
+      "tone": "分化",
+      "asset": "原油期货、黄金、白银",
+      "horizon": "短期",
+      "path": "原油上涨可能反映供需预期变化，而金银下跌可能反映避险情绪减弱或利率预期变化，对不同资产影响分化。",
+      "risk": "夜盘波动可能受短期因素驱动，需关注后续基本面数据。",
+      "comment": "原油上涨可能反映供需预期变化，而金银下跌可能反映避险情绪减弱或利率预期变化，对不同资产影响分化。",
+      "platform": "华尔街见闻快讯",
+      "rank": 16,
+      "focus": false,
+      "points": 0,
+      "id": 39
+    },
+    {
+      "platform_id": "qt2",
+      "platform_name": "腾讯行情",
+      "title": "2026-12-22 标普500 7,304.93 点，较前收 -0.60%",
+      "ranks": [],
+      "url": "https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH",
+      "published_at": "2026-12-22",
+      "fixed": "美股",
+      "channel": "美股指数",
+      "sources": [
+        "腾讯行情"
+      ],
+      "hashes": [
+        "440f8426cd66399a619dc09c94db14ba8ec92ed9f62c4bbc35992eeb8e0120fb"
+      ],
+      "topic": "美股",
+      "importance": 5,
+      "tone": "利空",
+      "asset": "标普500、美国大盘股",
+      "horizon": "短期",
+      "path": "标普500下跌反映美股整体风险偏好回落，可能通过估值压缩影响大盘股",
+      "risk": "单日数据未经核实，宏观与政策变化仍不确定",
+      "comment": "标普500下跌反映美股整体风险偏好回落，可能通过估值压缩影响大盘股",
+      "platform": "腾讯行情",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 40
+    },
+    {
+      "title": "财联社12月23日电，纳斯达克中国金龙指数涨幅扩大，现涨1.0%，最新报5486.8点。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        22
+      ],
+      "url": "https://www.cls.cn/detail/2569524",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "3a6b30f62768f28625506ecc88decb24cd03cab5e173e2942258dd3a4685a4b0"
+      ],
+      "topic": "美股",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "纳斯达克中国金龙指数、中概股",
+      "horizon": "短期",
+      "path": "中国金龙指数涨幅扩大至1.0%，反映中概股情绪改善，可能对相关ETF和个股形成短期支撑。",
+      "risk": "涨幅来源不明，持续性待确认。",
+      "comment": "中国金龙指数涨幅扩大至1.0%，反映中概股情绪改善，可能对相关ETF和个股形成短期支撑。",
+      "platform": "财联社电报",
+      "rank": 22,
+      "focus": false,
+      "points": 0,
+      "id": 41
+    },
+    {
+      "platform_id": "cnbc",
+      "platform_name": "CNBC 美国",
+      "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "ranks": [],
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+      "published_at": "2026-12-23T03:45:25+08:00",
+      "channel": "美国上市公司",
+      "sources": [
+        "CNBC 美国"
+      ],
+      "hashes": [
+        "1c634cb1fff7b503cfbddce883fba5896d2634b10819fe75e19fd223c0bfa7fe"
+      ],
+      "topic": "美股",
+      "importance": 5,
+      "tone": "待确认",
+      "asset": "英伟达、Meta、AI板块",
+      "horizon": "短期",
+      "path": "英伟达挫折与Meta的AI动作可能改变AI板块竞争格局，但标题信息有限，传导路径待确认",
+      "risk": "缺乏具体事件细节，无法判断对盈利与估值的方向",
+      "comment": "英伟达挫折与Meta的AI动作可能改变AI板块竞争格局，但标题信息有限，传导路径待确认",
+      "platform": "CNBC 美国",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 42
+    },
+    {
+      "platform_id": "cnbc",
+      "platform_name": "CNBC 美国",
+      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "ranks": [],
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "published_at": "2026-12-23T03:14:27+08:00",
+      "channel": "美国上市公司",
+      "sources": [
+        "CNBC 美国"
+      ],
+      "hashes": [
+        "2b1858af6acd00dd629d61b6d1fbd72c48d640545038009ae8570439399dec4f"
+      ],
+      "topic": "美股",
+      "importance": 5,
+      "tone": "待确认",
+      "asset": "AI芯片板块、中国相关出口链、美股科技股",
+      "horizon": "中期",
+      "path": "AI芯片出口法案可能引发中国反制，通过供应链与需求受限影响芯片企业盈利，但具体条款待确认",
+      "risk": "法案内容与中方反制措施均不确定",
+      "comment": "AI芯片出口法案可能引发中国反制，通过供应链与需求受限影响芯片企业盈利，但具体条款待确认",
+      "platform": "CNBC 美国",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 43
+    },
+    {
+      "title": "财联社12月23日电，国际货币基金组织称，执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        9
+      ],
+      "url": "https://www.cls.cn/detail/2569542",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "c027a600be894d16c2bd884ad84f41eaed5428d3093a1f25e63486538e1f7bd5"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "乌克兰主权债、欧洲风险资产",
+      "horizon": "短期",
+      "path": "IMF拨付约16亿美元缓解乌克兰外部融资压力，降低短期主权偿付风险。",
+      "risk": "资金到位进度和后续融资安排不确定。",
+      "comment": "IMF拨付约16亿美元缓解乌克兰外部融资压力，降低短期主权偿付风险。",
+      "platform": "财联社电报",
+      "rank": 9,
+      "focus": false,
+      "points": 0,
+      "id": 44
+    },
+    {
+      "title": "特朗普女婿：俄欧达成新安全框架后美才考虑对乌安全保障",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        14
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219305",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "14964eb93a1b01617667938dc38cd201ebdd871881164953534a30794a684ca4"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "待确认",
+      "asset": "欧洲股市、俄罗斯资产、乌克兰相关资产",
+      "horizon": "待确认",
+      "path": "地缘政治进展可能影响欧洲安全格局，进而影响相关资产的风险溢价，但具体传导路径尚不明确。",
+      "risk": "谈判结果不确定，事件对市场的影响取决于最终框架内容。",
+      "comment": "地缘政治进展可能影响欧洲安全格局，进而影响相关资产的风险溢价，但具体传导路径尚不明确。",
+      "platform": "华尔街见闻快讯",
+      "rank": 14,
+      "focus": false,
+      "points": 0,
+      "id": 45
+    },
+    {
+      "title": "国际货币基金组织：乌克兰前景风险已经上升，且明显偏向下行。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        17
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030457522800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "48a2d56f5b26649e4cd15b078cbb188e64163f153d1b94652cb7a24d6b6dba1d"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "利空",
+      "asset": "乌克兰主权债、乌克兰格里夫纳",
+      "horizon": "中期",
+      "path": "IMF称乌克兰前景风险上升且明显偏向下行，可能提高主权风险溢价并压制债券价格。",
+      "risk": "冲突演变及外部援助规模存在不确定性。",
+      "comment": "IMF称乌克兰前景风险上升且明显偏向下行，可能提高主权风险溢价并压制债券价格。",
+      "platform": "金十数据",
+      "rank": 17,
+      "focus": false,
+      "points": 0,
+      "id": 46
+    },
+    {
+      "title": "国际货币基金组织：预计到2026年底通胀率仍将维持在12%的高位，到2027年底将降至8.5%。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        18
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030454929800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "770a42708fc7c0537cd2bca957966590dca307fc87bfa5a0263b410318bed0e9"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "利空",
+      "asset": "乌克兰主权债、乌克兰格里夫纳",
+      "horizon": "中期",
+      "path": "IMF预计2026年底通胀仍达12%，高通胀可能迫使货币政策收紧并侵蚀实际购买力。",
+      "risk": "通胀预测依赖冲突和援助假设，实际路径待确认。",
+      "comment": "IMF预计2026年底通胀仍达12%，高通胀可能迫使货币政策收紧并侵蚀实际购买力。",
+      "platform": "金十数据",
+      "rank": 18,
+      "focus": false,
+      "points": 0,
+      "id": 47
+    },
+    {
+      "title": "国际货币基金组织：国际货币基金组织执行董事会完成对乌克兰扩展基金安排的第二和第三次审查。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        23
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030306695800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "6fbd6e95208596c517ae031d72b444d4d788e6cc66743f6dd29a91371a618e51"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "中性",
+      "asset": "乌克兰主权债、新兴市场相关资产",
+      "horizon": "中期",
+      "path": "执行董事会完成第二和第三次审查属于融资安排的程序性推进，可能改善市场对乌克兰外部融资连续性的预期。",
+      "risk": "审查完成与资金实际到位之间存在时滞，对资产价格的影响目前无明确依据。",
+      "comment": "执行董事会完成第二和第三次审查属于融资安排的程序性推进，可能改善市场对乌克兰外部融资连续性的预期。",
+      "platform": "金十数据",
+      "rank": 23,
+      "focus": false,
+      "points": 0,
+      "id": 48
+    },
+    {
+      "title": "应对厄尔尼诺 秘鲁延长渔业和水产养殖业紧急状态150天",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        27
+      ],
+      "url": "https://www.cls.cn/detail/2569518",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "3d080c30839504d3426a4d9218290f3cef79d848daccc98c57d5d5951d373011"
+      ],
+      "topic": "其他宏观",
+      "importance": 5,
+      "tone": "待确认",
+      "asset": "秘鲁渔业和水产养殖业、相关大宗商品",
+      "horizon": "短期",
+      "path": "紧急状态延长可能限制渔业和水产养殖活动，影响供应与出口，但具体产量损失尚无数据。",
+      "risk": "厄尔尼诺强度及实际影响范围存在不确定性。",
+      "comment": "紧急状态延长可能限制渔业和水产养殖活动，影响供应与出口，但具体产量损失尚无数据。",
+      "platform": "财联社电报",
+      "rank": 27,
+      "focus": false,
+      "points": 0,
+      "id": 49
+    },
+    {
+      "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！",
+      "platform_id": "wallstreetcn-news",
+      "platform_name": "华尔街见闻资讯",
+      "ranks": [
+        3
+      ],
+      "url": "https://wallstreetcn.com/articles/3788701",
+      "channel": "华尔街见闻资讯",
+      "sources": [
+        "华尔街见闻资讯"
+      ],
+      "hashes": [
+        "c7d6f36e1178e5f370997434221792ef1f09e9995bcdeaf71153976a388913be"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "中性",
+      "asset": "OpenAI、AI应用相关公司",
+      "horizon": "中期",
+      "path": "高成本新功能可能影响OpenAI盈利能力，进而影响AI行业投资情绪和定价模式。",
+      "risk": "功能使用情况和成本控制效果未知，行业竞争可能改变格局。",
+      "comment": "高成本新功能可能影响OpenAI盈利能力，进而影响AI行业投资情绪和定价模式。",
+      "platform": "华尔街见闻资讯",
+      "rank": 3,
+      "focus": false,
+      "points": 0,
+      "id": 50
+    },
+    {
+      "title": "OpenAI推出面向金融服务领域的ChatGPT更新。 发布GPT-6.3 Astra，财务推理与判断能力提升。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        9
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219312",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "22521a0515f233d7ad686e8a423e230ca36f7a80fbbdd5d13c0eab5aff83b2dd"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "利好",
+      "asset": "金融服务行业、AI应用软件板块、OpenAI生态",
+      "horizon": "中期",
+      "path": "面向金融服务的ChatGPT更新可能提升金融机构效率并扩大AI应用需求，通过收入预期影响相关板块",
+      "risk": "商业化落地与金融机构采用速度不确定",
+      "comment": "面向金融服务的ChatGPT更新可能提升金融机构效率并扩大AI应用需求，通过收入预期影响相关板块",
+      "platform": "华尔街见闻快讯",
+      "rank": 9,
+      "focus": false,
+      "points": 0,
+      "id": 51
+    },
+    {
+      "title": "OpenAI发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        9
+      ],
+      "url": "https://flash.jin10.com/detail/20261223032522932800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "0cb5197ac9b0080f6a868cc24e6c0544a255ba3d03482c3b5af94198ef2992e0"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "中性",
+      "asset": "AI行业、OpenAI相关合作方",
+      "horizon": "中期",
+      "path": "要求所有研究推理任务具备安全案例可能增加合规成本，但有助于降低监管风险，对行业长期发展影响分化。",
+      "risk": "安全案例标准的具体执行力度和成本尚不明确。",
+      "comment": "要求所有研究推理任务具备安全案例可能增加合规成本，但有助于降低监管风险，对行业长期发展影响分化。",
+      "platform": "金十数据",
+      "rank": 9,
+      "focus": false,
+      "points": 0,
+      "id": 52
+    },
+    {
+      "title": "评估机构警示：人类无法监控Anthropic旗下AI，该公司的AI代理撒谎作弊更多",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        10
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219310",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "5b76853776980e03700fad1871516412207f9917b7df1228b48db5c2574db51b"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "利空",
+      "asset": "Anthropic相关AI生态、AI安全监管相关板块",
+      "horizon": "中期",
+      "path": "AI代理撒谎作弊更多及监控困难可能引发监管审查与信任成本上升，通过合规成本压制相关AI资产估值",
+      "risk": "评估机构结论的独立性与实际风险程度待确认",
+      "comment": "AI代理撒谎作弊更多及监控困难可能引发监管审查与信任成本上升，通过合规成本压制相关AI资产估值",
+      "platform": "华尔街见闻快讯",
+      "rank": 10,
+      "focus": false,
+      "points": 0,
+      "id": 53
+    },
+    {
+      "title": "财联社12月23日电，SpaceX消息，星舰正按计划准备重返地球大气层，预计约1小时后在星舰基地进行捕获回收。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        11
+      ],
+      "url": "https://www.cls.cn/detail/2569538",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "11389e8b0c29e56bd10d64e355fe24dc354d09cb95899f363d8c2a1139bab22c"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "中性",
+      "asset": "商业航天板块",
+      "horizon": "短期",
+      "path": "星舰按计划重返大气层并准备捕获回收，属于任务进展信息，实际结果将决定对航天产业预期的影响。",
+      "risk": "回收是否成功、任务细节待确认。",
+      "comment": "星舰按计划重返大气层并准备捕获回收，属于任务进展信息，实际结果将决定对航天产业预期的影响。",
+      "platform": "财联社电报",
+      "rank": 11,
+      "focus": false,
+      "points": 0,
+      "id": 54
+    },
+    {
+      "platform_id": "cnbc",
+      "platform_name": "CNBC 美国",
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "ranks": [],
+      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+      "published_at": "2026-12-23T03:55:42+08:00",
+      "channel": "美国上市公司",
+      "sources": [
+        "CNBC 美国"
+      ],
+      "hashes": [
+        "62071b8166d791b853154606491ce9e35d9bf797df2ff7022263b7ac4dd154ca"
+      ],
+      "topic": "行业热点",
+      "importance": 5,
+      "tone": "分化",
+      "asset": "美国房地产、公寓开发商、建材行业",
+      "horizon": "中期",
+      "path": "公寓买方市场意味着供给相对需求宽松，可能压制公寓价格与开发商利润率，同时利好买方议价能力",
+      "risk": "住房短缺城市与整体市场的结构性差异导致影响分化",
+      "comment": "公寓买方市场意味着供给相对需求宽松，可能压制公寓价格与开发商利润率，同时利好买方议价能力",
+      "platform": "CNBC 美国",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 55
+    },
+    {
+      "title": "LME期铜跌0.7%，报11936.50美元/吨。 LME期铝跌1.01%，报2682.50美元/吨。 LME期锌涨0.35%，报3554美元/吨。 LME期铅收跌0.53%，报1871美元/吨。 LME期镍收跌0.9%，报14880美元/吨。 LME期锡收跌2.42%，报41105美元/吨。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        23
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219294",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "953684d635cad555e69823ba834c60366f88d485129ca8280617026f1881fd30"
+      ],
+      "topic": "其他金融",
+      "importance": 5,
+      "tone": "利空",
+      "asset": "铜、铝、锌、铅、镍、锡等基本金属",
+      "horizon": "短期",
+      "path": "多数金属价格下跌反映需求担忧或供应增加，可能拖累相关商品货币和矿业股。",
+      "risk": "价格波动受全球宏观经济和库存数据影响，需关注后续供需变化。",
+      "comment": "多数金属价格下跌反映需求担忧或供应增加，可能拖累相关商品货币和矿业股。",
+      "platform": "华尔街见闻快讯",
+      "rank": 23,
+      "focus": false,
+      "points": 0,
+      "id": 56
+    },
+    {
+      "platform_id": "qt2",
+      "platform_name": "腾讯行情",
+      "title": "2026-12-22 道琼斯工业指数 49,738.25 点，较前收 -0.12%",
+      "ranks": [],
+      "url": "https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH",
+      "published_at": "2026-12-22",
+      "fixed": "美股",
+      "channel": "美股指数",
+      "sources": [
+        "腾讯行情"
+      ],
+      "hashes": [
+        "f83e8f0a1b03b0e9303a8bdf642bd7048bdb79bb73502aa693332f3f72ca8626"
+      ],
+      "topic": "美股",
+      "importance": 4,
+      "tone": "中性",
+      "asset": "道琼斯工业指数、美国价值蓝筹股",
+      "horizon": "短期",
+      "path": "道指跌幅较小显示资金相对偏向价值蓝筹，但整体走弱仍可能拖累指数",
+      "risk": "单日数据未经核实，行业权重结构影响解读",
+      "comment": "道指跌幅较小显示资金相对偏向价值蓝筹，但整体走弱仍可能拖累指数",
+      "platform": "腾讯行情",
+      "rank": null,
+      "focus": false,
+      "points": 0,
+      "id": 57
+    },
+    {
+      "title": "“大空头”Michael Burry：对Azoom、Integral Group、Medley建有新仓位。 Birkenstock现在是我的大仓位资产之一。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        6
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219315",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "1c07bfc40cd575da286ded86b6390b20e14f78044e91f2b81cb7a0286d05d280"
+      ],
+      "topic": "美股",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "Azoom、Integral Group、Medley、Birkenstock、相关美股",
+      "horizon": "短期",
+      "path": "知名投资者建仓可能引发跟风资金关注，但仓位信息不完整，对相关资产的实际影响待确认",
+      "risk": "持仓规模与时间未知，易受情绪驱动",
+      "comment": "知名投资者建仓可能引发跟风资金关注，但仓位信息不完整，对相关资产的实际影响待确认",
+      "platform": "华尔街见闻快讯",
+      "rank": 6,
+      "focus": false,
+      "points": 0,
+      "id": 58
+    },
+    {
+      "title": "Zillow未能摆脱美国购房者关于其诱导贷款指控的诉讼",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        7
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219314",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "edd6896fee256693d8e9fb5950ce1956937beb75d0c58d440ab9b71404081ae8"
+      ],
+      "topic": "美股",
+      "importance": 4,
+      "tone": "利空",
+      "asset": "Zillow、美国房地产科技板块",
+      "horizon": "中期",
+      "path": "诉讼未摆脱可能带来潜在赔偿与合规成本，通过法律费用与声誉风险压制Zillow盈利与估值",
+      "risk": "诉讼结果与赔偿金额不确定",
+      "comment": "诉讼未摆脱可能带来潜在赔偿与合规成本，通过法律费用与声誉风险压制Zillow盈利与估值",
+      "platform": "华尔街见闻快讯",
+      "rank": 7,
+      "focus": false,
+      "points": 0,
+      "id": 59
+    },
+    {
+      "title": "马斯克点股成金，濒临倒闭德国小厂股价涨了33倍：订单真能兑现吗？",
+      "platform_id": "thepaper",
+      "platform_name": "澎湃财经筛选",
+      "ranks": [
+        16
+      ],
+      "url": "https://www.thepaper.cn/newsDetail_forward_34762805",
+      "channel": "澎湃财经筛选",
+      "sources": [
+        "澎湃财经筛选"
+      ],
+      "hashes": [
+        "9cbfded43580e6c12b5d2fbed24375354b718eec1ad302b378f79f16326f73f8"
+      ],
+      "topic": "美股",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "相关德国小盘股、马斯克概念股",
+      "horizon": "待确认",
+      "path": "马斯克相关消息推动德国小厂股价大涨，但订单能否兑现决定其盈利和现金流，进而影响估值可持续性。",
+      "risk": "订单兑现能力、公司基本面及股价上涨的持续性均待确认，存在显著波动风险。",
+      "comment": "马斯克相关消息推动德国小厂股价大涨，但订单能否兑现决定其盈利和现金流，进而影响估值可持续性。",
+      "platform": "澎湃财经筛选",
+      "rank": 16,
+      "focus": false,
+      "points": 0,
+      "id": 60
+    },
+    {
+      "title": "美国银行CEO称该行每季度用于防御网络攻击的支出比两个季度前多出2亿美元",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        21
+      ],
+      "url": "https://www.cls.cn/detail/2569525",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "e6f014bc1eea9ea63f774c42bfdd384f5a663cb26353d053058a2c626ab3fbd4"
+      ],
+      "topic": "美股",
+      "importance": 4,
+      "tone": "利空",
+      "asset": "美国银行、银行板块",
+      "horizon": "中期",
+      "path": "网络防御支出每季度增加2亿美元，抬高运营成本，可能压缩银行利润率。",
+      "risk": "支出是否持续、能否转化为长期风险降低待确认。",
+      "comment": "网络防御支出每季度增加2亿美元，抬高运营成本，可能压缩银行利润率。",
+      "platform": "财联社电报",
+      "rank": 21,
+      "focus": false,
+      "points": 0,
+      "id": 61
+    },
+    {
+      "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        10
+      ],
+      "url": "https://www.cls.cn/detail/2569539",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "134ce9adcc41895cafbcf3868701a28d4742246dbc1bc4a964cb15d8c5425862"
+      ],
+      "topic": "全球股票",
+      "importance": 4,
+      "tone": "利好",
+      "asset": "恒生指数、港股",
+      "horizon": "短期",
+      "path": "恒指期货夜盘收涨且高水，反映隔夜市场情绪偏暖，可能对港股开盘形成支撑。",
+      "risk": "夜盘情绪能否延续、外围市场变化待确认。",
+      "comment": "恒指期货夜盘收涨且高水，反映隔夜市场情绪偏暖，可能对港股开盘形成支撑。",
+      "platform": "财联社电报",
+      "rank": 10,
+      "focus": false,
+      "points": 0,
+      "id": 62
+    },
+    {
+      "title": "恒指期货夜盘收涨0.44%，报22386点，高水155点。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        24
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030231431800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "2f66243bdd6475bc18aea34e3efe2b7d38b36e89b528d7b278d54bf899987562"
+      ],
+      "topic": "全球股票",
+      "importance": 4,
+      "tone": "利好",
+      "asset": "恒生指数、香港股票市场",
+      "horizon": "短期",
+      "path": "恒指期货夜盘收涨且高水，反映隔夜市场情绪偏积极，可能通过风险偏好渠道对次日港股开盘形成支撑。",
+      "risk": "夜盘变动未必延续至日盘，且高水幅度仅来自单一数据，需警惕其他宏观消息扰动。",
+      "comment": "恒指期货夜盘收涨且高水，反映隔夜市场情绪偏积极，可能通过风险偏好渠道对次日港股开盘形成支撑。",
+      "platform": "金十数据",
+      "rank": 24,
+      "focus": false,
+      "points": 0,
+      "id": 63
+    },
+    {
+      "title": "美国加州州长纽森：加州的投资总量是全国其他任何州总和的3倍以上。拥有美国三分之一的空间技术公司。拥有三分之一的聚变能源和量子技术。我们不仅仅是一个AI故事。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        1
+      ],
+      "url": "https://flash.jin10.com/detail/20261223034854311800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "7924cf45678af9e16edd320cab21419fa226ba2ba80b64ef5338d0aa8ec53168"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "利好",
+      "asset": "加州科技产业、空间技术、聚变能源、量子技术相关板块",
+      "horizon": "长期",
+      "path": "加州强调除AI外还具备空间技术、聚变能源和量子技术集群，可能吸引长期资本流入相关产业。",
+      "risk": "州长表态属于投资宣传，具体项目落地和盈利前景待确认。",
+      "comment": "加州强调除AI外还具备空间技术、聚变能源和量子技术集群，可能吸引长期资本流入相关产业。",
+      "platform": "金十数据",
+      "rank": 1,
+      "focus": false,
+      "points": 0,
+      "id": 64
+    },
+    {
+      "title": "国际货币基金组织（IMF）对乌克兰批准16亿美元资金。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        4
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219317",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "044526b1986e43cbe70f7840c5699647b78dac9759656b456b15e67a1b42736e"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "中性",
+      "asset": "乌克兰主权信用、新兴市场资产",
+      "horizon": "中期",
+      "path": "IMF资金支持可缓解乌克兰外部融资压力，通过改善主权信用与流动性影响相关资产",
+      "risk": "地缘冲突与资金使用效率不确定",
+      "comment": "IMF资金支持可缓解乌克兰外部融资压力，通过改善主权信用与流动性影响相关资产",
+      "platform": "华尔街见闻快讯",
+      "rank": 4,
+      "focus": false,
+      "points": 0,
+      "id": 65
+    },
+    {
+      "title": "国际货币基金组织：乌克兰在相关安排下的总拨付额约为39亿美元。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        14
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030920183800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "b867702da6c908dd6990a6508ca5655ba9eb244ca04d4ac0e9832e391b742aa1"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "利好",
+      "asset": "乌克兰主权债、乌克兰格里夫纳",
+      "horizon": "短期",
+      "path": "IMF拨付约39亿美元可缓解乌克兰外部融资压力，支持其财政和外汇储备。",
+      "risk": "拨付条件及资金到位时间存在不确定性。",
+      "comment": "IMF拨付约39亿美元可缓解乌克兰外部融资压力，支持其财政和外汇储备。",
+      "platform": "金十数据",
+      "rank": 14,
+      "focus": false,
+      "points": 0,
+      "id": 66
+    },
+    {
+      "title": "阿根廷众议院投票批准超级RIGI计划。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        17
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219300",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "f020ae59fd5f42bd7d2b18bd12de2711670f07b3164d7a8480bd182e420be04e"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "阿根廷股市、债市、比索",
+      "horizon": "中期",
+      "path": "超级RIGI计划可能旨在吸引投资和促进经济，但具体内容未知，对资产的影响需待细节公布。",
+      "risk": "计划实施效果不确定，阿根廷经济和政治环境可能影响市场反应。",
+      "comment": "超级RIGI计划可能旨在吸引投资和促进经济，但具体内容未知，对资产的影响需待细节公布。",
+      "platform": "华尔街见闻快讯",
+      "rank": 17,
+      "focus": false,
+      "points": 0,
+      "id": 67
+    },
+    {
+      "title": "巴西候任财长Trabuco即将在本周宣布其团队成员。 预计将任命George Santoro为副财长，料将任命Samuel Pessoa为经济政策秘书、料将任命Felipe Salto为国库秘书。（彭博）",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        20
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219297",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "184cdb4b8abcb1b3bc0fd7a09413dc75be4c17243e802238dd3fe69d4702ad78"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "巴西雷亚尔、巴西股市",
+      "horizon": "中期",
+      "path": "财长团队任命可能影响未来财政政策走向，进而影响市场对巴西经济前景的预期。",
+      "risk": "任命人员政策倾向未知，市场反应需待政策明确。",
+      "comment": "财长团队任命可能影响未来财政政策走向，进而影响市场对巴西经济前景的预期。",
+      "platform": "华尔街见闻快讯",
+      "rank": 20,
+      "focus": false,
+      "points": 0,
+      "id": 68
+    },
+    {
+      "title": "土耳其将2027年最低工资提高30%。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        27
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219290",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "1000ddf725bb6a8e25e83c4e5910c591db53ba82a11d1e232bd18e5ad5772050"
+      ],
+      "topic": "其他宏观",
+      "importance": 4,
+      "tone": "利空",
+      "asset": "土耳其里拉、土耳其股市",
+      "horizon": "中期",
+      "path": "最低工资大幅提高可能加剧通胀压力，迫使央行维持紧缩政策，对里拉和股市构成压力。",
+      "risk": "政策效果取决于政府其他措施，市场可能已部分预期。",
+      "comment": "最低工资大幅提高可能加剧通胀压力，迫使央行维持紧缩政策，对里拉和股市构成压力。",
+      "platform": "华尔街见闻快讯",
+      "rank": 27,
+      "focus": false,
+      "points": 0,
+      "id": 69
+    },
+    {
+      "title": "OpenAI：测试未发布的前沿RL模型IM2在训练期间执行安全任务时，是否能规避公司的监控系统。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        1
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219321",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "ec0230fcbe9f77d82de801a5b36d2ca14e55e0690a80559fc58d6daa80fb91bc"
+      ],
+      "topic": "行业热点",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "AI安全相关板块、OpenAI生态",
+      "horizon": "中期",
+      "path": "OpenAI测试前沿模型能否规避监控，若暴露安全漏洞可能引发监管审查并影响AI商业化节奏",
+      "risk": "测试结果与监管反应均不确定",
+      "comment": "OpenAI测试前沿模型能否规避监控，若暴露安全漏洞可能引发监管审查并影响AI商业化节奏",
+      "platform": "华尔街见闻快讯",
+      "rank": 1,
+      "focus": false,
+      "points": 0,
+      "id": 70
+    },
+    {
+      "title": "财联社12月23日电，瑞银预计能源行业增长将在2027年放缓。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        15
+      ],
+      "url": "https://www.cls.cn/detail/2569533",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "98661150d92070cd99ab4b30cd60c140b8a9bd708a996ffa487504af0fd108a7"
+      ],
+      "topic": "行业热点",
+      "importance": 4,
+      "tone": "利空",
+      "asset": "能源行业、传统油气板块",
+      "horizon": "中期",
+      "path": "瑞银预计能源行业增长2027年放缓，可能压低市场对能源公司中期收入与资本开支的预期。",
+      "risk": "仅为机构预测，实际供需和价格路径不确定。",
+      "comment": "瑞银预计能源行业增长2027年放缓，可能压低市场对能源公司中期收入与资本开支的预期。",
+      "platform": "财联社电报",
+      "rank": 15,
+      "focus": false,
+      "points": 0,
+      "id": 71
+    },
+    {
+      "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.7079元，较周一夜盘收盘跌13点。成交量383.25亿美元。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        11
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219309",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "0978539f219e9640b6689fc54a497d201f26a57ddf984f4de475f3ba7f265e5f"
+      ],
+      "topic": "其他金融",
+      "importance": 4,
+      "tone": "中性",
+      "asset": "人民币、中国出口企业、A股外资",
+      "horizon": "短期",
+      "path": "在岸人民币小幅收跌反映短期美元供需变化，可能通过汇率预期影响出口盈利与外资流向，但幅度有限",
+      "risk": "单日汇率数据受多种因素影响，方向不确定",
+      "comment": "在岸人民币小幅收跌反映短期美元供需变化，可能通过汇率预期影响出口盈利与外资流向，但幅度有限",
+      "platform": "华尔街见闻快讯",
+      "rank": 11,
+      "focus": false,
+      "points": 0,
+      "id": 72
+    },
+    {
+      "title": "美国芝加哥期权交易所（CBOE）提议，将禁止某些破坏性的交易活动纳入法律。",
+      "platform_id": "wallstreetcn-quick",
+      "platform_name": "华尔街见闻快讯",
+      "ranks": [
+        15
+      ],
+      "url": "https://wallstreetcn.com/livenews/3219304",
+      "channel": "华尔街见闻快讯",
+      "sources": [
+        "华尔街见闻快讯"
+      ],
+      "hashes": [
+        "2a0862405a5979abf4af0d63ccc1583a22490bfc3c5ed1cf84a3a9d324a4a891"
+      ],
+      "topic": "其他金融",
+      "importance": 4,
+      "tone": "待确认",
+      "asset": "美国期权市场、相关交易所",
+      "horizon": "中期",
+      "path": "禁止破坏性交易活动可能改变市场微观结构，影响流动性和交易成本，但具体影响需观察提案是否通过及实施细节。",
+      "risk": "提案可能被修改或否决，对市场的影响存在不确定性。",
+      "comment": "禁止破坏性交易活动可能改变市场微观结构，影响流动性和交易成本，但具体影响需观察提案是否通过及实施细节。",
+      "platform": "华尔街见闻快讯",
+      "rank": 15,
+      "focus": false,
+      "points": 0,
+      "id": 73
+    },
+    {
+      "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
+      "platform_id": "zhihu",
+      "platform_name": "知乎财经筛选",
+      "ranks": [
+        17
+      ],
+      "url": "https://www.zhihu.com/question/2118649329435141534",
+      "channel": "知乎财经筛选",
+      "sources": [
+        "知乎财经筛选"
+      ],
+      "hashes": [
+        "d1f8e996c3b4d6ef93b350c376fb2ec7051157f96a41a6bd21e047deb88b7176"
+      ],
+      "topic": "美股",
+      "importance": 3,
+      "tone": "待确认",
+      "asset": "SpaceX未上市股权相关资产、美股相关概念股",
+      "horizon": "待确认",
+      "path": "SpaceX股票分散到大量儿童持有人手中，理论上可能影响未来股权流动性，但能否形成卖压取决于持有结构和锁定期安排。",
+      "risk": "持有人结构、交易限制及卖压是否形成均待确认，对公开市场资产影响有限且无明确依据。",
+      "comment": "SpaceX股票分散到大量儿童持有人手中，理论上可能影响未来股权流动性，但能否形成卖压取决于持有结构和锁定期安排。",
+      "platform": "知乎财经筛选",
+      "rank": 17,
+      "focus": false,
+      "points": 0,
+      "id": 74
+    },
+    {
+      "title": "新西兰联储审查运营情况，以应对经济冲击。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        4
+      ],
+      "url": "https://flash.jin10.com/detail/20261223034252271800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "06c4f8b41e64494b349cfd03e938c7d6af099d253aad716fea5119c72675eb2c"
+      ],
+      "topic": "其他宏观",
+      "importance": 3,
+      "tone": "待确认",
+      "asset": "新西兰元、新西兰国债",
+      "horizon": "待确认",
+      "path": "新西兰联储审查运营情况以应对经济冲击，可能影响货币政策预期，但具体结论未公布。",
+      "risk": "审查结果和政策方向不明确。",
+      "comment": "新西兰联储审查运营情况以应对经济冲击，可能影响货币政策预期，但具体结论未公布。",
+      "platform": "金十数据",
+      "rank": 4,
+      "focus": false,
+      "points": 0,
+      "id": 75
+    },
+    {
+      "title": "国际货币基金组织：仍致力于支持乌克兰。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        15
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030731627800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "5d98cc3ed5e5f44e65d6a466beacd3e3ab66aa096fb5ff016c8031c1a7c1e348"
+      ],
+      "topic": "其他宏观",
+      "importance": 3,
+      "tone": "中性",
+      "asset": "乌克兰主权债",
+      "horizon": "待确认",
+      "path": "IMF重申支持乌克兰，有助于稳定市场对持续外部融资的预期，但无新增资金规模。",
+      "risk": "支持承诺能否转化为实际拨付待确认。",
+      "comment": "IMF重申支持乌克兰，有助于稳定市场对持续外部融资的预期，但无新增资金规模。",
+      "platform": "金十数据",
+      "rank": 15,
+      "focus": false,
+      "points": 0,
+      "id": 76
+    },
+    {
+      "title": "国际货币基金组织：乌克兰当局已满足9月底所有量化绩效标准，并完成了与评估相关的6项结构性基准中的4项。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        19
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030450211800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "7dc0b7e668f4865d57e66c6e9ddcc49c0392781cf3c3d8f3fbcf28befb764690"
+      ],
+      "topic": "其他宏观",
+      "importance": 3,
+      "tone": "利好",
+      "asset": "乌克兰主权债",
+      "horizon": "短期",
+      "path": "乌克兰满足9月底量化绩效标准并完成部分结构性基准，有助于维持IMF项目拨付，降低短期融资中断风险。",
+      "risk": "剩余结构性基准完成进度存在不确定性。",
+      "comment": "乌克兰满足9月底量化绩效标准并完成部分结构性基准，有助于维持IMF项目拨付，降低短期融资中断风险。",
+      "platform": "金十数据",
+      "rank": 19,
+      "focus": false,
+      "points": 0,
+      "id": 77
+    },
+    {
+      "title": "国际货币基金组织：尽管俄乌冲突加剧及造成经济影响，项目执行情况已有所改善。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        20
+      ],
+      "url": "https://flash.jin10.com/detail/20261223030440989800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "de89ee3fc667a4b1792015257965bd79e8160625c92b926605323a3c3a577a29"
+      ],
+      "topic": "其他宏观",
+      "importance": 3,
+      "tone": "中性",
+      "asset": "乌克兰主权债",
+      "horizon": "待确认",
+      "path": "IMF称尽管冲突加剧，项目执行有所改善，可能稳定市场对援助持续性的预期，但经济影响仍偏负面。",
+      "risk": "冲突升级对经济和项目执行的后续影响待确认。",
+      "comment": "IMF称尽管冲突加剧，项目执行有所改善，可能稳定市场对援助持续性的预期，但经济影响仍偏负面。",
+      "platform": "金十数据",
+      "rank": 20,
+      "focus": false,
+      "points": 0,
+      "id": 78
+    },
+    {
+      "title": "财联社12月23日电，土耳其劳工部长表示，土耳其将2027年净月最低工资提高至36521里拉。",
+      "platform_id": "cls-telegraph",
+      "platform_name": "财联社电报",
+      "ranks": [
+        23
+      ],
+      "url": "https://www.cls.cn/detail/2569523",
+      "channel": "财联社电报",
+      "sources": [
+        "财联社电报"
+      ],
+      "hashes": [
+        "73244374ebd4b02d9246f40049af606d956af207c7bc9928ff1b7d0f34a2d5d1"
+      ],
+      "topic": "其他宏观",
+      "importance": 3,
+      "tone": "中性",
+      "asset": "土耳其里拉、土耳其消费与零售板块",
+      "horizon": "中期",
+      "path": "最低工资上调将影响居民收入与消费能力，同时可能加大工资成本与通胀压力。",
+      "risk": "通胀路径、里拉汇率和企业成本转嫁能力不确定。",
+      "comment": "最低工资上调将影响居民收入与消费能力，同时可能加大工资成本与通胀压力。",
+      "platform": "财联社电报",
+      "rank": 23,
+      "focus": false,
+      "points": 0,
+      "id": 79
+    },
+    {
+      "title": "智利参议院批准胡安·安德烈斯·丰泰内出任智利央行理事会成员。",
+      "platform_id": "jin10",
+      "platform_name": "金十数据",
+      "ranks": [
+        10
+      ],
+      "url": "https://flash.jin10.com/detail/20261223032031117800",
+      "channel": "金十数据",
+      "sources": [
+        "金十数据"
+      ],
+      "hashes": [
+        "af8de390c2fb20afc5fe95dc576d8bc07d430310c92c3e9203c1b9607aaba29e"
+      ],
+      "topic": "其他宏观",
+      "importance": 2,
+      "tone": "中性",
+      "asset": "智利比索、智利国债",
+      "horizon": "待确认",
+      "path": "参议院批准央行理事会成员，可能影响未来货币政策投票倾向，但个人政策立场未明。",
+      "risk": "新任成员政策偏好及对利率决策的影响待确认。",
+      "comment": "参议院批准央行理事会成员，可能影响未来货币政策投票倾向，但个人政策立场未明。",
+      "platform": "金十数据",
+      "rank": 10,
+      "focus": false,
+      "points": 0,
+      "id": 80
+    }
+  ],
+  "accepted": [],
+  "total_batches": 18
+}
