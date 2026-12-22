@@ -43,6 +43,7 @@
    - 通过 `mode: status` 确认 `active: true`，观察首个自动班次。
 6. 如需紧急停用：运行 `workflow_dispatch` 选择 `mode: disarm`（将 `state.json` 中 `active` 置为 `false`）。
 7. 如需在非窗口时段手动立即发一版完整简报：运行 `workflow_dispatch` 选择 `mode: run-now`（使用独立槽位 `YYYY-MM-DD/manual-HHMMSS`，不占用 `08`/`20` 槽位锁，同时更新 24h 去重缓存，避免下一班次重复推送）。
+8. **防 60 天不活跃自动暂停**：`.github/workflows/keepalive.yml` 在每月 1 日与 15 日 UTC `02:00`（北京时间 `10:00`）运行；若 `main` 分支距上次提交满 25 天，自动以 `github-actions[bot]` 更新 `.github/keepalive.txt` 保持仓库活跃（不接触任何业务 Secrets，且仅当主工作流为 `disabled_inactivity` 时自动重新启用）。
 
 ## 本地离线测试
 

@@ -1,0 +1,76 @@
+name: Keep Scheduled Workflows Active
+
+on:
+  schedule:
+    # Twice monthly (1st and 15th at 02:00 UTC = 10:00 Beijing) to guarantee
+    # default-branch activity stays strictly under GitHub's 60-day cutoff.
+    - cron: '0 2 1,15 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: trendradar-keepalive
+  cancel-in-progress: false
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Shanghai
+      MIN_INTERVAL_DAYS: '25'
+      TARGET_WORKFLOW: trendradar.yml
+
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Update keepalive heartbeat on main if needed
+        run: |
+          set -euo pipefail
+          LAST_TS=$(git log -1 --format=%ct)
+          NOW_TS=$(date +%s)
+          AGE_DAYS=$(( (NOW_TS - LAST_TS) / 86400 ))
+          echo "Last main commit age: ${AGE_DAYS} day(s) (threshold: ${MIN_INTERVAL_DAYS} day(s))"
+
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$AGE_DAYS" -lt "$MIN_INTERVAL_DAYS" ]; then
+            echo "Recent main activity detected; skipping heartbeat commit."
+            exit 0
+          fi
+
+          mkdir -p .github
+          {
+            echo "keepalive_utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "keepalive_beijing=$(date +%Y-%m-%dT%H:%M:%S%z)"
+            echo "trigger=${{ github.event_name }}"
+            echo "run_id=${{ github.run_id }}"
+          } > .github/keepalive.txt
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/keepalive.txt
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(keepalive): keep scheduled workflows active [skip ci]"
+          git push origin HEAD:main
+
+      - name: Re-enable main workflow only if disabled by inactivity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          STATE=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${TARGET_WORKFLOW}" --jq '.state')
+          echo "${TARGET_WORKFLOW} state: ${STATE}"
+          if [ "$STATE" = "disabled_inactivity" ]; then
+            echo "Re-enabling ${TARGET_WORKFLOW} after inactivity disablement..."
+            gh workflow enable "$TARGET_WORKFLOW"
+          fi

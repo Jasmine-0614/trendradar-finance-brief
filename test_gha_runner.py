@@ -583,12 +583,13 @@ class GitHubActionsRunnerTests(unittest.TestCase):
             ROOT / 'app-sha256.json',
             ROOT / '.gitignore',
             ROOT / '.github' / 'workflows' / 'trendradar.yml',
+            ROOT / '.github' / 'workflows' / 'keepalive.yml',
             ROOT / 'gha_runner.py',
             ROOT / 'test_gha_runner.py',
             ROOT / 'README_GHA.md',
         ]
         upload_files = manifest_files + extra_files
-        self.assertEqual(len(upload_files), 97)
+        self.assertEqual(len(upload_files), 98)
 
         forbidden_names = {'.env', 'state.json', 'finance-sent.cache', 'fred-sent.cache'}
         secret_patterns = [
@@ -645,6 +646,22 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         self.assertEqual(st_after_08['last_slot'], '2026-12-23/08')
         self.assertEqual(len(st_after_08[gha.CACHE[0]]), 13)
         self.assertGreater(len(self.sends[DUMMY[m.keyfile]]), sent_after_manual)
+
+    def test_13_keepalive_workflow_contract(self):
+        ka_path = ROOT / '.github' / 'workflows' / 'keepalive.yml'
+        text = ka_path.read_text(encoding='utf-8')
+        wf = yaml.safe_load(text)
+        triggers = wf.get('on') or wf.get(True)
+        self.assertEqual([item['cron'] for item in triggers['schedule']], ['0 2 1,15 * *'])
+        self.assertIn('workflow_dispatch', triggers)
+        self.assertEqual(wf['permissions'], {'contents': 'write', 'actions': 'write'})
+        self.assertEqual(wf['concurrency'], {'group': 'trendradar-keepalive', 'cancel-in-progress': False})
+        # Never references any repository secrets
+        self.assertNotIn('secrets.', text)
+        # Only re-enables inactivity disablement, never overrides manual disablement
+        self.assertIn('disabled_inactivity', text)
+        self.assertIn('.github/keepalive.txt', text)
+        self.assertIn('github-actions[bot]', text)
 
 
 if __name__ == '__main__':
