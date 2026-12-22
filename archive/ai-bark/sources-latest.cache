@@ -1,0 +1,628 @@
+{
+  "version": "markets-45-30-20-5-v2",
+  "time": "2026-12-23T03:59:15.319488+08:00",
+  "health": {
+    "wallstreetcn-hot": {
+      "status": "ok",
+      "count": 10
+    },
+    "cls-hot": {
+      "status": "ok",
+      "count": 13
+    },
+    "wallstreetcn-quick": {
+      "status": "ok",
+      "count": 30
+    },
+    "wallstreetcn-news": {
+      "status": "ok",
+      "count": 26
+    },
+    "cls-telegraph": {
+      "status": "ok",
+      "count": 30
+    },
+    "jin10": {
+      "status": "ok",
+      "count": 25
+    },
+    "xueqiu": {
+      "status": "ok",
+      "count": 8
+    },
+    "thepaper": {
+      "status": "ok",
+      "count": 2
+    },
+    "zhihu": {
+      "status": "ok",
+      "count": 1
+    },
+    "weibo": {
+      "status": "无合格数据",
+      "count": 0
+    },
+    "CPIAUCSL": {
+      "status": "ok",
+      "count": 1
+    },
+    "PPIFIS": {
+      "status": "ok",
+      "count": 1
+    },
+    "PAYEMS": {
+      "status": "ok",
+      "count": 1
+    },
+    "batchfred": {
+      "status": "ok",
+      "count": 3
+    },
+    "fed": {
+      "status": "无合格数据",
+      "count": 0
+    },
+    "fed_other": {
+      "status": "ok",
+      "count": 4
+    },
+    "ecb": {
+      "status": "ok",
+      "count": 9
+    },
+    "boj": {
+      "status": "ok",
+      "count": 14
+    },
+    "treasury": {
+      "status": "ok",
+      "count": 3
+    },
+    "treasury_csv": {
+      "status": "ok",
+      "count": 3
+    },
+    "marketwatch": {
+      "status": "ok",
+      "count": 10
+    },
+    "cnbc": {
+      "status": "ok",
+      "count": 30
+    },
+    "more": {
+      "status": "ok",
+      "count": 30
+    },
+    "bond": {
+      "status": "ok",
+      "count": 10
+    },
+    "euro": {
+      "status": "ok",
+      "count": 1
+    },
+    "uk": {
+      "status": "ok",
+      "count": 9
+    },
+    "qt2": {
+      "status": "ok",
+      "count": 10
+    },
+    "cnbctech": {
+      "status": "ok",
+      "count": 27
+    },
+    "stocks": {
+      "status": "ok",
+      "count": 10
+    },
+    "ca2": {
+      "status": "ok",
+      "count": 1
+    },
+    "bbc": {
+      "status": "ok",
+      "count": 24
+    },
+    "oil": {
+      "status": "ok",
+      "count": 3
+    },
+    "pop": {
+      "status": "ok",
+      "count": 30
+    },
+    "cnindex": {
+      "status": "ok",
+      "count": 1
+    },
+    "ssebond": {
+      "status": "ok",
+      "count": 20
+    },
+    "bank": {
+      "status": "ok",
+      "count": 195
+    },
+    "chinabonds": {
+      "status": "ok",
+      "count": 25
+    },
+    "ecb2": {
+      "status": "ok",
+      "count": 1
+    },
+    "fx": {
+      "status": "ok",
+      "count": 1
+    },
+    "spdr": {
+      "status": "ok",
+      "count": 43
+    },
+    "td": {
+      "status": "ok",
+      "count": 1
+    },
+    "th": {
+      "status": "ok",
+      "count": 1
+    },
+    "tu": {
+      "status": "ok",
+      "count": 1
+    },
+    "world": {
+      "status": "ok",
+      "count": 10
+    },
+    "sina_stock": {
+      "status": "ok",
+      "count": 141
+    },
+    "fxnews": {
+      "status": "ok",
+      "count": 9
+    },
+    "ecb_fx": {
+      "status": "ok",
+      "count": 1
+    },
+    "asia": {
+      "status": "ok",
+      "count": 4
+    },
+    "eu": {
+      "status": "ok",
+      "count": 4
+    },
+    "japan": {
+      "status": "ok",
+      "count": 1
+    },
+    "fedH15": {
+      "status": "ok",
+      "count": 3
+    }
+  },
+  "routes": {
+    "美股指数": {
+      "topic": "美股",
+      "primary": "qt2",
+      "used": "qt2",
+      "alternatives": [
+        "tu",
+        "spdr",
+        "cnbc"
+      ],
+      "items": 3
+    },
+    "美债曲线": {
+      "topic": "美债",
+      "primary": "treasury_csv",
+      "used": "treasury_csv",
+      "alternatives": [
+        "fedH15",
+        "treasury"
+      ],
+      "items": 3
+    },
+    "沪深指数": {
+      "topic": "大陆股票",
+      "primary": "qt2",
+      "used": "qt2",
+      "alternatives": [
+        "td",
+        "sina_stock",
+        "bank"
+      ],
+      "items": 3
+    },
+    "大陆债指": {
+      "topic": "大陆债券",
+      "primary": "qt2",
+      "used": "qt2",
+      "alternatives": [
+        "cnindex",
+        "chinabonds",
+        "ssebond"
+      ],
+      "items": 2
+    },
+    "大陆发债": {
+      "topic": "大陆债券",
+      "primary": "chinabonds",
+      "used": "chinabonds",
+      "alternatives": [
+        "ssebond",
+        "cnindex"
+      ],
+      "items": 3
+    },
+    "港股指数": {
+      "topic": "全球股票",
+      "primary": "qt2",
+      "used": "qt2",
+      "alternatives": [
+        "th",
+        "japan",
+        "asia"
+      ],
+      "items": 2
+    },
+    "海外股市": {
+      "topic": "全球股票",
+      "primary": "japan",
+      "used": "japan",
+      "alternatives": [
+        "asia",
+        "eu",
+        "more",
+        "th"
+      ],
+      "items": 1
+    },
+    "国际债券": {
+      "topic": "全球债券",
+      "primary": "euro",
+      "used": "euro",
+      "alternatives": [
+        "ecb2",
+        "ca2"
+      ],
+      "items": 1
+    },
+    "海外债券补充": {
+      "topic": "全球债券",
+      "primary": "ca2",
+      "used": "ca2",
+      "alternatives": [
+        "ecb2",
+        "euro"
+      ],
+      "items": 1
+    },
+    "美联储动态": {
+      "topic": "美国宏观",
+      "primary": "fed",
+      "used": "fed_other",
+      "alternatives": [
+        "world",
+        "cnbc"
+      ],
+      "items": 3
+    },
+    "国内经济": {
+      "topic": "大陆宏观",
+      "primary": "pop",
+      "used": "bank",
+      "alternatives": [
+        "wallstreetcn-news",
+        "cls-telegraph"
+      ],
+      "items": 6
+    },
+    "国内政策": {
+      "topic": "大陆宏观",
+      "primary": "bank",
+      "used": "bank",
+      "alternatives": [
+        "cls-hot"
+      ],
+      "items": 4
+    },
+    "海外经济": {
+      "topic": "其他宏观",
+      "primary": "bond",
+      "used": "bond",
+      "alternatives": [
+        "boj",
+        "ecb",
+        "uk"
+      ],
+      "items": 4
+    },
+    "其他央行": {
+      "topic": "其他宏观",
+      "primary": "ecb",
+      "used": "ecb",
+      "alternatives": [
+        "boj",
+        "uk",
+        "bond"
+      ],
+      "items": 3
+    },
+    "科技产业": {
+      "topic": "行业热点",
+      "primary": "cnbctech",
+      "used": "cnbctech",
+      "alternatives": [
+        "bank",
+        "more",
+        "asia",
+        "pop"
+      ],
+      "items": 6
+    },
+    "产业动态": {
+      "topic": "行业热点",
+      "primary": "bank",
+      "used": "bank",
+      "alternatives": [
+        "pop",
+        "cnbctech",
+        "more"
+      ],
+      "items": 5
+    },
+    "能源产业": {
+      "topic": "行业热点",
+      "primary": "oil",
+      "used": "oil",
+      "alternatives": [
+        "cnbctech",
+        "bank"
+      ],
+      "items": 1
+    },
+    "外汇": {
+      "topic": "其他金融",
+      "primary": "fx",
+      "used": "fx",
+      "alternatives": [
+        "ecb_fx",
+        "fxnews"
+      ],
+      "items": 1
+    },
+    "其他资产": {
+      "topic": "其他金融",
+      "primary": "fxnews",
+      "used": "fxnews",
+      "alternatives": [
+        "ecb_fx",
+        "fx"
+      ],
+      "items": 3
+    },
+    "美国上市公司": {
+      "topic": "美股",
+      "primary": "cnbc",
+      "used": "cnbc",
+      "alternatives": [
+        "marketwatch",
+        "stocks",
+        "spdr"
+      ],
+      "items": 5
+    },
+    "大陆股讯": {
+      "topic": "大陆股票",
+      "primary": "sina_stock",
+      "used": "sina_stock",
+      "alternatives": [
+        "bank"
+      ],
+      "items": 5
+    },
+    "欧洲市场": {
+      "topic": "全球股票",
+      "primary": "eu",
+      "used": "eu",
+      "alternatives": [
+        "bbc"
+      ],
+      "items": 1
+    },
+    "亚洲市场": {
+      "topic": "全球股票",
+      "primary": "asia",
+      "used": "asia",
+      "alternatives": [
+        "japan",
+        "more",
+        "th"
+      ],
+      "items": 3
+    },
+    "美国经济动态": {
+      "topic": "美国宏观",
+      "primary": "world",
+      "used": "world",
+      "alternatives": [
+        "cnbc",
+        "fed_other"
+      ],
+      "items": 2
+    },
+    "CPIAUCSL": {
+      "topic": "美国宏观",
+      "primary": "CPIAUCSL",
+      "used": "CPIAUCSL",
+      "alternatives": [
+        "batchfred"
+      ],
+      "items": 1
+    },
+    "PPIFIS": {
+      "topic": "美国宏观",
+      "primary": "PPIFIS",
+      "used": "PPIFIS",
+      "alternatives": [
+        "batchfred"
+      ],
+      "items": 1
+    },
+    "PAYEMS": {
+      "topic": "美国宏观",
+      "primary": "PAYEMS",
+      "used": "PAYEMS",
+      "alternatives": [
+        "batchfred"
+      ],
+      "items": 1
+    },
+    "华尔街见闻": {
+      "topic": null,
+      "primary": "wallstreetcn-hot",
+      "used": "wallstreetcn-hot",
+      "alternatives": [
+        "marketwatch",
+        "more",
+        "bank"
+      ],
+      "items": 10
+    },
+    "财联社热门": {
+      "topic": null,
+      "primary": "cls-hot",
+      "used": "cls-hot",
+      "alternatives": [
+        "bank",
+        "sina_stock",
+        "pop"
+      ],
+      "items": 13
+    },
+    "华尔街见闻快讯": {
+      "topic": null,
+      "primary": "wallstreetcn-quick",
+      "used": "wallstreetcn-quick",
+      "alternatives": [
+        "more",
+        "cnbc",
+        "world"
+      ],
+      "items": 30
+    },
+    "华尔街见闻资讯": {
+      "topic": null,
+      "primary": "wallstreetcn-news",
+      "used": "wallstreetcn-news",
+      "alternatives": [
+        "cnbc",
+        "world",
+        "more"
+      ],
+      "items": 26
+    },
+    "财联社电报": {
+      "topic": null,
+      "primary": "cls-telegraph",
+      "used": "cls-telegraph",
+      "alternatives": [
+        "sina_stock",
+        "bank",
+        "pop"
+      ],
+      "items": 30
+    },
+    "金十数据": {
+      "topic": null,
+      "primary": "jin10",
+      "used": "jin10",
+      "alternatives": [
+        "world",
+        "bond",
+        "fxnews"
+      ],
+      "items": 25
+    },
+    "雪球": {
+      "topic": null,
+      "primary": "xueqiu",
+      "used": "xueqiu",
+      "alternatives": [
+        "stocks",
+        "spdr",
+        "sina_stock"
+      ],
+      "items": 8
+    },
+    "澎湃财经筛选": {
+      "topic": null,
+      "primary": "thepaper",
+      "used": "thepaper",
+      "alternatives": [
+        "pop",
+        "bank"
+      ],
+      "items": 2
+    },
+    "知乎财经筛选": {
+      "topic": null,
+      "primary": "zhihu",
+      "used": "zhihu",
+      "alternatives": [
+        "bbc",
+        "more"
+      ],
+      "items": 1
+    },
+    "微博财经筛选": {
+      "topic": null,
+      "primary": "weibo",
+      "used": "bank",
+      "alternatives": [
+        "pop"
+      ],
+      "items": 5
+    }
+  },
+  "switched": {
+    "美联储动态": "fed_other",
+    "国内经济": "bank",
+    "微博财经筛选": "bank"
+  },
+  "gaps": [],
+  "coverage": [
+    "美股",
+    "美债",
+    "大陆股票",
+    "大陆债券",
+    "全球股票",
+    "全球债券",
+    "美国宏观",
+    "大陆宏观",
+    "其他宏观",
+    "行业热点",
+    "其他金融"
+  ],
+  "backup_coverage": [
+    "美股",
+    "美债",
+    "大陆股票",
+    "大陆债券",
+    "全球股票",
+    "全球债券",
+    "美国宏观",
+    "大陆宏观",
+    "其他宏观",
+    "行业热点",
+    "其他金融"
+  ],
+  "no_live_backup": []
+}
