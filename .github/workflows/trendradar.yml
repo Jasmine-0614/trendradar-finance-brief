@@ -2,10 +2,12 @@ name: TrendRadar Finance Brief
 
 on:
   schedule:
-    # Beijing 08:00 daily (00:00 UTC) -> canonical slot YYYY-MM-DD/08
-    - cron: '0 0 * * *'
-    # Beijing 20:00 daily (12:00 UTC) -> canonical slot YYYY-MM-DD/20
-    - cron: '0 12 * * *'
+    # Beijing 08:03 primary + 08:37 backup daily -> canonical slot YYYY-MM-DD/08 (dodges 00:00 UTC spike)
+    - cron: '3 0 * * *'
+    - cron: '37 0 * * *'
+    # Beijing 20:03 primary + 20:37 backup daily -> canonical slot YYYY-MM-DD/20 (dodges 12:00 UTC spike)
+    - cron: '3 12 * * *'
+    - cron: '37 12 * * *'
   workflow_dispatch:
     inputs:
       mode:

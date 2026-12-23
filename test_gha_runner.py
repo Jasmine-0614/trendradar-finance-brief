@@ -155,7 +155,7 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         # PyYAML parses unquoted `on:` as boolean True
         triggers = wf.get('on') or wf.get(True)
         crons = [item['cron'] for item in triggers['schedule']]
-        self.assertEqual(crons, ['0 0 * * *', '0 12 * * *'])
+        self.assertEqual(crons, ['3 0 * * *', '37 0 * * *', '3 12 * * *', '37 12 * * *'])
         self.assertEqual(wf['permissions'], {'contents': 'write'})
         self.assertEqual(wf['concurrency'], {'group': 'trendradar-finance-state', 'cancel-in-progress': False})
         job = wf['jobs']['trendradar']
@@ -170,44 +170,55 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         )
         self.assertIn("== 'verify'", secret_steps[0]['if'])
         self.assertIn("== 'scheduled'", secret_steps[0]['if'])
+        self.assertIn("== 'run-now'", secret_steps[0]['if'])
 
     def test_02_cron_slots_and_configurable_delay_window(self):
         # Default 60m window matches original 08:00..08:59 and 20:00..20:59
         self.assertEqual(gha.parse_window_minutes(None), 60)
         self.assertEqual(gha.parse_window_minutes(''), 60)
 
-        # Morning cron: on time and edge of 60m window
-        r_on = gha.resolve_slot(dt.datetime(2026, 12, 23, 8, 0, 0, tzinfo=m.zone), '0 0 * * *')
+        # Morning primary (3 0 * * *) & backup (37 0 * * *) crons both map to canonical 08 slot
+        r_on = gha.resolve_slot(dt.datetime(2026, 12, 23, 8, 3, 0, tzinfo=m.zone), '3 0 * * *')
         self.assertEqual(r_on['slot'], '2026-12-23/08')
-        self.assertEqual(r_on['delay_seconds'], 0)
+        self.assertEqual(r_on['delay_seconds'], 180)
 
-        r_edge = gha.resolve_slot(dt.datetime(2026, 12, 23, 8, 59, 59, tzinfo=m.zone), '0 0 * * *')
+        r_bak = gha.resolve_slot(dt.datetime(2026, 12, 23, 8, 37, 5, tzinfo=m.zone), '37 0 * * *')
+        self.assertEqual(r_bak['slot'], '2026-12-23/08')
+
+        r_edge = gha.resolve_slot(dt.datetime(2026, 12, 23, 8, 59, 59, tzinfo=m.zone), '3 0 * * *')
         self.assertEqual(r_edge['slot'], '2026-12-23/08')
         self.assertEqual(r_edge['delay_seconds'], 3599)
 
-        # Delayed 60m (09:00:00) and 75m (09:15:00): rejected at default 60m, accepted at 120m
+        # Delayed 60m (09:00:00) and 231m (11:51:45): rejected at 60m/120m, accepted at 239m
         t_900 = dt.datetime(2026, 12, 23, 9, 0, 0, tzinfo=m.zone)
         t_915 = dt.datetime(2026, 12, 23, 9, 15, 0, tzinfo=m.zone)
-        self.assertIsNone(gha.resolve_slot(t_900, '0 0 * * *', window_minutes=60))
-        self.assertIsNone(gha.resolve_slot(t_915, '0 0 * * *', window_minutes=60))
-        r_del = gha.resolve_slot(t_915, '0 0 * * *', window_minutes=120)
+        t_1151 = dt.datetime(2026, 12, 23, 11, 51, 45, tzinfo=m.zone)
+        self.assertIsNone(gha.resolve_slot(t_900, '3 0 * * *', window_minutes=60))
+        self.assertIsNone(gha.resolve_slot(t_915, '3 0 * * *', window_minutes=60))
+        self.assertIsNone(gha.resolve_slot(t_1151, '3 0 * * *', window_minutes=120))
+        r_del = gha.resolve_slot(t_915, '3 0 * * *', window_minutes=120)
         self.assertEqual(r_del['slot'], '2026-12-23/08')
         self.assertEqual(r_del['delay_seconds'], 4500)
+        self.assertEqual(gha.resolve_slot(t_1151, '37 0 * * *', window_minutes=239)['slot'], '2026-12-23/08')
 
-        # Evening cron: distinct slot 2026-12-23/20, delayed 90m at 21:30
-        t_2000 = dt.datetime(2026, 12, 23, 20, 0, 15, tzinfo=m.zone)
+        # Evening primary (3 12 * * *) & backup (37 12 * * *) map to distinct 20 slot
+        t_2003 = dt.datetime(2026, 12, 23, 20, 3, 15, tzinfo=m.zone)
+        t_2037 = dt.datetime(2026, 12, 23, 20, 37, 0, tzinfo=m.zone)
         t_2130 = dt.datetime(2026, 12, 23, 21, 30, 0, tzinfo=m.zone)
-        self.assertEqual(gha.resolve_slot(t_2000, '0 12 * * *')['slot'], '2026-12-23/20')
-        self.assertIsNone(gha.resolve_slot(t_2130, '0 12 * * *', window_minutes=60))
-        self.assertEqual(gha.resolve_slot(t_2130, '0 12 * * *', window_minutes=120)['slot'], '2026-12-23/20')
+        self.assertEqual(gha.resolve_slot(t_2003, '3 12 * * *')['slot'], '2026-12-23/20')
+        self.assertEqual(gha.resolve_slot(t_2037, '37 12 * * *')['slot'], '2026-12-23/20')
+        self.assertIsNone(gha.resolve_slot(t_2130, '3 12 * * *', window_minutes=60))
+        self.assertEqual(gha.resolve_slot(t_2130, '3 12 * * *', window_minutes=120)['slot'], '2026-12-23/20')
 
         # Cross-cron mismatch must be rejected
-        self.assertIsNone(gha.resolve_slot(t_2000, '0 0 * * *', window_minutes=120))
-        self.assertIsNone(gha.resolve_slot(MORNING, '0 12 * * *', window_minutes=120))
+        self.assertIsNone(gha.resolve_slot(t_2003, '3 0 * * *', window_minutes=239))
+        self.assertIsNone(gha.resolve_slot(t_2003, '37 0 * * *', window_minutes=239))
+        self.assertIsNone(gha.resolve_slot(MORNING, '3 12 * * *', window_minutes=239))
+        self.assertIsNone(gha.resolve_slot(MORNING, '37 12 * * *', window_minutes=239))
 
         # Early trigger rejected
-        self.assertIsNone(gha.resolve_slot(dt.datetime(2026, 12, 23, 7, 59, 59, tzinfo=m.zone), '0 0 * * *'))
-        self.assertIsNone(gha.resolve_slot(dt.datetime(2026, 12, 23, 19, 59, 59, tzinfo=m.zone), '0 12 * * *'))
+        self.assertIsNone(gha.resolve_slot(dt.datetime(2026, 12, 23, 7, 59, 59, tzinfo=m.zone), '3 0 * * *'))
+        self.assertIsNone(gha.resolve_slot(dt.datetime(2026, 12, 23, 19, 59, 59, tzinfo=m.zone), '3 12 * * *'))
 
         # Invalid window / cron expressions fail fast
         for bad in ('0', '-5', '240', 'abc'):
@@ -330,14 +341,15 @@ class GitHubActionsRunnerTests(unittest.TestCase):
     def test_05_duplicate_slot_skipped(self):
         gha.set_active(self._new_git_store('arm'), True)
         items = [make_item(i, '防重测试第') for i in range(6)]
+        t_primary = MORNING.replace(minute=3)
         with patch.object(m, 'collect', side_effect=lambda: make_audit(items)), \
-             patch.object(m, 'stamp', return_value=MORNING):
-            self.assertEqual(gha.scheduled(self._new_git_store('r1'), MORNING, schedule_expr='0 0 * * *'), 0)
+             patch.object(m, 'stamp', return_value=t_primary):
+            self.assertEqual(gha.scheduled(self._new_git_store('r1'), t_primary, schedule_expr='3 0 * * *'), 0)
             sent_first = len(self.sends[DUMMY[m.keyfile]])
             ai_first = self.ai_calls
-            # Duplicate cron run AND manual workflow_dispatch inside same hour both skip
-            self.assertEqual(gha.scheduled(self._new_git_store('r2'), MORNING.replace(minute=15), schedule_expr='0 0 * * *'), 0)
-            self.assertEqual(gha.scheduled(self._new_git_store('r3'), MORNING.replace(minute=30), schedule_expr=''), 0)
+            # Backup cron (37 0 * * *) AND manual workflow_dispatch inside same slot both skip
+            self.assertEqual(gha.scheduled(self._new_git_store('r2'), MORNING.replace(minute=37), schedule_expr='37 0 * * *'), 0)
+            self.assertEqual(gha.scheduled(self._new_git_store('r3'), MORNING.replace(minute=45), schedule_expr=''), 0)
         self.assertEqual(len(self.sends[DUMMY[m.keyfile]]), sent_first)
         self.assertEqual(self.ai_calls, ai_first)
 

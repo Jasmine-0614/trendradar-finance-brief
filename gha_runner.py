@@ -41,7 +41,11 @@ DEFAULT_ARCHIVE_KEEP_DAYS = 30
 
 CRON_TO_BEIJING_HOUR = {
     '0 0 * * *': 8,
+    '3 0 * * *': 8,
+    '37 0 * * *': 8,
     '0 12 * * *': 20,
+    '3 12 * * *': 20,
+    '37 12 * * *': 20,
 }
 COMBINED_CRONS = {'0 0,12 * * *'}
 
@@ -681,7 +685,14 @@ def scheduled(
     _configure_runtime_labels()
     slot_info = resolve_slot(now, schedule_expr=schedule_expr, window_minutes=window_minutes)
     if slot_info is None:
-        print('Skipped outside scheduled window')
+        now_cst = now.replace(tzinfo=m.zone) if now.tzinfo is None else now.astimezone(m.zone)
+        win = parse_window_minutes(window_minutes)
+        print(
+            f'Skipped outside scheduled window '
+            f'(beijing={now_cst.isoformat(timespec="seconds")}, '
+            f'schedule={(schedule_expr or "manual").strip() or "manual"}, '
+            f'window_minutes={win})'
+        )
         return 0
 
     store.sync()
