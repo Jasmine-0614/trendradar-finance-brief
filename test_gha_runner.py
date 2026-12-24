@@ -601,10 +601,12 @@ class GitHubActionsRunnerTests(unittest.TestCase):
             ROOT / '.github' / 'workflows' / 'keepalive.yml',
             ROOT / 'gha_runner.py',
             ROOT / 'test_gha_runner.py',
+            ROOT / 'README.md',
             ROOT / 'README_GHA.md',
+            ROOT / 'AGENTS.md',
         ]
         upload_files = manifest_files + extra_files
-        self.assertEqual(len(upload_files), 98)
+        self.assertEqual(len(upload_files), 100)
 
         forbidden_names = {'.env', 'state.json', 'finance-sent.cache', 'fred-sent.cache'}
         secret_patterns = [
@@ -677,6 +679,22 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         self.assertIn('disabled_inactivity', text)
         self.assertIn('.github/keepalive.txt', text)
         self.assertIn('github-actions[bot]', text)
+
+    def test_14_readme_mermaid_and_agents_rule(self):
+        readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+        match = re.search(r'```mermaid\n(.*?)\n```', readme, re.S)
+        self.assertIsNotNone(match, 'README.md must contain a static Mermaid flowchart block')
+        diagram = match.group(1)
+        self.assertTrue(diagram.startswith('flowchart TD'))
+        for token in ('Cloudflare Workers Cron', 'resolve_slot', 'DeepSeek', 'deliver_bark', 'store.flush'):
+            self.assertIn(token, diagram)
+        # Ensure balanced subgraph/end blocks and no HTML tags inside Mermaid labels
+        self.assertEqual(len(re.findall(r'^\s*subgraph\b', diagram, re.M)), len(re.findall(r'^\s*end\s*$', diagram, re.M)))
+        self.assertNotIn('<br', diagram.lower())
+
+        agents = (ROOT / 'AGENTS.md').read_text(encoding='utf-8')
+        self.assertIn('README.md', agents)
+        self.assertIn('Mermaid', agents)
 
 
 if __name__ == '__main__':
