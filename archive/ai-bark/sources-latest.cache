@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-23T22:52:34.621083+08:00",
+  "time": "2026-12-24T08:01:55.856971+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -36,7 +36,7 @@
     },
     "zhihu": {
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     "weibo": {
       "status": "ok",
@@ -124,7 +124,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     "oil": {
       "status": "ok",
@@ -144,11 +144,11 @@
     },
     "bank": {
       "status": "ok",
-      "count": 245
+      "count": 232
     },
     "chinabonds": {
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     "ecb2": {
       "status": "ok",
@@ -180,7 +180,7 @@
     },
     "sina_stock": {
       "status": "ok",
-      "count": 150
+      "count": 159
     },
     "fxnews": {
       "status": "ok",
@@ -279,7 +279,6 @@
       "alternatives": [
         "asia",
         "eu",
-        "stocks",
         "more",
         "th"
       ],
@@ -321,10 +320,9 @@
       "used": "pop",
       "alternatives": [
         "bank",
-        "wallstreetcn-news",
-        "cls-telegraph"
+        "wallstreetcn-news"
       ],
-      "items": 1
+      "items": 3
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -586,7 +584,7 @@
         "bbc",
         "more"
       ],
-      "items": 2
+      "items": 1
     },
     "微博财经筛选": {
       "topic": null,
