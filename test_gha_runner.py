@@ -154,8 +154,11 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         wf = yaml.safe_load(wf_path.read_text(encoding='utf-8'))
         # PyYAML parses unquoted `on:` as boolean True
         triggers = wf.get('on') or wf.get(True)
-        crons = [item['cron'] for item in triggers['schedule']]
-        self.assertEqual(crons, ['3 0 * * *', '37 0 * * *', '3 12 * * *', '37 12 * * *'])
+        self.assertNotIn('schedule', triggers)
+        self.assertIn('workflow_dispatch', triggers)
+        mode_input = triggers['workflow_dispatch']['inputs']['mode']
+        self.assertEqual(mode_input['default'], 'status')
+        self.assertEqual(mode_input['options'], ['status', 'verify', 'scheduled', 'run-now', 'arm', 'disarm'])
         self.assertEqual(wf['permissions'], {'contents': 'write'})
         self.assertEqual(wf['concurrency'], {'group': 'trendradar-finance-state', 'cancel-in-progress': False})
         job = wf['jobs']['trendradar']

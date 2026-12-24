@@ -4,9 +4,7 @@
 
 ## 运行机制
 
-- **定时调度**：`.github/workflows/trendradar.yml` 注册主备双 UTC cron（避开整点 `:00` 全球队列高峰，并由原子槽位锁保证每班最多推送一次）：
-  - 早报：`3 0 * * *`（北京时间 08:03）+ 备用 `37 0 * * *`（北京时间 08:37）→ 规范槽位 `YYYY-MM-DD/08`
-  - 晚报：`3 12 * * *`（北京时间 20:03）+ 备用 `37 12 * * *`（北京时间 20:37）→ 规范槽位 `YYYY-MM-DD/20`
+- **定时调度**：`.github/workflows/trendradar.yml` 仅保留 `workflow_dispatch` 触发，由外部 **Cloudflare Workers Cron** 在每天 UTC `00:00`（北京时间 `08:00`）与 `12:00`（北京时间 `20:00`）准点调用 `mode=scheduled`（分别映射至规范槽位 `YYYY-MM-DD/08` 与 `YYYY-MM-DD/20`），已移除延迟严重的 GitHub 原生 `on: schedule`。
 - **延迟容忍窗口（可配置）**：通过仓库变量 `TR_SLOT_WINDOW_MINUTES` 配置，默认 **`60`** 分钟（与原 `app/runner.py` 的 `08:00–08:59` / `20:00–20:59` 完全一致），合法范围为 `1`～`239` 分钟。
 - **持久化与原子防重**：状态、槽位锁和滚动归档保存在同一**私有仓库**的独立 orphan 分支 `state` 上：
   - `runtime/state.json`：`active` 总开关、24h 新闻去重 `finance-sent.cache`、FRED 去重 `fred-sent.cache`

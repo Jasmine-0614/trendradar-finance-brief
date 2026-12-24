@@ -1,13 +1,8 @@
 name: TrendRadar Finance Brief
 
 on:
-  schedule:
-    # Beijing 08:03 primary + 08:37 backup daily -> canonical slot YYYY-MM-DD/08 (dodges 00:00 UTC spike)
-    - cron: '3 0 * * *'
-    - cron: '37 0 * * *'
-    # Beijing 20:03 primary + 20:37 backup daily -> canonical slot YYYY-MM-DD/20 (dodges 12:00 UTC spike)
-    - cron: '3 12 * * *'
-    - cron: '37 12 * * *'
+  # Triggered on time at Beijing 08:00 / 20:00 by external Cloudflare Workers Cron
+  # via workflow_dispatch (mode=scheduled). Native GitHub on: schedule removed.
   workflow_dispatch:
     inputs:
       mode:
@@ -43,18 +38,12 @@ jobs:
       TR_STATE_BRANCH: state
       TR_SLOT_WINDOW_MINUTES: ${{ vars.TR_SLOT_WINDOW_MINUTES || '60' }}
       TR_ARCHIVE_KEEP_DAYS: ${{ vars.TR_ARCHIVE_KEEP_DAYS || '30' }}
-      TR_SCHEDULE: ${{ github.event.schedule }}
       GITHUB_RUN_EXECUTION: gha-${{ github.run_id }}-${{ github.run_attempt }}
 
     steps:
       - name: Determine execution mode
         id: mode
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            echo "value=scheduled" >> "$GITHUB_OUTPUT"
-          else
-            echo "value=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
-          fi
+        run: echo "value=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
 
       - name: Checkout repository
         uses: actions/checkout@v4
