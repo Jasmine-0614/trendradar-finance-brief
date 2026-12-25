@@ -1,0 +1,286 @@
+qt2 | 腾讯行情
+1. 2026-12-24 纳斯达克综合指数 25,187.15 点，较前收 +0.63% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#902cf8204d7e0d6d]
+2. 2026-12-24 道琼斯工业指数 50,539.15 点，较前收 +0.86% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#bdc1e0d19f4ed919]
+3. 2026-12-24 标普500 7,430.93 点，较前收 +0.71% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#00c7ced2ba13d873]
+4. 2026-12-24 沪深300 3,929.50 点，较前收 +0.00% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#faf52bf0042e1d2e]
+5. 2026-12-24 上证指数 3,583.72 点，较前收 +0.14% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#8e6f7b72ded7cfca]
+6. 2026-12-24 深证成指 10,478.06 点，较前收 +0.39% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#f67c569bb17f0b4b]
+7. 2026-12-24 上证国债指数 233.77 点，较前收 +0.01% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#a8f32738815247a6]
+8. 2026-12-24 上证企债指数 311.52 点，较前收 +0.00% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#90d30be773fe440a]
+9. 2026-12-24 恒生指数 22,697.41 点，较前收 +0.46% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#012a0aa181c559e4]
+10. 2026-12-24 恒生科技指数 3,621.78 点，较前收 +0.81% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#5cdecb40428bb6be]
+
+treasury_csv | 美国财政部
+1. 2026-12-24 美国2年期国债收益率 4.85%，比 2026-12-23 -1 个基点 [URL:https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv#7192e66dc48092a0]
+2. 2026-12-24 美国10年期国债收益率 5.04%，比 2026-12-23 +1 个基点 [URL:https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv#55b0a738c775e709]
+3. 2026-12-24 美国30年期国债收益率 5.43%，比 2026-12-23 +1 个基点 [URL:https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv#aaee06cc0d19141a]
+
+chinabonds | 中国债券信息网
+1. 【地方政府债券】2026年第十批黑龙江省政府债券发行结果公告 [URL:https://www.chinabond.com.cn/dfz/#/information/listDetail?docPubUrl=https://www.chinabond.com.cn/xxpl/ywzc_fxyfxdh/fxyfxdh_zqzl/zkzl_dfzxxpl/zdfzxxpl_xxplwj/xxplwj_fxjg/202612/t20261224_855672717.json]
+2. 【地方政府债券】2026年第十七批福建省政府债券发行结果公告 [URL:https://www.chinabond.com.cn/dfz/#/information/listDetail?docPubUrl=https://www.chinabond.com.cn/xxpl/ywzc_fxyfxdh/fxyfxdh_zqzl/zkzl_dfzxxpl/zdfzxxpl_xxplwj/xxplwj_fxjg/202612/t20261224_855671496.json]
+3. 企业债券、非金融企业债务融资工具付息兑付及服务费提示2027年1月 [URL:https://www.chinabond.com.cn/xxpl/xxpl_ywgg/ywgg_tgywgg_ath/202612/t20261224_855673675.html]
+
+japan | 日经指数官网
+1. 2026-12-24 日经225收盘 60,615.39 点 [URL:https://indexes.nikkei.co.jp/en/nkave/archives/data]
+
+euro | 欧洲央行
+1. 2026-12-23 欧元区 AAA 级政府债券10年期即期利率 3.295% [URL:https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?lastNObservations=5&format=csvdata]
+
+ca2 | 加拿大央行
+1. 2026-12-23 加拿大10年期基准国债收益率 3.73% [URL:https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?recent=6]
+
+fed_other | 美联储公告
+1. Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect [URL:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm]
+2. Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy [URL:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm]
+3. Federal Reserve Board issues enforcement action with former employee of Heritage State Bank [URL:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm]
+
+pop | 中新网财经
+1. 情绪消费如何撬动大市场？记者多地探访 [URL:https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml]
+2. 把内需潜力变为发展势能 这些赛道增长可期 [URL:https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml]
+3. 中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题 [URL:https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml]
+4. 北京多区推出系列促消费活动迎新年 [URL:https://www.chinanews.com.cn/cj/2026/12-24/10754389.shtml]
+5. 潮头之上——中国经济向新而行的“园区”答卷 [URL:https://www.chinanews.com.cn/cj/2026/12-24/10754440.shtml]
+6. 当电力装备遇上算力浪潮 如何把传统优势转化为“新动能” [URL:https://www.chinanews.com.cn/cj/2026/12-25/10754485.shtml]
+7. 涉水利、交通等多领域 一系列重大工程项目迎关键节点 [URL:https://www.chinanews.com.cn/cj/2026/12-25/10754481.shtml]
+8. 湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道 [URL:https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml]
+
+bank | 第一财经
+1. 伍戈：货币政策如何适度宽松？ [URL:https://www.yicai.com/news/103505005.html]
+2. 爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85% [URL:https://www.yicai.com/news/103504138.html]
+3. 上海网约车供给侧改革，释放一个“非常积极的政策信号” [URL:https://www.yicai.com/news/103504106.html]
+4. 从“垫底”逆袭为领涨龙头，消费板块全靠“类红利”属性支撑？ [URL:https://www.yicai.com/news/103503978.html]
+5. 美三大股指全线收涨，Anthropic创上市以来新高，芯片股承压，稀土股尾盘大逆转，中概股普涨，金银反弹 [URL:https://www.yicai.com/news/103506163.html]
+6. VAST新一代旗舰AI 3D大模型登顶全球权威3D榜单 [URL:https://www.yicai.com/news/103505796.html]
+7. CES前瞻|中国智能硬件出海“下半场”，拼的不只是产品力 [URL:https://www.yicai.com/news/103505576.html]
+8. 大模型加速入局芯片设计，EDA厂商的护城河还稳吗？ [URL:https://www.yicai.com/news/103505575.html]
+9. 陆家嘴金融沙龙2026年第44期圆桌对话：从算力到应用，拆解金融AI落地全链路 [URL:https://www.yicai.com/news/103505456.html]
+10. 第一财经总编辑对话脑虎科技陶虎：脑机接口的创新图谱 [URL:https://www.yicai.com/news/103504539.html]
+11. 深度｜全球顶刊的数据造假，为何在生物医学领域高发 [URL:https://www.yicai.com/news/103506022.html]
+12. 上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 [URL:https://www.yicai.com/news/103506056.html]
+13. 深度追踪|采购加投资输血近6亿，艾布鲁精准扮演中昊芯英“关键先生”？ [URL:https://www.yicai.com/news/103506051.html]
+
+bond | Investing 经济指标
+1. US weekly jobless claims unchanged at historically low levels [URL:https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428]
+2. Natural gas storage dips below forecast, signals rising demand [URL:https://www.investing.com/news/economic-indicators/natural-gas-storage-dips-below-forecast-signals-rising-demand-93CH-5102674]
+3. Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows [URL:https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966]
+4. US new home sales drop to more than four-year low in November [URL:https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594]
+
+ecb | 欧洲央行公告
+1. Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung [URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html]
+2. ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers [URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html]
+3. Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework [URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html]
+
+cnbctech | CNBC 科技
+1. Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann [URL:https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html]
+2. From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 [URL:https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html]
+3. AI is accelerating cyberattacks — experts warn of even more damage in 2027 [URL:https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html]
+4. Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children [URL:https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html]
+5. U.S., China extend trade truce by six months as Trump weighs AI chip export bill [URL:https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html]
+6. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia [URL:https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html]
+
+oil | 美国能源信息署
+1. EU natural gas storage levels are the lowest since 2012 [URL:https://www.eia.gov/todayinenergy/detail.php?id=68645]
+
+fx | 欧洲央行
+1. 2026-12-24 欧元参考汇率，1 欧元兑 1.0695 美元、7.1433 元人民币、173.21 日元 [URL:https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml]
+
+fxnews | Investing 外汇
+1. Dollar eases as China trade truce lifts yuan, inflation limits losses [URL:https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658]
+2. Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve [URL:https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966]
+3. RBI sells net $23.8B in forex market in October [URL:https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862]
+
+cnbc | CNBC 美国
+1. UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says [URL:https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html]
+2. Business is booming in the year-round Christmas town [URL:https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html]
+3. Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback [URL:https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html]
+4. Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann [URL:https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html]
+5. Jim Cramer says these 5 stocks would make great Christmas gifts for your kids [URL:https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html]
+
+sina_stock | 新浪证券
+1. 两大交易所：将研究推出REITs ETF产品 [URL:https://finance.sina.com.cn/stock/zqgd/2026-12-25/doc-inkfhyfr6610623.shtml]
+2. “巨无霸”ETF举牌潮起 大象起舞影响几何 [URL:https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiik1139444.shtml]
+3. A股成交额创今年以来新低 市场演绎结构性行情 [URL:https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxn7194488.shtml]
+4. 股海导航_2026年12月25日_沪深股 [URL:https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfhyfk7093075.shtml]
+5. 股海导航_2026年12月25日_沪深股市公告与交易提示 [URL:https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfhyfk7093075.shtml]
+
+eu | CNBC 欧洲
+1. Scared of getting fired by AI? In Europe, it could soon be banned [URL:https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html]
+
+asia | CNBC 亚洲
+1. Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children [URL:https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html]
+2. House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout [URL:https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html]
+3. China's record-low bond yields are stoking worries of a Japan-style stagnation [URL:https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html]
+
+world | Investing 全球经济
+1. Wall Street higher, dollar dips as Trump to sign chip crackdown [URL:https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603]
+2. Dollar heads for best year since 2022 on Fed rate outlook, yuan gains [URL:https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904]
+3. House Democrats hire new top lawyer to take on Trump’s ’abuse of power’ [URL:https://www.investing.com/news/economy-news/house-democrats-hire-new-top-lawyer-to-take-on-trumps-abuse-of-power-5103152]
+4. India’s Nasscom urges Trump’s offshoring review to include broader benefits of global tech operations [URL:https://www.investing.com/news/economy-news/indias-nasscom-urges-trumpsoffshoring-review-to-include-broader-benefits-of-global-tech-operations-5103813]
+
+fred-CPIAUCSL | FRED · CPIAUCSL
+1. 2026年11月 美国 CPI（城市消费者总体）（季调）指数 337.196，上月 337.476，环比 -0.1% [URL:https://fred.stlouisfed.org/series/CPIAUCSL]
+
+fred-PPIFIS | FRED · PPIFIS
+1. 2026年11月 美国最终需求 PPI（季调）指数 159.731，上月 159.931，环比 -0.1% [URL:https://fred.stlouisfed.org/series/PPIFIS]
+
+fred-PAYEMS | FRED · PAYEMS
+1. 2026年11月 美国非农就业人数（季调）159,209,000 人，上月 159,215,000 人，环比变化 -6,000 人 [URL:https://fred.stlouisfed.org/series/PAYEMS]
+
+wallstreetcn-hot | 华尔街见闻
+1. Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！ [URL:https://wallstreetcn.com/articles/3788800]
+2. 潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制 [URL:https://wallstreetcn.com/articles/3788840]
+3. 无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨 [URL:https://wallstreetcn.com/articles/3788839]
+4. 中美就吉隆坡经贸磋商联合安排延期达成共识，同意由2027年1月10日延长至2027年7月10日 [URL:https://wallstreetcn.com/articles/3788821]
+5. AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏..... [URL:https://wallstreetcn.com/articles/3788836]
+6. AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单” [URL:https://wallstreetcn.com/articles/3788846]
+7. 中欧日罕见一致反对，特朗普接受电话采访4小时后，又给媒体打了电话：我认为这可能引发与中国的激烈贸易战 [URL:https://wallstreetcn.com/articles/3788803]
+8. 特朗普准备否决MATCH法案？预测市场押注概率升至65% [URL:https://wallstreetcn.com/articles/3788826]
+9. 单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？ [URL:https://wallstreetcn.com/articles/3788844]
+10. 当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？ [URL:https://wallstreetcn.com/articles/3788816]
+
+cls-hot | 财联社热门
+1. Anthropic全球搜罗纸质书，采购伙伴从东亚购入超850吨 [URL:https://www.cls.cn/detail/2572036]
+2. 硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 [URL:https://www.cls.cn/detail/2572082]
+3. 【早报】深夜，热门中概股集体上涨；潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 [URL:https://www.cls.cn/detail/2572300]
+4. 美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高 [URL:https://www.cls.cn/detail/2572282]
+5. 金科股份之后，荣盛发展、*ST发展两只房企股锁定退市 [URL:https://www.cls.cn/detail/2572068]
+6. 【焦点复盘】科创50涨超1%终结日线五连阴，两市成交创1年半地量，网络安全概念卷土重来 [URL:https://www.cls.cn/detail/2571913]
+7. “圣诞老人行情”启动 大型科技股多数走高 网安ETF再冲新高 | 今夜看点 [URL:https://www.cls.cn/detail/2572190]
+8. 一图看懂 | 机构研判2027年A股：行情宽度将拓宽，市场“击球区”有望在上半年出现 [URL:https://www.cls.cn/detail/2571869]
+9. 机器人板块上演独角戏，ETF包场涨幅榜，年末行情如何看？ [URL:https://www.cls.cn/detail/2572137]
+10. 【每日收评】三大指数震荡收红，两市成交额萎缩至1.2万亿，机器人产业链全线爆发 [URL:https://www.cls.cn/detail/2571859]
+11. 百亿成交额股仅剩1只！TMT量能占比跌破四成，这些板块活跃度下降明显 [URL:https://www.cls.cn/detail/2571937]
+12. 告别散户主导，百强营业部龙虎榜的机构主导时代已来 [URL:https://www.cls.cn/detail/2572055]
+13. 【数读IPO】光模块概念股，今日上市 [URL:https://www.cls.cn/detail/2572301]
+
+wallstreetcn-quick | 华尔街见闻快讯
+1. 日本11月失业率 2.5%，预期 2.4%，前值 2.4%。 [URL:https://wallstreetcn.com/livenews/3220624]
+2. 日本12月东京CPI(除生鲜食品及能源)同比 2.6%，预期 2.7%，前值 2.5%。 [URL:https://wallstreetcn.com/livenews/3220623]
+3. 日本12月东京CPI同比 3.1%，预期 3.1%，前值 2.8%。 [URL:https://wallstreetcn.com/livenews/3220622]
+4. 日本12月东京CPI(除生鲜食品)同比 3.1%，预期 3.2%，前值 2.9%。 [URL:https://wallstreetcn.com/livenews/3220621]
+5. 日本11月求才求职比 1.2，预期 1.19，前值 1.19。 [URL:https://wallstreetcn.com/livenews/3220620]
+6. 前11个月，中国—中东欧国家经贸合作示范区贸易额超580亿元 [URL:https://wallstreetcn.com/livenews/3220619]
+7. 债市对外开放再迈步，债券“南向通”拓展至澳门市场 [URL:https://wallstreetcn.com/livenews/3220618]
+8. 华尔街见闻早餐 | 2026年12月25日 [URL:https://wallstreetcn.com/livenews/3220617]
+9. 家电行业以旧换新政策迎来重要窗口期 [URL:https://wallstreetcn.com/livenews/3220616]
+10. 贵州银行29.12亿股定增方案获批，茅台集团拟认购不超过6.19亿股 [URL:https://wallstreetcn.com/livenews/3220614]
+11. 我国首个汽车用铝数字化选材平台发布 [URL:https://wallstreetcn.com/livenews/3220612]
+12. 我国研发出己二酸绿色合成新技术 [URL:https://wallstreetcn.com/livenews/3220611]
+13. 日本气象厅：日本地震初步震级为4.3级，震源深度100公里。 神奈川县地震不会引发海啸。 [URL:https://wallstreetcn.com/livenews/3220610]
+14. 美国总统特朗普：很快就会签署《体育法案》和其他一些重大法案。 [URL:https://wallstreetcn.com/livenews/3220609]
+15. 日本外务省大臣茂木敏充将于1月中旬访问美国。（朝日新闻） [URL:https://wallstreetcn.com/livenews/3220608]
+16. 中长期美债收益率本周涨超5个基点 [URL:https://wallstreetcn.com/livenews/3220607]
+17. 比利时议员怒批美大使“敲诈勒索” [URL:https://wallstreetcn.com/livenews/3220606]
+18. 帝王蟹销量或飙升500% [URL:https://wallstreetcn.com/livenews/3220605]
+19. 日本经济产业省将向信息技术服务商Sakana AI提供220亿日元补贴。（读卖新闻） [URL:https://wallstreetcn.com/livenews/3220604]
+20. 美国总统特朗普：将签署出口管制法案，但部分细节取决于我。 [URL:https://wallstreetcn.com/livenews/3220603]
+21. 提醒：日内请重点关注（以下均为北京时间） [URL:https://wallstreetcn.com/livenews/3220602]
+22. 北京前11个月出口增长15.8%，集成电路、电脑零部件等翻倍增长 [URL:https://wallstreetcn.com/livenews/3220601]
+23. 周四（12月24日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6810元，较周三纽约尾盘涨279点，日内整体交投于6.7104-6.6798元区间。 [URL:https://wallstreetcn.com/livenews/3220600]
+24. 美国总统特朗普：如果伊朗不守规矩，它存在不了多久。 我们掌控着伊朗的一切。 [URL:https://wallstreetcn.com/livenews/3220599]
+25. 美国总统特朗普谈及古巴问题，声称：国务卿鲁比奥一直在和他们沟通。 我们将看看接下来一段时间会发生什么。 他们不能拥有任何具有攻击性的东西。 [URL:https://wallstreetcn.com/livenews/3220598]
+26. 美国总统特朗普：俄罗斯总统普京和乌克兰总统泽连斯基现在处于停火状态。 希望俄乌停火状态不会被打破。 [URL:https://wallstreetcn.com/livenews/3220597]
+27. 苏丹称遭到来自埃塞境内的无人机袭击 [URL:https://wallstreetcn.com/livenews/3220595]
+28. 实测AI视频去标识：最低5元，4个平台中2个未识别 [URL:https://wallstreetcn.com/livenews/3220594]
+29. 消息人士称，印度税务部门传唤三星西南亚区首席执行官及其他人员。（路透） [URL:https://wallstreetcn.com/livenews/3220593]
+30. 报道：阿联酋“间谍酋长”放弃特朗普家族拟设加密银行的49%股权 [URL:https://wallstreetcn.com/livenews/3220592]
+
+wallstreetcn-news | 华尔街见闻资讯
+1. 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！ [URL:https://wallstreetcn.com/articles/3782813]
+2. 无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨 [URL:https://wallstreetcn.com/articles/3788839]
+3. 华尔街见闻早餐FM-Radio | 2026年12月25日 [URL:https://wallstreetcn.com/articles/3788858]
+4. 美国小企业销售已在萎缩，下一批扛不住高利率的会是中型企业吗？ [URL:https://wallstreetcn.com/articles/3788856]
+5. 当年靠做空美国楼市一战成名，如今“大空头”伯里押注英国楼市复苏 [URL:https://wallstreetcn.com/articles/3788861]
+6. 溢价约70%，华友钴业子公司向Andrada提交约3.22亿美元非约束性收购要约 [URL:https://wallstreetcn.com/articles/3788862]
+7. 从巴菲特清仓到Michael Burry接棒：比亚迪的估值博弈与出海考验 [URL:https://wallstreetcn.com/articles/3788859]
+8. 台积电得州投资暴增近20倍？特朗普喊出4500亿美元，官方数字仅226亿 [URL:https://wallstreetcn.com/articles/3788860]
+9. 特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升 [URL:https://wallstreetcn.com/articles/3788855]
+10. 配合美国封锁措施，以色列据称正筹划对伊军事行动 [URL:https://wallstreetcn.com/articles/3788857]
+11. 诺和诺德申请337调查“围堵”司美格鲁肽进口，32家企业被点名，20家为中国企业 [URL:https://wallstreetcn.com/articles/3788854]
+12. 伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半 [URL:https://wallstreetcn.com/articles/3788852]
+13. 英伟达、SpaceX加入“前沿模型论坛”，特朗普政府推动AI巨头建立事故上报机制 [URL:https://wallstreetcn.com/articles/3788849]
+14. 腾讯“龙虾”QClaw正式停运，今年3月初上线 [URL:https://wallstreetcn.com/articles/3788851]
+15. 美国出口管制“把整张桌子都掀了”！SemiAnalysis警告：东南亚最多近半数GPU或被抛售，全球设备商近400亿美元收入面临风险，美国AI建设也遭反噬...... [URL:https://wallstreetcn.com/articles/3788847]
+16. 扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单 [URL:https://wallstreetcn.com/articles/3788848]
+17. 实测腾讯首个金融Personal Agent [URL:https://wallstreetcn.com/articles/3788838]
+18. AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股 [URL:https://wallstreetcn.com/articles/3788850]
+19. AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单” [URL:https://wallstreetcn.com/articles/3788846]
+20. 单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？ [URL:https://wallstreetcn.com/articles/3788844]
+21. 腾讯AI业务多线调整！否认混元大规模裁员，撤销优图实验室，QClaw正式停运 [URL:https://wallstreetcn.com/articles/3788845]
+22. 曾年销6亿的拉面说清空线上店铺，新消费速食品牌步入出清期 [URL:https://wallstreetcn.com/articles/3788842]
+23. 为什么都在学合肥，大多数地方却学不成？【中信建投大师课2.3】 [URL:https://wallstreetcn.com/member/articles/3788841]
+24. 潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制 [URL:https://wallstreetcn.com/articles/3788840]
+25. 全球流动性困局的最后一公里：2027Q2能否迎来反转？ [URL:https://wallstreetcn.com/member/articles/3788835]
+
+cls-telegraph | 财联社电报
+1. 财联社12月25日电，日本11月求才求职比1.2，预期1.19，前值1.19。 [URL:https://www.cls.cn/detail/2572317]
+2. 财联社12月25日电，日本12月东京核心CPI同比增长3.1%，预期3.20%，前值2.90%。 [URL:https://www.cls.cn/detail/2572316]
+3. 财联社12月25日电，日本11月失业率为2.5%，预期2.40%，前值2.40%。 [URL:https://www.cls.cn/detail/2572313]
+4. 【点金互动易】人形机器人+物理AI，搭建了覆盖人形、四足机器人关节模组的开发验证平台，同时具备机器人大小脑开发能力，这家公司采用头部芯片方案的域控产品已开始批量交付 [URL:https://www.cls.cn/detail/2572224]
+5. 前11个月 中国—中东欧国家经贸合作示范区贸易额超580亿元 [URL:https://www.cls.cn/detail/2572312]
+6. 债市对外开放再迈步 债券“南向通”拓展至澳门市场 [URL:https://www.cls.cn/detail/2572309]
+7. 日本神奈川县发生4.3级地震 东京等地有明显震感 [URL:https://www.cls.cn/detail/2572306]
+8. 贵州银行29.12亿股定增方案获批，茅台集团拟认购不超过6.19亿股 [URL:https://www.cls.cn/detail/2572305]
+9. 【研选•研报数据】随着机器人产业的投融资启动和产能扩张，稀土永磁体的需求将持续增长，进一步支撑稀土的战略价值；作为业绩成长型红利标的，公司有望持续受益于能源转型与中国制造出海红利 [URL:https://www.cls.cn/detail/2571203]
+10. 伊拉克军方否认巴比伦省发生袭击事件 [URL:https://www.cls.cn/detail/2572299]
+11. 美联储明年1月加息25个基点的概率为85% [URL:https://www.cls.cn/detail/2572298]
+12. 苏丹称遭到来自埃塞境内的无人机袭击 [URL:https://www.cls.cn/detail/2572297]
+13. 周五你需要知道的隔夜全球要闻：美股提前收盘三大指数集体收涨；以色列据称正筹划对伊军事行动；美国货币市场基金资产升至8.08万亿美元 [URL:https://www.cls.cn/detail/2572295]
+14. 中央气象台12月25日06时继续发布寒潮蓝色预警 [URL:https://www.cls.cn/detail/2572294]
+15. 财联社12月25日电，美国联邦航空管理局对达美航空868航班事件展开调查。 [URL:https://www.cls.cn/detail/2572293]
+16. 特朗普称将在几周内决定是否对古巴采取军事行动 [URL:https://www.cls.cn/detail/2572291]
+17. 财联社12月25日电，富时A50期指连续夜盘收跌0.02%，报12687点。 [URL:https://www.cls.cn/detail/2572290]
+18. 财联社12月25日电，纽约证券交易所表示，12月中旬的空头头寸增加了2.2%，达到237.9亿股。 [URL:https://www.cls.cn/detail/2572289]
+19. 财联社12月25日电，达美航空警告称波士顿和纽约枢纽可能出现延误；仍尽可能多地按计划运营航班。针对12月23日至25日期间已预订前往、离开或途经受影响的美国东北部及中大西洋地区航班的旅客，延长灵活改签选项。 [URL:https://www.cls.cn/detail/2572288]
+20. 秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联 [URL:https://www.cls.cn/detail/2572287]
+21. 配合美国封锁措施 以色列据称正筹划对伊军事行动 [URL:https://www.cls.cn/detail/2572286]
+22. 财联社12月25日电，厄瓜多尔第三季度GDP同比增长5.3%。 [URL:https://www.cls.cn/detail/2572285]
+23. 财联社12月25日电，乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉。 [URL:https://www.cls.cn/detail/2572284]
+24. 伊拉克巴比伦省两辆汽车遭袭 至少3人死亡 [URL:https://www.cls.cn/detail/2572283]
+25. 财联社12月25日电，土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施。 [URL:https://www.cls.cn/detail/2572281]
+26. 财联社12月25日电，WTI原油期货结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。 [URL:https://www.cls.cn/detail/2572280]
+27. 财联社12月25日电，上期所原油期货夜盘收跌0.72%，报568.6元/桶。 [URL:https://www.cls.cn/detail/2572279]
+28. 财联社12月25日电，据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。 [URL:https://www.cls.cn/detail/2572278]
+29. 伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火 [URL:https://www.cls.cn/detail/2572277]
+30. 财联社12月25日电，美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。 [URL:https://www.cls.cn/detail/2572276]
+
+jin10 | 金十数据
+1. 古巴驻联合国代表：古巴是一个独立国家，华盛顿无权对我们指手画脚。我们已做好准备，应对美国可能对我国领土发动的任何军事行动。 [URL:https://flash.jin10.com/detail/20261225075349923800]
+2. 多空情绪实时跟进 [URL:https://flash.jin10.com/detail/20261225075119131800]
+3. 期货热点追踪 [URL:https://flash.jin10.com/detail/20261225075034323800]
+4. 美国总统特朗普：美国将帮助向乌克兰提供“爱国者”导弹系统；基辅需要这些系统。 [URL:https://flash.jin10.com/detail/20261225074407364800]
+5. 美国总统特朗普：军事法案将很快完成；美国在中东的基地受损轻微。油价下跌并将继续走低。 [URL:https://flash.jin10.com/detail/20261225074252512800]
+6. 华尔街对2027年美股前景严重分化！标普500目标位相差2000点，AI成最大变数 [URL:https://flash.jin10.com/detail/20261225074222905800]
+7. 东京核心通胀加速 进一步强化日本央行近期加息预期 [URL:https://flash.jin10.com/detail/20261225074211840800]
+8. 现货价格 [URL:https://flash.jin10.com/detail/20261225073617842800]
+10. 东京地区核心CPI与整体CPI涨幅均为2025年6月以来首次超过3%。 [URL:https://flash.jin10.com/detail/20261225073327779800]
+11. 日本11月失业率 2.5%，预期2.40%，前值2.40%。 [URL:https://flash.jin10.com/detail/20261225073004952800]
+12. 日本12月东京CPI年率 3.1%，前值2.80%。 [URL:https://flash.jin10.com/detail/20261225073003670800]
+13. 日本12月东京核心CPI年率 3.1%，预期3.20%，前值2.90%。 [URL:https://flash.jin10.com/detail/20261225073003669800]
+14. 日本11月求才求职比 1.2，预期1.19，前值1.19。 [URL:https://flash.jin10.com/detail/20261225073002601800]
+15. 金十数据整理：每日科技要闻速递（12月25日） [URL:https://flash.jin10.com/detail/20261225072104213800]
+16. 日本11月失业率将于十分钟后公布。 [URL:https://flash.jin10.com/detail/20261225072000000800]
+17. 日本神奈川县发生4.3级地震 东京等地有明显震感 [URL:https://flash.jin10.com/detail/20261225071727954800]
+18. 美国总统特朗普：驱逐舰“拉斐尔·贝拉尔塔”号正处于执行对伊朗海上封锁的前线。 [URL:https://flash.jin10.com/detail/20261225071619425800]
+19. 美国总统特朗普：很多国家都想宣称对南极洲拥有主权，但我们拥有它，而且在未来很长一段时间里，它都将属于我们。希望永远属于我们，永远。 [URL:https://flash.jin10.com/detail/20261225071507537800]
+20. 印度银行遭遇网络安全事件，暂停线上转账服务 [URL:https://flash.jin10.com/detail/20261225070946521800]
+21. 金十数据全球财经早餐 | 2026年12月25日 [URL:https://flash.jin10.com/detail/20261225070225721800]
+22. 特朗普态度反转！曾警告芯片出口管制冲击美国经济，如今决定签署法案放行 [URL:https://flash.jin10.com/detail/20261225065754964800]
+23. 美国总统特朗普：我们现在已经控制了格陵兰岛……如果你愿意，也可以称之为拥有权。我们已经实现了全面控制。 [URL:https://flash.jin10.com/detail/20261225065206083800]
+24. 【今日重点关注的财经数据与事件：2026年12月25日 周五】 ① 07:30 日本11月失业率 [URL:https://flash.jin10.com/detail/20261225065000000800]
+25. 据阿拉比亚电视台：也门消息人士称，联军对塔伊兹的胡塞武装集结点实施了精准空袭。 [URL:https://flash.jin10.com/detail/20261225064959694800]
+26. 美国总统特朗普：很快就会签署《体育法案》和其他一些重大法案。 [URL:https://flash.jin10.com/detail/20261225064914612800]
+
+xueqiu | 雪球
+1. Anthropic [URL:https://xueqiu.com/s/ANT]
+2. 英伟达 [URL:https://xueqiu.com/s/NVDA]
+3. 五洲新春 [URL:https://xueqiu.com/s/SH603667]
+4. 绿的谐波 [URL:https://xueqiu.com/s/SH688017]
+5. 美光科技 [URL:https://xueqiu.com/s/MU]
+6. 双环传动 [URL:https://xueqiu.com/s/SZ002472]
+7. 中际旭创 [URL:https://xueqiu.com/s/SZ300308]
+8. 中概互联网指数ETF-KraneShares [URL:https://xueqiu.com/s/KWEB]
+
+zhihu | 知乎财经筛选
+19. 发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？ [URL:https://www.zhihu.com/question/2119094082106680312]
+
