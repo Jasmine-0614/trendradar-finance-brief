@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-26T08:02:08.092858+08:00",
+  "time": "2026-12-26T20:01:24.692712+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "wallstreetcn-news": {
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     "cls-telegraph": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "jin10": {
       "status": "ok",
-      "count": 26
+      "count": 28
     },
     "xueqiu": {
       "status": "ok",
@@ -35,12 +35,12 @@
       "count": 3
     },
     "zhihu": {
-      "status": "无合格数据",
-      "count": 0
+      "status": "ok",
+      "count": 1
     },
     "weibo": {
-      "status": "无合格数据",
-      "count": 0
+      "status": "ok",
+      "count": 1
     },
     "CPIAUCSL": {
       "status": "ok",
@@ -72,7 +72,7 @@
     },
     "boj": {
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     "treasury": {
       "status": "ok",
@@ -104,7 +104,7 @@
     },
     "uk": {
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     "qt2": {
       "status": "ok",
@@ -112,7 +112,7 @@
     },
     "cnbctech": {
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     "stocks": {
       "status": "ok",
@@ -124,7 +124,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 25
+      "count": 20
     },
     "oil": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 43
+      "count": 40
     },
     "td": {
       "status": "ok",
@@ -180,7 +180,7 @@
     },
     "sina_stock": {
       "status": "ok",
-      "count": 151
+      "count": 154
     },
     "fxnews": {
       "status": "ok",
@@ -192,7 +192,7 @@
     },
     "asia": {
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     "eu": {
       "status": "ok",
@@ -267,8 +267,7 @@
       "used": "qt2",
       "alternatives": [
         "th",
-        "japan",
-        "asia"
+        "japan"
       ],
       "items": 2
     },
@@ -277,8 +276,6 @@
       "primary": "japan",
       "used": "japan",
       "alternatives": [
-        "asia",
-        "eu",
         "stocks",
         "more",
         "th"
@@ -321,9 +318,10 @@
       "used": "pop",
       "alternatives": [
         "bank",
+        "wallstreetcn-news",
         "cls-telegraph"
       ],
-      "items": 6
+      "items": 5
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -331,8 +329,7 @@
       "used": "bank",
       "alternatives": [
         "pop",
-        "cls-hot",
-        "wallstreetcn-hot"
+        "cls-hot"
       ],
       "items": 4
     },
@@ -435,9 +432,8 @@
     "欧洲市场": {
       "topic": "全球股票",
       "primary": "eu",
-      "used": "eu",
+      "used": "more",
       "alternatives": [
-        "more",
         "bbc"
       ],
       "items": 1
@@ -451,7 +447,7 @@
         "more",
         "th"
       ],
-      "items": 3
+      "items": 2
     },
     "美国经济动态": {
       "topic": "美国宏观",
@@ -461,7 +457,7 @@
         "cnbc",
         "fed_other"
       ],
-      "items": 4
+      "items": 2
     },
     "CPIAUCSL": {
       "topic": "美国宏观",
@@ -532,7 +528,7 @@
         "world",
         "more"
       ],
-      "items": 25
+      "items": 26
     },
     "财联社电报": {
       "topic": null,
@@ -554,7 +550,7 @@
         "bond",
         "fxnews"
       ],
-      "items": 26
+      "items": 28
     },
     "雪球": {
       "topic": null,
@@ -580,26 +576,27 @@
     "知乎财经筛选": {
       "topic": null,
       "primary": "zhihu",
-      "used": "bbc",
+      "used": "zhihu",
       "alternatives": [
+        "bbc",
         "more"
       ],
-      "items": 5
+      "items": 1
     },
     "微博财经筛选": {
       "topic": null,
       "primary": "weibo",
-      "used": "bank",
+      "used": "weibo",
       "alternatives": [
+        "bank",
         "pop"
       ],
-      "items": 5
+      "items": 1
     }
   },
   "switched": {
     "美联储动态": "fed_other",
-    "知乎财经筛选": "bbc",
-    "微博财经筛选": "bank"
+    "欧洲市场": "more"
   },
   "gaps": [],
   "coverage": [
