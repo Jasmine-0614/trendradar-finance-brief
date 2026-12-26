@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-25T20:01:29.840765+08:00",
+  "time": "2026-12-26T08:02:08.092858+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "wallstreetcn-news": {
       "status": "ok",
-      "count": 26
+      "count": 25
     },
     "cls-telegraph": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "jin10": {
       "status": "ok",
-      "count": 30
+      "count": 26
     },
     "xueqiu": {
       "status": "ok",
@@ -32,15 +32,15 @@
     },
     "thepaper": {
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     "zhihu": {
       "status": "无合格数据",
       "count": 0
     },
     "weibo": {
-      "status": "ok",
-      "count": 3
+      "status": "无合格数据",
+      "count": 0
     },
     "CPIAUCSL": {
       "status": "ok",
@@ -64,7 +64,7 @@
     },
     "fed_other": {
       "status": "ok",
-      "count": 4
+      "count": 1
     },
     "ecb": {
       "status": "ok",
@@ -112,7 +112,7 @@
     },
     "cnbctech": {
       "status": "ok",
-      "count": 30
+      "count": 28
     },
     "stocks": {
       "status": "ok",
@@ -124,7 +124,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 27
+      "count": 25
     },
     "oil": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 44
+      "count": 43
     },
     "td": {
       "status": "ok",
@@ -313,7 +313,7 @@
         "world",
         "cnbc"
       ],
-      "items": 3
+      "items": 1
     },
     "国内经济": {
       "topic": "大陆宏观",
@@ -321,10 +321,9 @@
       "used": "pop",
       "alternatives": [
         "bank",
-        "wallstreetcn-news",
         "cls-telegraph"
       ],
-      "items": 3
+      "items": 6
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -533,7 +532,7 @@
         "world",
         "more"
       ],
-      "items": 26
+      "items": 25
     },
     "财联社电报": {
       "topic": null,
@@ -555,7 +554,7 @@
         "bond",
         "fxnews"
       ],
-      "items": 30
+      "items": 26
     },
     "雪球": {
       "topic": null,
@@ -576,7 +575,7 @@
         "pop",
         "bank"
       ],
-      "items": 2
+      "items": 3
     },
     "知乎财经筛选": {
       "topic": null,
@@ -590,17 +589,17 @@
     "微博财经筛选": {
       "topic": null,
       "primary": "weibo",
-      "used": "weibo",
+      "used": "bank",
       "alternatives": [
-        "bank",
         "pop"
       ],
-      "items": 3
+      "items": 5
     }
   },
   "switched": {
     "美联储动态": "fed_other",
-    "知乎财经筛选": "bbc"
+    "知乎财经筛选": "bbc",
+    "微博财经筛选": "bank"
   },
   "gaps": [],
   "coverage": [
