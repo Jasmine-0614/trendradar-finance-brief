@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-28T08:03:09.845456+08:00",
+  "time": "2026-12-28T20:01:46.535013+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "wallstreetcn-news": {
       "status": "ok",
-      "count": 30
+      "count": 26
     },
     "cls-telegraph": {
       "status": "ok",
@@ -31,8 +31,8 @@
       "count": 8
     },
     "thepaper": {
-      "status": "ok",
-      "count": 1
+      "status": "无合格数据",
+      "count": 0
     },
     "zhihu": {
       "status": "无合格数据",
@@ -68,11 +68,11 @@
     },
     "ecb": {
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     "boj": {
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     "treasury": {
       "status": "ok",
@@ -88,11 +88,11 @@
     },
     "cnbc": {
       "status": "ok",
-      "count": 21
+      "count": 24
     },
     "more": {
       "status": "ok",
-      "count": 19
+      "count": 22
     },
     "bond": {
       "status": "ok",
@@ -104,7 +104,7 @@
     },
     "uk": {
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     "qt2": {
       "status": "ok",
@@ -124,7 +124,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 19
+      "count": 21
     },
     "oil": {
       "status": "ok",
@@ -144,11 +144,11 @@
     },
     "bank": {
       "status": "ok",
-      "count": 165
+      "count": 213
     },
     "chinabonds": {
       "status": "ok",
-      "count": 29
+      "count": 28
     },
     "ecb2": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 30
+      "count": 36
     },
     "td": {
       "status": "ok",
@@ -180,11 +180,11 @@
     },
     "sina_stock": {
       "status": "ok",
-      "count": 152
+      "count": 146
     },
     "fxnews": {
       "status": "ok",
-      "count": 6
+      "count": 8
     },
     "ecb_fx": {
       "status": "ok",
@@ -192,7 +192,7 @@
     },
     "asia": {
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     "eu": {
       "status": "ok",
@@ -267,7 +267,8 @@
       "used": "qt2",
       "alternatives": [
         "th",
-        "japan"
+        "japan",
+        "asia"
       ],
       "items": 2
     },
@@ -276,6 +277,7 @@
       "primary": "japan",
       "used": "japan",
       "alternatives": [
+        "asia",
         "more",
         "th"
       ],
@@ -320,7 +322,7 @@
         "wallstreetcn-news",
         "cls-telegraph"
       ],
-      "items": 4
+      "items": 2
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -365,7 +367,7 @@
         "asia",
         "pop"
       ],
-      "items": 6
+      "items": 5
     },
     "产业动态": {
       "topic": "行业热点",
@@ -432,12 +434,9 @@
     "欧洲市场": {
       "topic": "全球股票",
       "primary": "eu",
-      "used": "more",
-      "alternatives": [
-        "bbc",
-        "stocks"
-      ],
-      "items": 1
+      "used": "bbc",
+      "alternatives": [],
+      "items": 2
     },
     "亚洲市场": {
       "topic": "全球股票",
@@ -448,7 +447,7 @@
         "more",
         "th"
       ],
-      "items": 1
+      "items": 2
     },
     "美国经济动态": {
       "topic": "美国宏观",
@@ -458,7 +457,7 @@
         "cnbc",
         "fed_other"
       ],
-      "items": 2
+      "items": 4
     },
     "CPIAUCSL": {
       "topic": "美国宏观",
@@ -529,7 +528,7 @@
         "world",
         "more"
       ],
-      "items": 30
+      "items": 26
     },
     "财联社电报": {
       "topic": null,
@@ -567,12 +566,11 @@
     "澎湃财经筛选": {
       "topic": null,
       "primary": "thepaper",
-      "used": "thepaper",
+      "used": "pop",
       "alternatives": [
-        "pop",
         "bank"
       ],
-      "items": 1
+      "items": 5
     },
     "知乎财经筛选": {
       "topic": null,
@@ -595,7 +593,8 @@
   },
   "switched": {
     "美联储动态": "fed_other",
-    "欧洲市场": "more",
+    "欧洲市场": "bbc",
+    "澎湃财经筛选": "pop",
     "知乎财经筛选": "bbc",
     "微博财经筛选": "bank"
   },
@@ -626,5 +625,7 @@
     "行业热点",
     "其他金融"
   ],
-  "no_live_backup": []
+  "no_live_backup": [
+    "欧洲市场"
+  ]
 }
