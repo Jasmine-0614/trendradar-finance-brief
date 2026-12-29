@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP 爬取结果</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { color: #333; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+        .platform { margin-bottom: 30px; }
+        .platform-name { background: #4CAF50; color: white; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+        .news-item { padding: 8px; border-bottom: 1px solid #eee; }
+        .rank { color: #666; font-weight: bold; margin-right: 10px; }
+        .title { color: #333; }
+        .link { color: #1976D2; text-decoration: none; margin-left: 10px; font-size: 0.9em; }
+        .link:hover { text-decoration: underline; }
+        .failed { background: #ffebee; padding: 10px; border-radius: 5px; margin-top: 20px; }
+        .failed h3 { color: #c62828; margin-top: 0; }
+        .timestamp { color: #666; font-size: 0.9em; text-align: right; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MCP 爬取结果</h1>
+        <p class="timestamp">爬取时间: 2026-12-29 08:06:08</p>
+
+        <div class="platform">
+            <div class="platform-name">腾讯行情</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-28 纳斯达克综合指数 25,090.63 点，较前收 -0.38%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#d077a9cdc62b4117" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">2026-12-28 道琼斯工业指数 50,481.92 点，较前收 -0.11%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#bbaa45300c38b93d" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">2026-12-28 标普500 7,418.97 点，较前收 -0.16%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#caa44d9ba34702bf" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">2026-12-28 沪深300 3,899.96 点，较前收 -0.07%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#74e5490a65e8bf3d" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">2026-12-28 上证指数 3,553.67 点，较前收 -0.11%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#b216e67a738e2649" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">2026-12-28 深证成指 10,274.88 点，较前收 -0.34%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#2612e9bcb25e8808" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">2026-12-28 上证国债指数 233.82 点，较前收 +0.06%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#3ccc5ded570059e4" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">2026-12-28 上证企债指数 311.59 点，较前收 +0.02%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#d6d58670697dc2ff" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">2026-12-28 恒生指数 22,383.55 点，较前收 -1.38%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#e215f0404cbd3d2e" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">2026-12-28 恒生科技指数 3,495.72 点，较前收 -3.48%</span>
+                <a class="link" href="https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#a2538e561edde4e8" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">美国财政部</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-28 美国2年期国债收益率 4.85%，比 2026-12-24 +0 个基点</span>
+                <a class="link" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv#e0ee3db637219c01" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">2026-12-28 美国10年期国债收益率 5.04%，比 2026-12-24 +0 个基点</span>
+                <a class="link" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv#bf7823b39671f219" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">2026-12-28 美国30年期国债收益率 5.44%，比 2026-12-24 +1 个基点</span>
+                <a class="link" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv#3ceda1890c8cdedc" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">中国债券信息网</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">关于组建国家开发银行2027年人民币金融债券承销做市团（全国银行间债券市场）的通知</span>
+                <a class="link" href="https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261228_855681656.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">【地方政府债券】2026年12月28日北京市政府债券发行结果公告</span>
+                <a class="link" href="https://www.chinabond.com.cn/dfz/#/information/listDetail?docPubUrl=https://www.chinabond.com.cn/xxpl/ywzc_fxyfxdh/fxyfxdh_zqzl/zkzl_dfzxxpl/zdfzxxpl_xxplwj/xxplwj_fxjg/202612/t20261228_855681566.json" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">日经指数官网</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-28 日经225收盘 59,947.27 点</span>
+                <a class="link" href="https://indexes.nikkei.co.jp/en/nkave/archives/data" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">欧洲央行</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-24 欧元区 AAA 级政府债券10年期即期利率 3.300%</span>
+                <a class="link" href="https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?lastNObservations=5&amp;format=csvdata" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">加拿大央行</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-24 加拿大10年期基准国债收益率 3.70%</span>
+                <a class="link" href="https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?recent=6" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">美联储公告</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect</span>
+                <a class="link" href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">中新网财经</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">财经老王丨我们的2026：两个字读懂中国经济</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">2026中国经济回眸｜激发“进”的动能</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756325.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">北京数字消费活力加快释放 产业优势变消费优势</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756265.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">旅行平台年度清单揭示中国旅行消费新动向</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756282.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">2025年中国版权产业增加值占GDP的7.48%</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756229.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">中国两部门明确土地出让环节有关契税政策</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">“十五五”期间我国汽车行业将制修订超1000项标准</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-29/10756349.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">探索“深蓝” 我国海洋装备创新能力持续增强</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">我国冬季旅游市场南北两旺</span>
+                <a class="link" href="https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">第一财经</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">多地明确加大明年政府卫生投入，雷海潮：每笔财政资金都要“花得节约”</span>
+                <a class="link" href="https://www.yicai.com/news/103510410.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">为热爱与体验买单，金融托举消费提质升级的重庆样本</span>
+                <a class="link" href="https://www.yicai.com/news/103510364.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">中美竞合下贸易休战再延半年</span>
+                <a class="link" href="https://www.yicai.com/news/103510346.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">如期完成对美贸易壁垒调查：公平公正，以我为主</span>
+                <a class="link" href="https://www.yicai.com/news/103509412.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">地缘风险冲击美股收跌，稀土股爆发，芯片股低开高走英特尔涨超2%，金银油齐跳水</span>
+                <a class="link" href="https://www.yicai.com/news/103510689.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">人工智能法草案提请审议，如何促发展、强治理</span>
+                <a class="link" href="https://www.yicai.com/news/103510407.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">美国推动对华芯片管制法案，光刻机巨头阿斯麦受冲击</span>
+                <a class="link" href="https://www.yicai.com/news/103509808.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">汇正财经亮相2027中国信通院深度观察报告会华东分会场：以合规治理护航智能原生金融应用</span>
+                <a class="link" href="https://www.yicai.com/news/103510350.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">AI变现之争：从算力竞赛到价值捕获，谁能坐享利润？｜2027年全球经济热点展望</span>
+                <a class="link" href="https://www.yicai.com/news/103510039.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">美军突袭古巴，特朗普这次到底图什么</span>
+                <a class="link" href="https://www.yicai.com/news/103510458.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">《冰雪奇缘》落地哈尔滨冰雪大世界，IP“现金牛”如何炼成｜乐言商业</span>
+                <a class="link" href="https://www.yicai.com/news/103510402.html" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">Investing 经济指标</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">US goods trade deficit hits a record on AI-led imports surge</span>
+                <a class="link" href="https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">Wholesale inventories rise less than expected, signaling potential USD strength</span>
+                <a class="link" href="https://www.investing.com/news/economic-indicators/wholesale-inventories-rise-less-than-expected-signaling-potential-usd-strength-93CH-5104619" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">India’s November industrial output growth slows to 2.8% y/y</span>
+                <a class="link" href="https://www.investing.com/news/economic-indicators/indias-november-industrial-output-growth-slows-to-28-yy-5104338" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">German job market set to stay ’lacklustre’ in 2027, says labour office head</span>
+                <a class="link" href="https://www.investing.com/news/economic-indicators/german-job-market-set-to-stay-lacklustre-in-2027-says-labour-office-head-5104240" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">欧洲央行公告</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung</span>
+                <a class="link" href="https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers</span>
+                <a class="link" href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework</span>
+                <a class="link" href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">CNBC 科技</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">Santa Claus rally hopes collide with chip export concerns. How we&#x27;re positioning our portfolio</span>
+                <a class="link" href="https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">AI is accelerating cyberattacks. The playbook looks familiar</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">美国能源信息署</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">EU natural gas storage levels are the lowest since 2012</span>
+                <a class="link" href="https://www.eia.gov/todayinenergy/detail.php?id=68645" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">欧洲央行</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026-12-28 欧元参考汇率，1 欧元兑 1.0677 美元、7.1355 元人民币、173.58 日元</span>
+                <a class="link" href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">Investing 外汇</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Dollar rises as chip curbs and US strike on Cuba hit risk appetite</span>
+                <a class="link" href="https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">Yen briefly hits 5-month low after BOJ policy signals</span>
+                <a class="link" href="https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets</span>
+                <a class="link" href="https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">CNBC 美国</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">U.S. investors double down on domestic prediction markets after regulatory losses in India</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">Stocks are hit with a double-whammy — plus, our Anthropic investment case</span>
+                <a class="link" href="https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">The housing market is still struggling, but prices keep rising. Here&#x27;s why</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">U.S. strikes on Cuba disrupted flights. What travel insurance may cover</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">新浪证券</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">一个多月举牌7家！ETF增量资金为何“钟情”半导体？</span>
+                <a class="link" href="https://finance.sina.com.cn/stock/zqgd/2026-12-29/doc-inkftyru1360883.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">主动ETF上市“满月” 基金经理调仓换股变“明牌”</span>
+                <a class="link" href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftpzt4954441.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">证券时报：A股市场靠什么应对输入性风险？</span>
+                <a class="link" href="https://finance.sina.com.cn/stock/ms/2026-12-29/doc-inkftpzt4946074.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">A股市场靠什么应对输入性风险</span>
+                <a class="link" href="https://finance.sina.com.cn/stock/ms/2026-12-29/doc-inkftpzt4946074.shtml" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">公募2027年A股策略转向：估值底已现，“哑铃”策略换手</span>
+                <a class="link" href="https://finance.sina.com.cn/roll/2026-12-29/doc-inkftyrq9864719.shtml" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">BBC 商业</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Rail passengers in parts of UK urged not to travel due to disruption and &#x27;extremely busy&#x27; services</span>
+                <a class="link" href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&amp;at_campaign=rss" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">&#x27;I&#x27;m not a size 10!&#x27; - Your rights to return Christmas presents</span>
+                <a class="link" href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&amp;at_campaign=rss" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">Trump says he will not sign bill that puts tight limits on AI chip exports</span>
+                <a class="link" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</span>
+                <a class="link" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">CNBC 亚洲</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">Asia’s year in review: Who had it best — and who had it worst — in 2026</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">China&#x27;s lookalike cars are forcing Western automakers into a fight on two fronts</span>
+                <a class="link" href="https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">Investing 全球经济</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">US stock bull market under pressure as 2027 kicks off</span>
+                <a class="link" href="https://www.investing.com/news/economy-news/analysisus-stock-bull-market-under-pressure-as-2027-kicks-off-5104311" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">World stocks under pressure, dollar gains after US strike on Cuba</span>
+                <a class="link" href="https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">Polymarket bets placed before US strikes on Cuba, report says</span>
+                <a class="link" href="https://www.investing.com/news/economy-news/polymarket-bets-preceded-cuba-strikes-report-says-5104877" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">Brazil’s Treasury sees debt-to-GDP ratio rising through 2031</span>
+                <a class="link" href="https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">FRED · CPIAUCSL</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026年11月 美国 CPI（城市消费者总体）（季调）指数 337.196，上月 337.476，环比 -0.1%</span>
+                <a class="link" href="https://fred.stlouisfed.org/series/CPIAUCSL" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">FRED · PPIFIS</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026年11月 美国最终需求 PPI（季调）指数 159.731，上月 159.931，环比 -0.1%</span>
+                <a class="link" href="https://fred.stlouisfed.org/series/PPIFIS" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">FRED · PAYEMS</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">2026年11月 美国非农就业人数（季调）159,209,000 人，上月 159,215,000 人，环比变化 -6,000 人</span>
+                <a class="link" href="https://fred.stlouisfed.org/series/PAYEMS" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">华尔街见闻</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789040" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789038" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789000" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789045" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789060" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789012" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789029" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3788998" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">台积电被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789041" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">袭古巴后特朗普首次记者会：我们现在开始第一阶段。但第一阶段并不是结束</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789063" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">财联社热门</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？</span>
+                <a class="link" href="https://www.cls.cn/detail/2574532" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">多家银行紧急排查“银企直连”安全漏洞，业内：24日后未再听说类似事件，投入加码将成趋势</span>
+                <a class="link" href="https://www.cls.cn/detail/2574861" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">【早报】深夜，美股、原油、黄金全线下跌；特朗普：不认为有必要对古巴采取更多行动；2家A股公司提示退市风险</span>
+                <a class="link" href="https://www.cls.cn/detail/2575028" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标</span>
+                <a class="link" href="https://www.cls.cn/detail/2574638" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">美股收盘：美国空袭古巴引发避险情绪 三大指数集体收跌</span>
+                <a class="link" href="https://www.cls.cn/detail/2575017" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点</span>
+                <a class="link" href="https://www.cls.cn/detail/2574867" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">今年券商跟投谁赚最多？33亿本金浮盈95亿，3家强势领先</span>
+                <a class="link" href="https://www.cls.cn/detail/2574654" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">【焦点复盘】科创50缩量跌1.83%，两市成交额刷新1年半地量，网络安全概念持续站上风口</span>
+                <a class="link" href="https://www.cls.cn/detail/2574553" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">香港一AI科技公司创始人黄斌坠楼不幸身亡，终年44岁</span>
+                <a class="link" href="https://www.cls.cn/detail/2574885" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态</span>
+                <a class="link" href="https://www.cls.cn/detail/2574776" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">美袭击致人员受伤 古巴国家主席最新发声：进入“全面战备状态”</span>
+                <a class="link" href="https://www.cls.cn/detail/2574908" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">12.</span>
+                <span class="title">年内最高纪录！2元以下股154只，三大板块高占比，19只百亿市值股在列</span>
+                <a class="link" href="https://www.cls.cn/detail/2574636" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">13.</span>
+                <span class="title">多家银企直联账户遭AI攻击：网络和数据安全列入工信部明年重点工作，金融政企紧急追加预算</span>
+                <a class="link" href="https://www.cls.cn/detail/2574864" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">华尔街见闻快讯</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">韩国首尔综指涨幅扩大至1%。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222105" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">加拿大、巴西、墨西哥三国外长发表联合声明 呼吁美古保持克制</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222104" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">日经225指数高开0.6%，韩国首尔综指高开0.8%。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222103" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">美国股票基金创五周来最大单周资金净流入规模</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222101" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">日经225指数期货在早盘交易中上涨1.1%。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222100" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">理想汽车拟推2027年股份激励计划 计划授权限额占总股本10%</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222099" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">美军称摧毁一艘伊朗无人艇</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222098" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">渣打网上银行服务恢复 称此次故障并非网络安全问题</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222097" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">报道：香港金管局称银行支付运作有延缓 影响银行间资金流转</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222096" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">港股互联网、传媒板块掀集中回购潮 多家公司股价企稳反弹</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222095" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">年内电子布价格上涨近286% 上市公司布局高端产能</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222093" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">12.</span>
+                <span class="title">芬兰就俄军机涉嫌侵犯领空召见俄驻芬大使</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222091" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">13.</span>
+                <span class="title">巴西总统卢拉谴责美国对古巴采取军事行动 呼吁安理会紧急开会</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222090" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">14.</span>
+                <span class="title">特朗普助手Waltz：古巴的无人机项目在过去几个月里规模扩大，古巴曾被直接警告不得开发攻击型无人机。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222089" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">15.</span>
+                <span class="title">华尔街见闻早餐 | 2026年12月29日</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222088" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">16.</span>
+                <span class="title">专家称特朗普政府公布的无人机照片难证古巴构成“实质威胁”</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222086" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">17.</span>
+                <span class="title">美国国会民主党议员Jim Himes、Mark Warner在听取古巴相关简报后发表声明：打击行动可能适得其反，将继续向政府施压要求给出答复。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222084" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">18.</span>
+                <span class="title">香港金管局隔夜向银行放贷量创历史新高</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222083" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">19.</span>
+                <span class="title">贝森特称赞马斯克兼具技术与慈善天赋</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222081" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">20.</span>
+                <span class="title">前11个月万能险保费近6000亿元</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222080" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">21.</span>
+                <span class="title">房企融资渠道持续优化，今年境内地产债发行超4300亿元</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222079" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">22.</span>
+                <span class="title">多地披露明年一季度地方债发行计划</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222078" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">23.</span>
+                <span class="title">港股IPO创五年新高，“A+H ”与硬科技双轮驱动</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222077" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">24.</span>
+                <span class="title">2027年银行理财如何配资产？围绕稳健底仓寻找收益增量</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222076" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">25.</span>
+                <span class="title">智利矿业部长Daniel Mas告诉国会一个调查委员会：英美资源在智利Los Bronces铜矿的修复工作恐怕会持续至2月份。</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222075" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">26.</span>
+                <span class="title">首批养老理财到期收益出炉</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222074" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">27.</span>
+                <span class="title">报道：SK海力士瞄准2027年推出3D堆叠DRAM原型</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222073" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">28.</span>
+                <span class="title">上市公司回购增持分红齐发力，产业资本正以真金白银确立价值锚点</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222072" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">29.</span>
+                <span class="title">Strategy暂停买入比特币，回购优先股</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222071" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">30.</span>
+                <span class="title">消费级现货跌价，存储市场呈现结构性分化</span>
+                <a class="link" href="https://wallstreetcn.com/livenews/3222070" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">华尔街见闻资讯</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">比特币熊市达425天创史上最长纪录，挖矿难度或将迎来史上首次年度下跌</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789068" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">特朗普或于1月1日将加拿大汽车及零部件关税翻倍至50%</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789070" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">美债需求疲软：5年期美债拍卖连续第14个月出现尾差，投标倍数创三个月新低</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789075" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">美古冲突升级概率有限、但需警惕两条线：商品镍钴、乙烷航道</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789071" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789038" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">华尔街见闻早餐FM-Radio | 2026年12月29日</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789073" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">Anthropic据报绕过算力中间商，直签52亿美元十年租约，Fluidstack转向自建数据中心</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789074" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">摩尔线程拟发布四款GPU新品，正与重点客户沟通订单需求</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789072" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789069" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">美国战略石油储备连续四周创历史新低，EIA预计明年下半年明显回升</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789067" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789066" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">12.</span>
+                <span class="title">美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789065" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">13.</span>
+                <span class="title">美袭古巴重创邮轮股，比特币同步下跌，美元走强，黄金不涨反跌，原油冲高回落</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789064" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">14.</span>
+                <span class="title">袭古巴后特朗普首次记者会：我们现在开始第一阶段，但这并不是结束</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789063" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">15.</span>
+                <span class="title">网络安全引爆存储文艺复兴，AI时代为何重新拥抱旧技术？</span>
+                <a class="link" href="https://wallstreetcn.com/member/articles/3789018" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">16.</span>
+                <span class="title">美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789045" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">17.</span>
+                <span class="title">辛顿警告：2027年AI或发生“切尔诺贝利式”事故</span>
+                <a class="link" href="https://wallstreetcn.com/charts/41960460" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">18.</span>
+                <span class="title">分红险再降25BP，40万亿险资的配置逻辑将如何改变？</span>
+                <a class="link" href="https://wallstreetcn.com/member/articles/3788558" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">19.</span>
+                <span class="title">“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789060" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">20.</span>
+                <span class="title">付鹏：AI投资进入下半场，推演2027年的最优情景与最差结局｜Alpha峰会</span>
+                <a class="link" href="https://wallstreetcn.com/premium/articles/3788978?layout=wscn-layout" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">21.</span>
+                <span class="title">MiniMax Research：网络安全需要一个新范式</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789062" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">22.</span>
+                <span class="title">从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789061" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">23.</span>
+                <span class="title">光模块涨价了？业内反馈：这种物料一直紧缺</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789059" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">24.</span>
+                <span class="title">银企直连遇袭，为什么只修补企业端的漏洞还不够？</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789058" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">25.</span>
+                <span class="title">报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789055" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">26.</span>
+                <span class="title">网络安全事件频发，日本央行行长急了：地方银行必须加快系统升级</span>
+                <a class="link" href="https://wallstreetcn.com/articles/3789054" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">财联社电报</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">财联社12月29日电，韩国KOSPI指数开盘上涨0.8%报5181.18点；日经225指数高开0.58%报60295.21点。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575059" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">今日申购指南及新股定位分析</span>
+                <a class="link" href="https://www.cls.cn/detail/2575051" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">投资日历：周二资本市场大事提醒</span>
+                <a class="link" href="https://www.cls.cn/detail/2575050" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">美军称摧毁一艘伊朗无人艇</span>
+                <a class="link" href="https://www.cls.cn/detail/2575056" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">财联社12月29日电，日经225指数期货早盘上涨1.1%。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575055" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">【点金互动易】AI安全+金融科技，布局垂直场景密码技术与资金全链路智能监控，将大模型能力引入财政数字化产品，这家公司服务财政部及三十余个省市级财政体系</span>
+                <a class="link" href="https://www.cls.cn/detail/2574936" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">A股限售股解禁一览：15.61亿元市值限售股今日解禁</span>
+                <a class="link" href="https://www.cls.cn/detail/2575047" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">香港金管局通过贴现窗口向银行投放的流动性创历史最高水平</span>
+                <a class="link" href="https://www.cls.cn/detail/2575045" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">巴西总统卢拉谴责美国对古巴采取军事行动 呼吁安理会召开会议</span>
+                <a class="link" href="https://www.cls.cn/detail/2575043" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">专家称特朗普政府公布的无人机照片难证古巴构成“实质威胁”</span>
+                <a class="link" href="https://www.cls.cn/detail/2575042" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">联合国秘书长谴责美袭击古巴</span>
+                <a class="link" href="https://www.cls.cn/detail/2575039" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">12.</span>
+                <span class="title">美众议院民主党领袖：将推进决议结束“一切军事敌对行动”</span>
+                <a class="link" href="https://www.cls.cn/detail/2575037" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">13.</span>
+                <span class="title">昆仑新材香港IPO公开发售部分获约1944倍认购</span>
+                <a class="link" href="https://www.cls.cn/detail/2575035" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">14.</span>
+                <span class="title">芯片供应商瑶芯微香港IPO公开发售部分获约3371倍认购</span>
+                <a class="link" href="https://www.cls.cn/detail/2575032" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">15.</span>
+                <span class="title">基因改造细菌将废弃塑料变成食品原料</span>
+                <a class="link" href="https://www.cls.cn/detail/2575030" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">16.</span>
+                <span class="title">【研选•研报数据】随着人形机器人未来规模的扩大，进入机器人配套体系的产业链公司有望实现盈利和估值双升；央企稀土上市平台，分析师认为未来公司在稀土矿开采和冶炼分离方面资产整合注入的空间均较大</span>
+                <a class="link" href="https://www.cls.cn/detail/2573911" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">17.</span>
+                <span class="title">实验性疫苗成功预防小鼠罹患胃癌</span>
+                <a class="link" href="https://www.cls.cn/detail/2575027" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">18.</span>
+                <span class="title">贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票</span>
+                <a class="link" href="https://www.cls.cn/detail/2575026" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">19.</span>
+                <span class="title">SK海力士计划于2027年推出3D堆叠DRAM原型</span>
+                <a class="link" href="https://www.cls.cn/detail/2575024" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">20.</span>
+                <span class="title">港股IPO创五年新高 “A+H ”与硬科技双轮驱动</span>
+                <a class="link" href="https://www.cls.cn/detail/2575023" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">21.</span>
+                <span class="title">周二你需要知道的隔夜全球要闻：特朗普称不认为有必要对古巴采取更多行动；美股三大指数集体收跌；AI巨头被曝压缩安全测试</span>
+                <a class="link" href="https://www.cls.cn/detail/2575021" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">22.</span>
+                <span class="title">财联社12月29日电，FLEX分拆出来的AXIOM SOLUTIONS料将加入标普500指数。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575022" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">23.</span>
+                <span class="title">稳市机制持续发力 本轮借道ETF入市资金已逾万亿</span>
+                <a class="link" href="https://www.cls.cn/detail/2575020" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">24.</span>
+                <span class="title">财联社12月29日电，COMEX黄金期货收跌1.09%，报3607美元/盎司；COMEX白银期货收跌1.53%，报42.1美元/盎司。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575019" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">25.</span>
+                <span class="title">美联储明年1月加息25个基点的概率为82.7%</span>
+                <a class="link" href="https://www.cls.cn/detail/2575018" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">26.</span>
+                <span class="title">财联社12月29日电，英伟达CEO黄仁勋于12月22日赠出93.3万股股票‌。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575016" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">27.</span>
+                <span class="title">美元指数28日上涨</span>
+                <a class="link" href="https://www.cls.cn/detail/2575015" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">28.</span>
+                <span class="title">财联社12月29日电，美国至12月23日当周外国央行持有美国国债50.86亿美元，前值287.67亿美元。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575014" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">29.</span>
+                <span class="title">应中俄要求 联合国安理会将召开涉古巴问题紧急会议</span>
+                <a class="link" href="https://www.cls.cn/detail/2575013" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">30.</span>
+                <span class="title">财联社12月29日电，富时A50期指连续夜盘收涨0.48%，报12696点。</span>
+                <a class="link" href="https://www.cls.cn/detail/2575012" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">金十数据</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">韩国KOSPI指数12月29日（周二）开盘上涨43.76点，涨幅0.85%，报5182.85点。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229080145737800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">反常的2026年！黄金避险光环褪色，走势越来越像股票</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229080122620800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">日经225指数12月29日（周二）开盘上涨503.81点，涨幅0.84%，报60451.08点。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229080112930800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">美民主党拟在接管国会后阻止特朗普对古巴动武，最早周日采取行动</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229080111129800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">巴西、加拿大和墨西哥联合反对美国对古巴发动军事袭击</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229075535891800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">多空情绪实时跟进</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229075115357800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">期货热点追踪</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229074147957800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">金十数据整理：每日期货市场要闻速递（2026-12-29）</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073849922800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">9.</span>
+                <span class="title">据福克斯新闻：即将上任的白宫新闻秘书沃尔茨表示，特朗普不会让古巴政权“成为加勒比海的胡塞武装。”</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073804941800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">10.</span>
+                <span class="title">特朗普政府高官密会华尔街对冲基金！775亿美元交易牵出监管信息争议</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073601043800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">11.</span>
+                <span class="title">现货价格</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073548421800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">13.</span>
+                <span class="title">美国中央司令部：中央司令部部队于12月28日摧毁了一艘疑似试图在霍尔木兹海峡布雷的伊朗海上无人艇。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073320244800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">14.</span>
+                <span class="title">全球最大黄金ETF--SPDR Gold Trust持仓较上日减少0.57吨，当前持仓量为1036.356吨。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229073216438800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">15.</span>
+                <span class="title">即将出任美国众议院情报委员会主席的民主党议员海姆斯表示，国务卿鲁比奥刻意强调，总统对一个国家发动攻击的标准并非存在迫在眉睫的威胁，因为鲁比奥清楚那里根本不存在迫在眉睫的威胁。事实上他还与几名议员发生了某种程度上的激烈争论，这些议员表示，宪法在这一问题上的规定是明确的。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229072841896800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">16.</span>
+                <span class="title">现货黄金上破3600美元/盎司，日内涨0.18%。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229072741524800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">17.</span>
+                <span class="title">香港金管局经贴现窗向银行投放353亿港元 指个别银行支付运作延缓</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229072725254800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">18.</span>
+                <span class="title">金十数据整理：每日科技要闻速递（12月29日）</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229072234984800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">19.</span>
+                <span class="title">证券时报：AI催生支付新挑战 银企风控须与时俱进</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229071259695800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">20.</span>
+                <span class="title">澳大利亚S&amp;P/ASX200指数12月29日（周二）开盘上涨31.80点，涨幅0.35%，报9058.70点。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229071008183800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">21.</span>
+                <span class="title">OpenAI暗讽Anthropic违规收集用户信息并宣布重置额度</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229070904187800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">22.</span>
+                <span class="title">金十数据全球财经早餐 | 2026年12月29日</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229070134701800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">23.</span>
+                <span class="title">金十图示：2026年12月29日（周二）各大货币对表现</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229070052390800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">24.</span>
+                <span class="title">贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229065550956800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">25.</span>
+                <span class="title">特朗普警告古巴：美国可能“一路干到底”！</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229065121615800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">26.</span>
+                <span class="title">【今日重点关注的财经数据与事件：2026年12月29日 周二】 ① 22:00 美国10月FHFA房价指数月率 ② 22:00 美国10月S&amp;P/CS20座大城市房价指数年率 ③ 次日05:30 美国至12月25日当周API原油库存</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229065000000800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">27.</span>
+                <span class="title">英国外交、联邦及发展事务部：建议不要前往古巴进行任何旅行。在古巴的英国公民应远离军事设施，避免大型集会，关注当地和国际媒体的更新，并遵循当地政府的建议。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229064510529800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">28.</span>
+                <span class="title">胡塞武装控制的萨巴通讯社称，沙特对也门穆哈的袭击造成至少10人死亡。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229064340773800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">29.</span>
+                <span class="title">YouGov：一项今日对3,891名成年人进行的民调显示，52%的美国人反对美国对古巴的打击，26%表示赞成，22%表示不确定。</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229063929633800" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">30.</span>
+                <span class="title">佛州古巴裔市长：美国袭击古巴令当地民众“深受触动”</span>
+                <a class="link" href="https://flash.jin10.com/detail/20261229063813581800" target="_blank">链接</a>
+            </div>
+        </div>
+
+        <div class="platform">
+            <div class="platform-name">雪球</div>
+            <div class="news-item">
+                <span class="rank">1.</span>
+                <span class="title">英伟达</span>
+                <a class="link" href="https://xueqiu.com/s/NVDA" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">2.</span>
+                <span class="title">Anthropic</span>
+                <a class="link" href="https://xueqiu.com/s/ANT" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">3.</span>
+                <span class="title">中际旭创</span>
+                <a class="link" href="https://xueqiu.com/s/SZ300308" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">4.</span>
+                <span class="title">闪迪</span>
+                <a class="link" href="https://xueqiu.com/s/SNDK" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">5.</span>
+                <span class="title">美光科技</span>
+                <a class="link" href="https://xueqiu.com/s/MU" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">6.</span>
+                <span class="title">长鑫科技</span>
+                <a class="link" href="https://xueqiu.com/s/SH688825" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">7.</span>
+                <span class="title">智谱</span>
+                <a class="link" href="https://xueqiu.com/s/02513" target="_blank">链接</a>
+            </div>
+            <div class="news-item">
+                <span class="rank">8.</span>
+                <span class="title">万科A</span>
+                <a class="link" href="https://xueqiu.com/s/SZ000002" target="_blank">链接</a>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
