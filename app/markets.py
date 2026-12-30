@@ -199,15 +199,19 @@ def fixed(k,b):
         return [row(k,'日经指数官网',f'{d} 日经225收盘 {x:,.2f} 点',d,'全球股票')]
     if k=='fedH15':
         s=b.decode()
-        ds=[datetime.datetime.strptime('/'.join(a),'%Y/%b/%d').date().isoformat() for a in re.findall(r'>(\d{4})<br>(\w+)<br>(\d+)</th>',s)]
+        thead=s.split('</thead>',1)[0] if '</thead>' in s else s
+        ds=[datetime.datetime.strptime('/'.join(a),'%Y/%b/%d').date().isoformat()
+            for a in re.findall(r'>\s*(\d{4})\s*<br\s*/?>\s*([A-Za-z]{3})\.?\s*<br\s*/?>\s*(\d{1,2})(?:\s*[*†‡]|\s*<[^>]+>)*\s*</th>',thead,re.I)]
         table=s.split('>Nominal ',1)[1]
         out=[]
         for term in ('2','10','30'):
             tr=table.split('>'+term+'-year</th>',1)[1].split('</tr>',1)[0]
             cells=[html.unescape(v).strip() for v in re.findall('<td[^>]*>(.*?)</td>',tr,re.S)]
             if not ds or len(ds)!=len(cells):raise ValueError('H15')
-            d,x=max((d,value(v,-10,50)) for d,v in zip(ds,cells) if re.fullmatch(r'-?[0-9.]+',v))
-            d=iso_date(d,7)
+            valid=[(d,value(v,-10,50)) for d,v in zip(ds,cells) if re.fullmatch(r'-?[0-9.]+',v)]
+            if not valid:raise ValueError('H15_empty')
+            d,x=max(valid)
+            d=iso_date(d,10)
             out.append(row(k,'美联储 H.15',f'{d} 美国{term}年期国债固定期限名义收益率 {x}%',d,'美债'))
         return out
     if k=='qt2':
@@ -412,6 +416,12 @@ def _tr_curl_fetch(url,timeout=18):
         return int(code.decode().strip()),body
     except Exception:
         return None,None
+def _fmt_err(e):
+    name=type(e).__name__
+    detail=' '.join(str(e).split())[:48]
+    if detail and not re.search(r'https?://|token|key|secret|auth|bearer|@',detail,re.I):
+        return f'{name}: {detail}'
+    return name
 def probe(k):
     is_fred=(k in FRED or k=='batchfred')
     hdrs=DataFetcher.DEFAULT_HEADERS if k in SOURCES else ({'User-Agent':'curl/8.7.1','Accept':'*/*'} if (is_fred or k=='oil') else {'User-Agent':'TrendRadar/2.0 financial news & statistics'})
@@ -427,7 +437,7 @@ def probe(k):
             try:
                 code,body=_tr_curl_fetch(URL[k],timeout=tmo)
             except Exception as ex:
-                last_err=type(ex).__name__
+                last_err=_fmt_err(ex)
                 continue
             if code==200 and body:
                 content=body
@@ -435,7 +445,10 @@ def probe(k):
             last_err=('HTTP '+str(code)) if code else 'Timeout'
         if content is None:
             return [],last_err
-        data=decode(k,content)
+        try:
+            data=decode(k,content)
+        except Exception as ex:
+            return [],_fmt_err(ex)
         if not data: return [],'无合格数据'
         return data,'ok'
     last_err='Unknown'
@@ -465,9 +478,10 @@ def probe(k):
                 return _fallback_curl(last_err)
             return [],last_err
         except Exception as e:
+            err=_fmt_err(e)
             if is_fred:
-                return _fallback_curl(type(e).__name__)
-            return [],type(e).__name__
+                return _fallback_curl(err)
+            return [],err
     return [],last_err
 def decide(pool,health):
     routes={}; selected=[]; gaps=[]; switches={}; standby=[]
@@ -845,6 +859,8 @@ def packetize(title,rows,summary,counts,audit):
         if _st in ('ReadTimeout','ConnectTimeout','Timeout'):return f'{_st}（连接或读取超时）'
         if _st in ('ConnectionError','SSLError','ProxyError','ChunkedEncodingError'):return f'{_st}（网络连接中断）'
         if _st=='无合格数据':return '无合格数据（返回为空或未命中筛选条件）'
+        if _st.endswith(': stale'):return f'{_st}（数据超期或上游暂未更新）'
+        if _st.endswith(': H15') or _st.endswith(': H15_empty'):return f'{_st}（H.15 表格结构或空值解析异常）'
         return f'{_st}（抓取异常）'
     source_names=[]
     for _k in used_sources:
