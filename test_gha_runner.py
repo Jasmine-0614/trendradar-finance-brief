@@ -696,6 +696,47 @@ class GitHubActionsRunnerTests(unittest.TestCase):
         self.assertIn('README.md', agents)
         self.assertIn('Mermaid', agents)
 
+    def test_15_fedh15_holiday_footnote_and_error_detail(self):
+        sample_h15 = (
+            '<table id="h15table"><thead><tr>'
+            '<th class="colhead" id="instruments">Instruments</th>'
+            '<th id="col1" class="colhead">2026<br>Dec<br>22</th>'
+            '<th id="col2" class="colhead">2026<br>Dec<br>23</th>'
+            '<th id="col3" class="colhead">2026<br>Dec<br>24</th>'
+            '<th id="col4" class="colhead">2026<br>Dec<br>25*</th>'
+            '<th id="col5" class="colhead">2026<br>Dec<br>28</th>'
+            '</tr></thead><tbody><tr><th>Nominal </th></tr>'
+            '<tr><th>2-year</th><td>4.85</td><td>4.86</td><td>4.85</td><td>&nbsp;&nbsp;</td><td>4.85</td></tr>'
+            '<tr><th>10-year</th><td>5.02</td><td>5.03</td><td>5.04</td><td>&nbsp;&nbsp;</td><td>5.04</td></tr>'
+            '<tr><th>30-year</th><td>5.41</td><td>5.42</td><td>5.43</td><td>&nbsp;&nbsp;</td><td>5.44</td></tr>'
+            '</tbody></table>'
+        ).encode('utf-8')
+        anchor = dt.datetime(2026, 12, 30, 20, 1, 0, tzinfo=m.zone)
+        with patch.object(m, 'stamp', return_value=anchor):
+            rows = m.fixed('fedH15', sample_h15)
+        self.assertEqual(len(rows), 3)
+        self.assertTrue(all(r['published_at'] == '2026-12-28' for r in rows))
+        self.assertIn('4.85%', rows[0]['title'])
+        self.assertIn('5.04%', rows[1]['title'])
+        self.assertIn('5.44%', rows[2]['title'])
+
+        # All-blank holiday table raises explicit H15_empty
+        blank_h15 = (
+            '<table id="h15table"><thead><tr>'
+            '<th id="col1">2026<br>Dec<br>25*</th>'
+            '</tr></thead><tbody><tr><th>Nominal </th></tr>'
+            '<tr><th>2-year</th><td>&nbsp;</td></tr>'
+            '</tbody></table>'
+        ).encode('utf-8')
+        with patch.object(m, 'stamp', return_value=anchor):
+            with self.assertRaisesRegex(ValueError, 'H15_empty'):
+                m.fixed('fedH15', blank_h15)
+
+        # Error formatter preserves safe diagnostics and strips sensitive/URL details
+        self.assertEqual(m._fmt_err(ValueError('H15')), 'ValueError: H15')
+        self.assertEqual(m._fmt_err(ValueError('stale')), 'ValueError: stale')
+        self.assertEqual(m._fmt_err(RuntimeError('failed https://secret.invalid/token=123')), 'RuntimeError')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

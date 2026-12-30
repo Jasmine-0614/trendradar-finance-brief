@@ -1,6 +1,6 @@
 # TrendRadar 金融早晚报（GitHub Actions + Cloudflare Workers）
 
-本仓库基于 `TrendRadar-Google-Cloud` 迁移包适配 GitHub Actions 运行，保持 `app/`（91 个受 `app-sha256.json` 校验的文件）零改动，维持每天北京时间 **08:00**（早报）与 **20:00**（晚报）业务规则及双路 Bark 并发推送。
+本仓库基于 `TrendRadar-Google-Cloud` 迁移包适配 GitHub Actions 运行，通过 `app-sha256.json` 对 `app/`（91 个核心文件）进行完整性校验，维持每天北京时间 **08:00**（早报）与 **20:00**（晚报）业务规则及双路 Bark 并发推送。
 
 ## 程序流程图
 
@@ -9,7 +9,7 @@
 ```mermaid
 flowchart TD
     subgraph S1["阶段 1 · 定时触发与保活"]
-        cf["Cloudflare Workers Cron (北京 08:00 / 20:00 -> POST dispatches)"]
+        cf["Cloudflare Workers Cron (错峰北京 08:02 / 20:02 -> POST dispatches)"]
         manual["手动 workflow_dispatch (status / verify / scheduled / run-now / arm / disarm)"]
         keepalive["keepalive.yml (每月 1/15 日更新 .github/keepalive.txt, 零 Secrets)"]
     end
@@ -67,7 +67,7 @@ flowchart TD
 
 ## 运行机制
 
-- **定时调度**：`.github/workflows/trendradar.yml` 仅保留 `workflow_dispatch` 触发，由外部 **Cloudflare Workers Cron** 在每天 UTC `00:00`（北京时间 `08:00`）与 `12:00`（北京时间 `20:00`）准点调用 `mode=scheduled`（分别映射至规范槽位 `YYYY-MM-DD/08` 与 `YYYY-MM-DD/20`），已移除延迟严重的 GitHub 原生 `on: schedule`。
+- **定时调度**：`.github/workflows/trendradar.yml` 仅保留 `workflow_dispatch` 触发，由外部 **Cloudflare Workers Cron** 在每天 UTC `00:02`（北京时间 `08:02`）与 `12:02`（北京时间 `20:02`）错峰调用 `mode=scheduled`（避开整点 UTC 队列拥堵，仍映射至规范槽位 `YYYY-MM-DD/08` 与 `YYYY-MM-DD/20`），已移除延迟严重的 GitHub 原生 `on: schedule`。
 - **内容权重配额**：证券 `45%`（美股 12 / 美债 8 / 大陆股票 9 / 大陆债券 6 / 全球股票 6 / 全球债券 4）、宏观 `30%`（美国 12 / 大陆 12 / 其他 6）、行业热点 `20%`、其他金融 `5%`。
 - **延迟容忍窗口（可配置）**：通过仓库变量 `TR_SLOT_WINDOW_MINUTES` 配置，代码默认 `60` 分钟，线上推荐设为 `239` 分钟（允许延迟至 `11:59` / `23:59`），合法范围为 `1`～`239` 分钟。
 - **持久化与原子防重**：状态、槽位锁和滚动归档保存在独立 orphan 分支 `state` 上（与代码分支 `main` 完全隔离）：
