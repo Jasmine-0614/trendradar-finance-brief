@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-31T08:03:38.166005+08:00",
+  "time": "2026-12-31T20:03:32.239303+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "jin10": {
       "status": "ok",
-      "count": 29
+      "count": 30
     },
     "xueqiu": {
       "status": "ok",
@@ -32,15 +32,15 @@
     },
     "thepaper": {
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     "zhihu": {
       "status": "无合格数据",
       "count": 0
     },
     "weibo": {
-      "status": "ok",
-      "count": 1
+      "status": "无合格数据",
+      "count": 0
     },
     "CPIAUCSL": {
       "status": "ok",
@@ -68,11 +68,11 @@
     },
     "ecb": {
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     "boj": {
       "status": "ok",
-      "count": 14
+      "count": 12
     },
     "treasury": {
       "status": "ok",
@@ -92,7 +92,7 @@
     },
     "more": {
       "status": "ok",
-      "count": 30
+      "count": 29
     },
     "bond": {
       "status": "ok",
@@ -112,7 +112,7 @@
     },
     "cnbctech": {
       "status": "ok",
-      "count": 19
+      "count": 21
     },
     "stocks": {
       "status": "ok",
@@ -124,7 +124,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 17
+      "count": 21
     },
     "oil": {
       "status": "ok",
@@ -140,15 +140,15 @@
     },
     "ssebond": {
       "status": "ok",
-      "count": 22
+      "count": 21
     },
     "bank": {
       "status": "ok",
-      "count": 243
+      "count": 245
     },
     "chinabonds": {
       "status": "ok",
-      "count": 18
+      "count": 23
     },
     "ecb2": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 45
+      "count": 46
     },
     "td": {
       "status": "ok",
@@ -180,7 +180,7 @@
     },
     "sina_stock": {
       "status": "ok",
-      "count": 138
+      "count": 142
     },
     "fxnews": {
       "status": "ok",
@@ -192,11 +192,11 @@
     },
     "asia": {
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     "eu": {
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     "japan": {
       "status": "ok",
@@ -278,6 +278,7 @@
       "used": "japan",
       "alternatives": [
         "asia",
+        "stocks",
         "more",
         "th"
       ],
@@ -321,7 +322,7 @@
         "wallstreetcn-news",
         "cls-telegraph"
       ],
-      "items": 6
+      "items": 4
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -329,6 +330,7 @@
       "used": "bank",
       "alternatives": [
         "pop",
+        "cls-hot",
         "wallstreetcn-hot"
       ],
       "items": 4
@@ -353,7 +355,7 @@
         "uk",
         "bond"
       ],
-      "items": 3
+      "items": 1
     },
     "科技产业": {
       "topic": "行业热点",
@@ -362,7 +364,7 @@
       "alternatives": [
         "bank",
         "more",
-        "asia"
+        "pop"
       ],
       "items": 6
     },
@@ -371,6 +373,7 @@
       "primary": "bank",
       "used": "bank",
       "alternatives": [
+        "pop",
         "cnbctech",
         "more"
       ],
@@ -431,8 +434,10 @@
       "topic": "全球股票",
       "primary": "eu",
       "used": "bbc",
-      "alternatives": [],
-      "items": 1
+      "alternatives": [
+        "stocks"
+      ],
+      "items": 2
     },
     "亚洲市场": {
       "topic": "全球股票",
@@ -545,7 +550,7 @@
         "bond",
         "fxnews"
       ],
-      "items": 29
+      "items": 30
     },
     "雪球": {
       "topic": null,
@@ -566,7 +571,7 @@
         "pop",
         "bank"
       ],
-      "items": 1
+      "items": 2
     },
     "知乎财经筛选": {
       "topic": null,
@@ -580,18 +585,18 @@
     "微博财经筛选": {
       "topic": null,
       "primary": "weibo",
-      "used": "weibo",
+      "used": "bank",
       "alternatives": [
-        "bank",
         "pop"
       ],
-      "items": 1
+      "items": 5
     }
   },
   "switched": {
     "美联储动态": "world",
     "欧洲市场": "bbc",
-    "知乎财经筛选": "bbc"
+    "知乎财经筛选": "bbc",
+    "微博财经筛选": "bank"
   },
   "gaps": [],
   "coverage": [
@@ -620,7 +625,5 @@
     "行业热点",
     "其他金融"
   ],
-  "no_live_backup": [
-    "欧洲市场"
-  ]
+  "no_live_backup": []
 }
