@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2026-12-31T20:03:32.239303+08:00",
+  "time": "2027-01-01T08:03:40.534035+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -32,15 +32,15 @@
     },
     "thepaper": {
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     "zhihu": {
       "status": "无合格数据",
       "count": 0
     },
     "weibo": {
-      "status": "无合格数据",
-      "count": 0
+      "status": "ok",
+      "count": 1
     },
     "CPIAUCSL": {
       "status": "ok",
@@ -75,12 +75,12 @@
       "count": 12
     },
     "treasury": {
-      "status": "ok",
-      "count": 3
+      "status": "HTTP 404",
+      "count": 0
     },
     "treasury_csv": {
-      "status": "ok",
-      "count": 3
+      "status": "HTTP 404",
+      "count": 0
     },
     "marketwatch": {
       "status": "ok",
@@ -104,7 +104,7 @@
     },
     "uk": {
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     "qt2": {
       "status": "ok",
@@ -112,7 +112,7 @@
     },
     "cnbctech": {
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     "stocks": {
       "status": "ok",
@@ -128,7 +128,7 @@
     },
     "oil": {
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     "pop": {
       "status": "ok",
@@ -144,11 +144,11 @@
     },
     "bank": {
       "status": "ok",
-      "count": 245
+      "count": 246
     },
     "chinabonds": {
       "status": "ok",
-      "count": 23
+      "count": 21
     },
     "ecb2": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 46
+      "count": 42
     },
     "td": {
       "status": "ok",
@@ -180,7 +180,7 @@
     },
     "sina_stock": {
       "status": "ok",
-      "count": 142
+      "count": 140
     },
     "fxnews": {
       "status": "ok",
@@ -222,11 +222,8 @@
     "美债曲线": {
       "topic": "美债",
       "primary": "treasury_csv",
-      "used": "treasury_csv",
-      "alternatives": [
-        "fedH15",
-        "treasury"
-      ],
+      "used": "fedH15",
+      "alternatives": [],
       "items": 3
     },
     "沪深指数": {
@@ -434,10 +431,8 @@
       "topic": "全球股票",
       "primary": "eu",
       "used": "bbc",
-      "alternatives": [
-        "stocks"
-      ],
-      "items": 2
+      "alternatives": [],
+      "items": 1
     },
     "亚洲市场": {
       "topic": "全球股票",
@@ -571,7 +566,7 @@
         "pop",
         "bank"
       ],
-      "items": 2
+      "items": 1
     },
     "知乎财经筛选": {
       "topic": null,
@@ -585,18 +580,19 @@
     "微博财经筛选": {
       "topic": null,
       "primary": "weibo",
-      "used": "bank",
+      "used": "weibo",
       "alternatives": [
+        "bank",
         "pop"
       ],
-      "items": 5
+      "items": 1
     }
   },
   "switched": {
+    "美债曲线": "fedH15",
     "美联储动态": "world",
     "欧洲市场": "bbc",
-    "知乎财经筛选": "bbc",
-    "微博财经筛选": "bank"
+    "知乎财经筛选": "bbc"
   },
   "gaps": [],
   "coverage": [
@@ -614,7 +610,6 @@
   ],
   "backup_coverage": [
     "美股",
-    "美债",
     "大陆股票",
     "大陆债券",
     "全球股票",
@@ -625,5 +620,8 @@
     "行业热点",
     "其他金融"
   ],
-  "no_live_backup": []
+  "no_live_backup": [
+    "美债曲线",
+    "欧洲市场"
+  ]
 }
