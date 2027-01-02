@@ -1,6 +1,6 @@
 {
   "version": "markets-45-30-20-5-v2",
-  "time": "2027-01-02T08:03:39.440002+08:00",
+  "time": "2027-01-02T20:03:29.892043+08:00",
   "health": {
     "wallstreetcn-hot": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "wallstreetcn-news": {
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     "cls-telegraph": {
       "status": "ok",
@@ -24,15 +24,15 @@
     },
     "jin10": {
       "status": "ok",
-      "count": 25
+      "count": 29
     },
     "xueqiu": {
       "status": "ok",
       "count": 8
     },
     "thepaper": {
-      "status": "无合格数据",
-      "count": 0
+      "status": "ok",
+      "count": 2
     },
     "zhihu": {
       "status": "无合格数据",
@@ -112,7 +112,7 @@
     },
     "cnbctech": {
       "status": "ok",
-      "count": 19
+      "count": 18
     },
     "stocks": {
       "status": "ok",
@@ -140,7 +140,7 @@
     },
     "ssebond": {
       "status": "ok",
-      "count": 6
+      "count": 19
     },
     "bank": {
       "status": "ok",
@@ -160,7 +160,7 @@
     },
     "spdr": {
       "status": "ok",
-      "count": 39
+      "count": 34
     },
     "td": {
       "status": "ok",
@@ -196,7 +196,7 @@
     },
     "eu": {
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     "japan": {
       "status": "ok",
@@ -253,6 +253,7 @@
       "primary": "chinabonds",
       "used": "chinabonds",
       "alternatives": [
+        "ssebond",
         "cnindex"
       ],
       "items": 3
@@ -313,9 +314,11 @@
       "primary": "pop",
       "used": "pop",
       "alternatives": [
-        "bank"
+        "bank",
+        "wallstreetcn-news",
+        "cls-telegraph"
       ],
-      "items": 3
+      "items": 5
     },
     "国内政策": {
       "topic": "大陆宏观",
@@ -417,8 +420,7 @@
       "primary": "sina_stock",
       "used": "sina_stock",
       "alternatives": [
-        "bank",
-        "cls-hot"
+        "bank"
       ],
       "items": 5
     },
@@ -520,7 +522,7 @@
         "world",
         "more"
       ],
-      "items": 28
+      "items": 27
     },
     "财联社电报": {
       "topic": null,
@@ -542,7 +544,7 @@
         "bond",
         "fxnews"
       ],
-      "items": 25
+      "items": 29
     },
     "雪球": {
       "topic": null,
@@ -558,11 +560,12 @@
     "澎湃财经筛选": {
       "topic": null,
       "primary": "thepaper",
-      "used": "pop",
+      "used": "thepaper",
       "alternatives": [
+        "pop",
         "bank"
       ],
-      "items": 5
+      "items": 2
     },
     "知乎财经筛选": {
       "topic": null,
@@ -588,7 +591,6 @@
     "美债曲线": "fedH15",
     "美联储动态": "world",
     "欧洲市场": "more",
-    "澎湃财经筛选": "pop",
     "知乎财经筛选": "bbc"
   },
   "gaps": [],
