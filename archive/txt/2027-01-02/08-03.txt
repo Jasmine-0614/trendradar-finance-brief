@@ -1,0 +1,281 @@
+qt2 | 腾讯行情
+1. 2026-12-31 纳斯达克综合指数 24,493.17 点，较前收 -0.96% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#35d9f1d6487172eb]
+2. 2026-12-31 道琼斯工业指数 49,520.78 点，较前收 -0.88% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#7c35e2f2babcbe3b]
+3. 2026-12-31 标普500 7,265.61 点，较前收 -0.90% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#b0b9695a95b4b27f]
+4. 2026-12-31 沪深300 3,985.80 点，较前收 +0.89% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#c9aeeadccc4d4ca2]
+5. 2026-12-31 上证指数 3,610.97 点，较前收 +0.76% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#a4a97e98859bb668]
+6. 2026-12-31 深证成指 10,497.77 点，较前收 +1.68% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#01dc05d158448d57]
+7. 2026-12-31 上证国债指数 233.94 点，较前收 -0.05% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#394f45be6260c330]
+8. 2026-12-31 上证企债指数 311.58 点，较前收 +0.01% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#81914b59087d741b]
+9. 2026-12-31 恒生指数 22,773.48 点，较前收 +0.22% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#22c6b5cb7239f6af]
+10. 2026-12-31 恒生科技指数 3,528.55 点，较前收 +0.09% [URL:https://qt.gtimg.cn/q=sh000012,sh000013,sh000110,sh511260,sh511010,sh511220,us.IXIC,us.DJI,us.INX,sh000300,sh000001,sz399001,hkHSI,hkHSTECH#f2702d11f2c07555]
+
+fedH15 | 美联储 H.15
+1. 2026-12-30 美国2年期国债固定期限名义收益率 4.83% [URL:https://www.federalreserve.gov/releases/h15/#ad575bafb0db0568]
+2. 2026-12-30 美国10年期国债固定期限名义收益率 5.06% [URL:https://www.federalreserve.gov/releases/h15/#fc07b79d86997aca]
+3. 2026-12-30 美国30年期国债固定期限名义收益率 5.47% [URL:https://www.federalreserve.gov/releases/h15/#ef7cf9e0a94b7d24]
+
+chinabonds | 中国债券信息网
+1. 关于公布2027年第一季度国债发行有关安排的通知 [URL:https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261231_855694342.html]
+2. 中国农业发展银行2026年第五期金融债券发行文件（2027年01月04日） [URL:https://www.chinabond.com.cn/xxpl/ywzc_fxyfxdh/fxyfxdh_zqzl/zqzl_jrzq/jrzq_fxwj/fxwj_zcxjrz/fxwj_zgnyfzyhzq/202612/t20261231_855693301.html]
+
+japan | 日经指数官网
+1. 2026-12-30 日经225收盘 61,060.46 点 [URL:https://indexes.nikkei.co.jp/en/nkave/archives/data]
+
+euro | 欧洲央行
+1. 2026-12-29 欧元区 AAA 级政府债券10年期即期利率 3.338% [URL:https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?lastNObservations=5&format=csvdata]
+
+ca2 | 加拿大央行
+1. 2026-12-31 加拿大10年期基准国债收益率 3.83% [URL:https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?recent=6]
+
+world | Investing 全球经济
+1. US raises tariff on Canadian autos, intensifying trade war [URL:https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303]
+2. China vows countermeasures over U.S. car ban [URL:https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641]
+3. New Trump consumer watchdog chief rescinds plan to cut agency staff, email says [URL:https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068]
+4. US stocks stumble to end 2026, down for fourth straight day [URL:https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661]
+
+pop | 中新网财经
+1. 扩容提质——消费蓄能增长的焕新答卷 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml]
+2. 旺市大集华南首展登陆深圳 点亮深港跨年消费 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml]
+3. 告别冬季限定 屋顶旱雪道打造南方四季滑雪消费场景 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758620.shtml]
+4. “沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？ [URL:https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml]
+5. 最大回撤约39%！2027年金价怎么走？最新研判→ [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml]
+6. 福建平潭税收新政实施 首票入区退税货物、保税进口货物通关 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml]
+7. 云南算力聚合平台上线 助力AI产业发展 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml]
+8. 2026年杭州二手房网签约8.79万套 [URL:https://www.chinanews.com.cn/cj/2027/01-01/10758762.shtml]
+
+bank | 第一财经
+1. 一图读懂｜2027全球央行路径全景图 [URL:https://www.yicai.com/news/103516482.html]
+2. 跨年消费这笔账，地方开始放长线 [URL:https://www.yicai.com/news/103516442.html]
+3. 晓数点丨券商1月金股出炉，涉及消费、半导体等领域 [URL:https://www.yicai.com/news/103516404.html]
+4. 制造业PMI连续2月回升，原材料价格加快下降 [URL:https://www.yicai.com/news/103515105.html]
+5. 美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7% [URL:https://www.yicai.com/news/103516257.html]
+6. 百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化 [URL:https://www.yicai.com/news/103515790.html]
+7. 2026年家电业增长退潮：挣扎、变革、整合，遥望智能家居的远方 [URL:https://www.yicai.com/news/103515915.html]
+8. 蔚来ES9完成第5万辆新车交付，博世智能驾控中国区销售额首破百亿｜一周车闻 [URL:https://www.yicai.com/news/103515919.html]
+
+bond | Investing 经济指标
+1. South Korea exports post best year in more than half a century on AI boom [URL:https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595]
+2. South Korea trade surplus hits record high in Dec on strong exports [URL:https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581]
+3. US weekly jobless claims edge up from cyber-attack induced lows [URL:https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778]
+4. Natural gas storage data reveals smaller-than-expected drawdown [URL:https://www.investing.com/news/economic-indicators/natural-gas-storage-data-reveals-smallerthanexpected-drawdown-93CH-5108886]
+
+ecb | 欧洲央行公告
+1. Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung [URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html]
+
+cnbctech | CNBC 科技
+1. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 [URL:https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html]
+2. What to know before giving personal AI agents access to your data or money [URL:https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html]
+3. Google says the Gemini hack was material. It hasn’t said why [URL:https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html]
+4. Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says [URL:https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html]
+5. Google says attacker stole code of Gemini AI models in cyber breach [URL:https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html]
+6. Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX [URL:https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html]
+
+oil | 美国能源信息署
+1. Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil [URL:https://www.eia.gov/todayinenergy/detail.php?id=68684]
+2. U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026 [URL:https://www.eia.gov/todayinenergy/detail.php?id=68664]
+
+fx | 欧洲央行
+1. 2026-12-31 欧元参考汇率，1 欧元兑 1.0585 美元、7.0565 元人民币、172.11 日元 [URL:https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml]
+
+fxnews | Investing 外汇
+1. Loonie ends 2026 on a sour note, drops about 5% for the year [URL:https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495]
+2. Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound [URL:https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458]
+3. Trump hits refined copper imports with 15% tariff [URL:https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443]
+
+cnbc | CNBC 美国
+1. Trump says the U.S. has launched airstrikes against Iran [URL:https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html]
+2. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 [URL:https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html]
+3. The strongest El Niño in decades is set to push up shipping and food prices in 2027 [URL:https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html]
+4. Trump hikes Canada auto tariffs to 35% [URL:https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html]
+5. Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes [URL:https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html]
+
+sina_stock | 新浪证券
+1. 2026年A股分红融资画像：分红回购连续2年超2.7万亿元 ，1.16万亿元股权融资更“硬” [URL:https://finance.sina.com.cn/stock/zqgd/2027-01-02/doc-inkheyzr9977397.shtml]
+2. 2026年ETF大变局！宽基“失血”，债券、行业主题ETF成增量主力 [URL:https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzp9394591.shtml]
+3. 晕了晕了！2026年机构大动作调仓，行业主题类ETF净流入逾2700亿元，这个题材最受资金追捧（附名单） [URL:https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcakk4350572.shtml]
+
+more | CNBC 国际
+1. UK withdraws embassy staff from Iran as Trump weighs major military strikes [URL:https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html]
+
+asia | CNBC 亚洲
+1. China's factory activity contracts for a third straight month [URL:https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html]
+2. Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk [URL:https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html]
+3. Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits [URL:https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html]
+
+fred-CPIAUCSL | FRED · CPIAUCSL
+1. 2026年11月 美国 CPI（城市消费者总体）（季调）指数 337.196，上月 337.476，环比 -0.1% [URL:https://fred.stlouisfed.org/series/CPIAUCSL]
+
+fred-PPIFIS | FRED · PPIFIS
+1. 2026年11月 美国最终需求 PPI（季调）指数 159.731，上月 159.931，环比 -0.1% [URL:https://fred.stlouisfed.org/series/PPIFIS]
+
+fred-PAYEMS | FRED · PAYEMS
+1. 2026年11月 美国非农就业人数（季调）159,209,000 人，上月 159,215,000 人，环比变化 -6,000 人 [URL:https://fred.stlouisfed.org/series/PAYEMS]
+
+wallstreetcn-hot | 华尔街见闻
+1. 特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人” [URL:https://wallstreetcn.com/articles/3789360]
+2. 2026年，金银史诗级暴跌 [URL:https://wallstreetcn.com/articles/3789370]
+3. 马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身"AI四强" [URL:https://wallstreetcn.com/articles/3789368]
+4. 2026年造车新势力交付成绩单：零跑超100万辆摘销冠，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆 [URL:https://wallstreetcn.com/articles/3789375]
+5. 跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？ [URL:https://wallstreetcn.com/articles/3789365]
+6. 存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20% [URL:https://wallstreetcn.com/articles/3789363]
+7. 美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平 [URL:https://wallstreetcn.com/articles/3789356]
+8. 四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现 [URL:https://wallstreetcn.com/articles/3789358]
+9. 报道：特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标 [URL:https://wallstreetcn.com/articles/3789384]
+10. Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法 [URL:https://wallstreetcn.com/articles/3789367]
+
+cls-hot | 财联社热门
+1. 开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网 [URL:https://www.cls.cn/detail/2579128]
+2. 全员“不是真人”，安徽卫视转播节目上热搜，主持人、演员、观众均为AI [URL:https://www.cls.cn/detail/2579248]
+3. 展望2027：三大抓手，锚定国产算力进阶方向 [URL:https://www.cls.cn/detail/2579178]
+4. 2026公募业绩榜单出炉：杨宗昌包揽冠亚基，全市场六成产品亏损 [URL:https://www.cls.cn/detail/2579110]
+5. 【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗 [URL:https://www.cls.cn/detail/2579095]
+6. AI越过地平线 | 年终特稿 [URL:https://www.cls.cn/detail/2579245]
+7. 美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好 [URL:https://www.cls.cn/detail/2579083]
+8. 杨宗昌拿下双料冠军，化学学科出身，如何练成冠军体？ [URL:https://www.cls.cn/detail/2579233]
+9. 先行赔付21条出台，证监会明确从出资到追偿全流程规范 [URL:https://www.cls.cn/detail/2578915]
+10. 跨年夜“突生变局”！交易员火速押注美联储年中前加息三次 [URL:https://www.cls.cn/detail/2579103]
+11. 美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 | 环球市场 [URL:https://www.cls.cn/detail/2579094]
+12. 山鹰国际A股“最后一舞”曲终步未停：退市结局将定 要约博弈继续 [URL:https://www.cls.cn/detail/2578934]
+13. 不以山海为远——财经记者的2026年度脱口秀 [URL:https://www.cls.cn/detail/2578927]
+
+wallstreetcn-quick | 华尔街见闻快讯
+1. 据知情人士透露，美国总统特朗普与沙特王储周五早些时候通了电话。（路透） [URL:https://wallstreetcn.com/livenews/3224692]
+2. 美国对伊朗的打击行动中使用了美国B-1轰炸机。 [URL:https://wallstreetcn.com/livenews/3224691]
+3. 北京日报 [URL:https://wallstreetcn.com/livenews/3224690]
+4. 英国外交发展部（FCDO）：建议不要前往也门的所有旅行，包括索科特拉岛。 [URL:https://wallstreetcn.com/livenews/3224689]
+5. 伊朗首都德黑兰再次传出爆炸声 [URL:https://wallstreetcn.com/livenews/3224688]
+6. 以色列全国转入必要活动状态，停止教育和社交等活动 [URL:https://wallstreetcn.com/livenews/3224687]
+7. 伊朗宣布关闭该国领空 [URL:https://wallstreetcn.com/livenews/3224686]
+8. 伊朗当局否认萨南达季石化厂遭袭击的报道。（伊朗国家广播电视台IRIB） [URL:https://wallstreetcn.com/livenews/3224684]
+9. 鲁比奥在打击伊朗前致电参议院外交关系委员会候任主席 [URL:https://wallstreetcn.com/livenews/3224683]
+10. 以军称监测到伊朗向以色列发射导弹 [URL:https://wallstreetcn.com/livenews/3224682]
+11. 以色列机场管理局：以领空禁止航班降落 [URL:https://wallstreetcn.com/livenews/3224681]
+12. 特朗普称在古巴问题上不排除任何选项，包括派遣地面部队 [URL:https://wallstreetcn.com/livenews/3224680]
+13. 美以首轮空袭伊朗各地军事目标 [URL:https://wallstreetcn.com/livenews/3224679]
+14. 一位熟悉袭击计划的人士表示，作为美以针对伊朗联合行动的一部分，以色列已将伊朗高层领导人作为打击目标。（路透） [URL:https://wallstreetcn.com/livenews/3224678]
+15. 特朗普证实对伊朗发动新一轮军事打击 [URL:https://wallstreetcn.com/livenews/3224677]
+16. 伊朗导弹反击以色列 [URL:https://wallstreetcn.com/livenews/3224676]
+17. 报道：伊朗拒绝了美国提出的直接谈判提议 [URL:https://wallstreetcn.com/livenews/3224675]
+18. 英国外交、联邦和发展事务部：现在建议除非必要，否则不要前往以色列，并继续建议不要前往以色列部分地区。 英国外交、联邦和发展办公室目前建议除必要旅行外不要前往约旦，并继续建议不要前往约旦部分地区。 [URL:https://wallstreetcn.com/livenews/3224674]
+19. 伊媒：伊朗武装部队“向目标开火”以回应美以袭击 [URL:https://wallstreetcn.com/livenews/3224673]
+20. 以色列试图刺杀伊朗最高领袖 [URL:https://wallstreetcn.com/livenews/3224672]
+21. 以色列军方称，首轮打击针对伊朗政权的军事资产，目标包括伊朗中部和西部的军事指挥官、导弹发射场以及防空系统。 [URL:https://wallstreetcn.com/livenews/3224671]
+22. 英国外交、联邦和发展办公室（UK FCDO）：现建议除必要旅行外，不要前往黎巴嫩。 [URL:https://wallstreetcn.com/livenews/3224670]
+23. 据媒体报道：美国总统特朗普的官员去年12月致信伊朗，寻求直接对话。 [URL:https://wallstreetcn.com/livenews/3224669]
+24. 特朗普就伊朗问题表态：敦促美国国会和世界各国审查我最近解密的具体情报。 [URL:https://wallstreetcn.com/livenews/3224668]
+25. 伊朗医疗机构进入高度戒备状态 [URL:https://wallstreetcn.com/livenews/3224667]
+26. 英国外交部：撤离在伊朗工作人员 大使馆远程运行 [URL:https://wallstreetcn.com/livenews/3224666]
+27. 伊拉克关闭领空。（伊拉克国家通讯社） [URL:https://wallstreetcn.com/livenews/3224665]
+28. 纽约市曼哈顿一货车爆炸致8人受伤 [URL:https://wallstreetcn.com/livenews/3224664]
+29. 美国总统特朗普周五下午与沙特阿拉伯通了电话。 [URL:https://wallstreetcn.com/livenews/3224663]
+30. 以色列军方：后方司令部进行形势评估后，决定更新防御政策指南。 作为变革的一部分，决定将所有地区从全面活动转为基本活动。 [URL:https://wallstreetcn.com/livenews/3224662]
+
+wallstreetcn-news | 华尔街见闻资讯
+1. 华尔街见闻早餐FM-Radio | 2027年1月2日 [URL:https://wallstreetcn.com/articles/3789378]
+2. 报道：特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标 [URL:https://wallstreetcn.com/articles/3789384]
+3. 美国四家情报机构负责人致信国会：古巴无人机能力增强，但项目现状难以评估 [URL:https://wallstreetcn.com/articles/3789382]
+4. 科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发 [URL:https://wallstreetcn.com/articles/3789381]
+5. Meta租用谷歌TPU，替掉了多少英伟达订单？ [URL:https://wallstreetcn.com/articles/3789380]
+6. 中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂 [URL:https://wallstreetcn.com/articles/3789379]
+7. 美国已有5个州因网络攻击宣布进入紧急状态 [URL:https://wallstreetcn.com/articles/3789377]
+8. 特斯拉第三代擎天柱亮相，这双手太像真人！ [URL:https://wallstreetcn.com/charts/41960484]
+9. 美国加征关税，但高库存或抑制进口，上半年伦铜承压 [URL:https://wallstreetcn.com/articles/3789357]
+10. 从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份 [URL:https://wallstreetcn.com/articles/3789372]
+11. 全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍 [URL:https://wallstreetcn.com/articles/3789373]
+12. 2026年造车新势力交付成绩单：零跑超100万辆摘销冠，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆 [URL:https://wallstreetcn.com/articles/3789375]
+13. 2027年资本市场：关注“预期差” [URL:https://wallstreetcn.com/articles/3789374]
+14. 2026年，金银史诗级暴跌 [URL:https://wallstreetcn.com/articles/3789370]
+15. 一针降价百万！“抗癌针”医保支付新标准落地实施 [URL:https://wallstreetcn.com/articles/3789371]
+16. 马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身"AI四强" [URL:https://wallstreetcn.com/articles/3789368]
+17. 韩国12月出口翻倍，芯片贡献近四分之三增量 [URL:https://wallstreetcn.com/articles/3789369]
+18. 跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？ [URL:https://wallstreetcn.com/articles/3789365]
+19. Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法 [URL:https://wallstreetcn.com/articles/3789367]
+20. 特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人” [URL:https://wallstreetcn.com/articles/3789360]
+21. 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！ [URL:https://wallstreetcn.com/articles/3782813]
+22. “手机式改款”失灵，2027车企重回长周期 [URL:https://wallstreetcn.com/articles/3789366]
+23. 存储股投资有多难？ [URL:https://wallstreetcn.com/charts/41960483]
+24. 一图读懂2026年全球主要资产变动 [URL:https://wallstreetcn.com/charts/41960482]
+25. 四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现 [URL:https://wallstreetcn.com/articles/3789358]
+26. 存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20% [URL:https://wallstreetcn.com/articles/3789363]
+27. 断返佣、堵黑市，电车八年旧账集中到期 [URL:https://wallstreetcn.com/articles/3789359]
+28. 广州中院裁定：恒大地产集团破产 [URL:https://wallstreetcn.com/articles/3789362]
+
+cls-telegraph | 财联社电报
+1. 伊朗首都德黑兰再次传出爆炸声 [URL:https://www.cls.cn/detail/2579325]
+2. 特拉维夫多地传出爆炸声 [URL:https://www.cls.cn/detail/2579324]
+3. 伊朗宣布关闭该国领空 [URL:https://www.cls.cn/detail/2579323]
+4. 以色列机场管理局：以领空禁止航班降落 [URL:https://www.cls.cn/detail/2579322]
+5. 美以首轮空袭伊朗各地军事目标 [URL:https://www.cls.cn/detail/2579321]
+6. 以军称监测到伊朗向以色列发射导弹 [URL:https://www.cls.cn/detail/2579320]
+7. 耶路撒冷附近传出疑似导弹拦截的爆炸声 [URL:https://www.cls.cn/detail/2579319]
+8. 长安汽车2026年交付255.39万辆 [URL:https://www.cls.cn/detail/2579318]
+9. 美以行动代号“真正同盟” [URL:https://www.cls.cn/detail/2579317]
+10. 特朗普证实美国袭击了伊朗 称规模史上罕见 [URL:https://www.cls.cn/detail/2579316]
+11. 以色列全国转入必要活动状态 停止教育和社交等活动 [URL:https://www.cls.cn/detail/2579314]
+12. 以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊 [URL:https://www.cls.cn/detail/2579313]
+13. 伊朗医疗机构进入高度戒备状态 [URL:https://www.cls.cn/detail/2579312]
+14. 布伦特原油期货暗盘涨超5% [URL:https://www.cls.cn/detail/2579311]
+15. 财联社1月2日电，以色列机场管理局称，民航运营暂停。 [URL:https://www.cls.cn/detail/2579310]
+16. 伊朗称已向敌方发射导弹 [URL:https://www.cls.cn/detail/2579309]
+17. 以色列全境警报 民众手机收到警报 [URL:https://www.cls.cn/detail/2579308]
+18. 伊朗多地传出爆炸声 德黑兰防空系统启动 [URL:https://www.cls.cn/detail/2579307]
+19. 耶路撒冷响起防空警报 [URL:https://www.cls.cn/detail/2579306]
+20. 美以对伊朗境内多个目标发动袭击 [URL:https://www.cls.cn/detail/2579305]
+21. 消息人士称特朗普下令对伊朗发动新一轮大规模空袭 [URL:https://www.cls.cn/detail/2579303]
+22. 外媒：伊朗马什哈德多次传出爆炸声 [URL:https://www.cls.cn/detail/2579302]
+23. 美国延长对古巴东部部分空域的飞行禁令 [URL:https://www.cls.cn/detail/2579301]
+24. 伊朗马什哈德传出若干爆炸声 [URL:https://www.cls.cn/detail/2579300]
+25. “埃里克”风暴致法国55万户家庭停电 [URL:https://www.cls.cn/detail/2579299]
+26. 伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击 [URL:https://www.cls.cn/detail/2579298]
+27. 以媒：以色列进入“最高警戒状态” 将跟随美方行动 [URL:https://www.cls.cn/detail/2579297]
+28. 纽约市曼哈顿一货车爆炸致8人受伤 [URL:https://www.cls.cn/detail/2579295]
+29. 立陶宛出任欧盟轮值主席国 [URL:https://www.cls.cn/detail/2579294]
+30. 古巴军方官员：遭美军空袭企业所产装备仅用于防御 [URL:https://www.cls.cn/detail/2579293]
+
+jin10 | 金十数据
+1. 以色列特拉维夫响起防空警报，多处传出爆炸声。 [URL:https://flash.jin10.com/detail/20270102074416371800]
+2. 特朗普：动用罕见规模打击伊朗 [URL:https://flash.jin10.com/detail/20270102074150868800]
+3. 伊朗已宣布关闭领空 [URL:https://flash.jin10.com/detail/20270102073830832800]
+4. 美以首轮空袭伊朗各地军事目标 [URL:https://flash.jin10.com/detail/20270102073347808800]
+5. 耶路撒冷、以色列特拉维夫等多地再度响起防空警报。 [URL:https://flash.jin10.com/detail/20270102073121777800]
+6. 以军称以色列与美国对伊朗发动联合军事行动 [URL:https://flash.jin10.com/detail/20270102073037363800]
+7. 特朗普证实对伊朗发动新一轮军事打击 [URL:https://flash.jin10.com/detail/20270102072917134800]
+8. 消息称以色列试图刺杀伊朗最高领袖 [URL:https://flash.jin10.com/detail/20270102072756766800]
+9. 伊朗武装部队已向敌方目标发射导弹 [URL:https://flash.jin10.com/detail/20270102072614589800]
+10. 美以对伊朗境内多个目标发动袭击 [URL:https://flash.jin10.com/detail/20270102072503172800]
+11. 美国欧洲司令部发言人：在我们临近1月6日至7日停火、并最终寻求结束乌克兰战争之际，这一阶段仍是又一项不可或缺的建立信任措施。 [URL:https://flash.jin10.com/detail/20270102060514049800]
+12. 美国欧洲司令部发言人：尽管乌克兰和俄罗斯均报告接触线上有活动，但自停火开始以来未发生重大远程打击，这是一个值得注意的里程碑。 [URL:https://flash.jin10.com/detail/20270102060505526800]
+13. 美国欧洲司令部发言人：应美国总统特朗普要求，各方商定的三次节日停火中的第二次——俄乌新年停火——已于今晚结束。 [URL:https://flash.jin10.com/detail/20270102060458319800]
+14. 中国地震台网自动测定：01月02日05时47分在青海海南州兴海县附近（北纬35.35度，东经99.51度）发生4.5级左右地震，最终结果以正式速报为准。 [URL:https://flash.jin10.com/detail/20270102055034072800]
+15. 以色列空军：以色列空军在不久前袭击并摧毁了位于黎巴嫩南部塔布尼特地区的一个建筑，该建筑为真主党组织的武装分子使用。 [URL:https://flash.jin10.com/detail/20270102054503178800]
+16. “埃里克”风暴致法国55万户家庭停电 [URL:https://flash.jin10.com/detail/20270102053437645800]
+17. 英国首相召开未公开会议 讨论伊朗安全局势 [URL:https://flash.jin10.com/detail/20270102052349926800]
+18. 据开源情报研究团队Faytuks Network：以色列和美国战斗机在伊拉克东北部苏莱曼尼亚西北的皮拉马古恩上空活动频繁。几乎可以肯定，一个打击方案正在准备中，或许只是在等待攻击伊朗的绿灯。 [URL:https://flash.jin10.com/detail/20270102051317971800]
+19. 据天空新闻：叙利亚南部德拉省努瓦市附近传出爆炸声。 [URL:https://flash.jin10.com/detail/20270102051211837800]
+20. 随着俄乌新年停火到期，基辅及乌克兰北部、中部全境发布导弹警报。 [URL:https://flash.jin10.com/detail/20270102050815394800]
+21. 据称五角大楼正在准备对古巴第二轮军事行动 [URL:https://flash.jin10.com/detail/20270102050722492800]
+22. 俄乌双方的新年停火正式结束。 [URL:https://flash.jin10.com/detail/20270102050313051800]
+23. 据华尔街日报：美国正将进攻性军事装备部署到位，一旦美国总统特朗普下令，就可能对古巴发动第二轮打击。 [URL:https://flash.jin10.com/detail/20270102050231902800]
+24. 据华尔街日报：美国准备对古巴发动潜在第二轮打击，并重申各项全面要求。 [URL:https://flash.jin10.com/detail/20270102050147534800]
+25. 报道：特朗普倾向批准对伊朗发动新一轮空袭 [URL:https://flash.jin10.com/detail/20270102050036076800]
+
+xueqiu | 雪球
+1. Anthropic [URL:https://xueqiu.com/s/ANT]
+2. 泡泡玛特 [URL:https://xueqiu.com/s/09992]
+3. 中远海控 [URL:https://xueqiu.com/s/SH601919]
+4. MINIMAX-W [URL:https://xueqiu.com/s/00100]
+5. 紫金矿业 [URL:https://xueqiu.com/s/SH601899]
+6. 比亚迪 [URL:https://xueqiu.com/s/SZ002594]
+7. 英伟达 [URL:https://xueqiu.com/s/NVDA]
+8. 万科A [URL:https://xueqiu.com/s/SZ000002]
+
+bbc | BBC 商业
+1. Energy bills rise for millions as price cap jumps by 26% [URL:https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss]
+2. Energy bills are soaring - here are four things you can do [URL:https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss]
+3. It's now easier to end a subscription - here's how to do it [URL:https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss]
+4. Why it's getting easier to end your subscriptions [URL:https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss]
+
+weibo | 微博财经筛选
+22. 国际油价暴涨 [URL:https://s.weibo.com/weibo?q=%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E6%9A%B4%E6%B6%A8&t=31&band_rank=22&Refer=top]
+
